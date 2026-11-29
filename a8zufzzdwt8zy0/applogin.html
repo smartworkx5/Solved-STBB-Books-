@@ -7,10 +7,11 @@
 <title>Sign in</title>
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
-         margin: 0; background: #f4f6f8; color: #17202a; }
+         margin: 0; background: #fff; color: #17202a; }
   main { max-width: 420px; margin: 0 auto; padding: 28px 18px; }
   .card { background: #fff; border-radius: 12px; padding: 22px 18px;
-          box-shadow: 0 1px 3px rgba(0,0,0,.08); text-align: center; }
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); text-align: center;
+          display: none; }
   button { font: inherit; border: 0; border-radius: 10px; cursor: pointer;
            width: 100%; padding: 14px; margin-top: 14px;
            background: #fff; color: #3c4043; font-size: 16px;
@@ -24,8 +25,8 @@
 </head>
 <body>
 <main>
-  <div class="card">
-    <p class="hint" id="msg">Sign in with your Google account to continue.</p>
+  <div class="card" id="card">
+    <p class="hint" id="msg"></p>
     <div class="error" id="errBox"></div>
     <button id="btnLogin" style="display:none">Sign in with Google</button>
   </div>
@@ -53,7 +54,10 @@
   var msg = document.getElementById("msg");
   var errBox = document.getElementById("errBox");
   var btn = document.getElementById("btnLogin");
+  var card = document.getElementById("card");
+  function showCard() { card.style.display = "block"; }
   function fail(text) {
+    showCard();
     errBox.style.display = "block";
     errBox.textContent = text;
   }
@@ -66,7 +70,6 @@
     if (handedOff || !user) return;
     handedOff = true;
     btn.style.display = "none";
-    msg.textContent = "Signing you in…";
     user.getIdToken().then(function (idToken) {
       var url = "omrchecker://auth#id_token=" +
           encodeURIComponent(idToken) +
@@ -74,10 +77,13 @@
           encodeURIComponent(user.refreshToken || "") +
           "&uid=" + encodeURIComponent(user.uid) +
           "&email=" + encodeURIComponent(user.email || "");
-      // If the app does not take over (e.g. this page was opened on
-      // a desktop), this message is what remains on screen.
-      msg.textContent = "You can return to the app now.";
       window.location.href = url;
+      // If the app does not take over (e.g. this page was opened on
+      // a desktop), show a fallback message after a short wait.
+      setTimeout(function () {
+        showCard();
+        msg.textContent = "You can return to the app now.";
+      }, 2500);
     }).catch(function (e) {
       handedOff = false;
       fail("Sign-in failed: " + e.message + " Please try again.");
@@ -87,7 +93,6 @@
 
   function startSignIn() {
     errBox.style.display = "none";
-    msg.textContent = "Opening Google sign-in…";
     try { sessionStorage.setItem("omr_si", "1"); } catch (e) { }
     var provider = new firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
@@ -110,6 +115,7 @@
     if (started) {
       // Came back without a user (cancelled): offer a retry button.
       try { sessionStorage.removeItem("omr_si"); } catch (e) { }
+      showCard();
       msg.textContent = "Sign in with your Google account to continue.";
       btn.style.display = "block";
     } else {
