@@ -86,6 +86,7 @@
 
   document.getElementById("btnLogin").addEventListener("click", function () {
     var provider = new firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
     auth.signInWithPopup(provider).catch(function (e) { fail(e.message); });
   });
   document.getElementById("btnLogout").addEventListener("click", function () {

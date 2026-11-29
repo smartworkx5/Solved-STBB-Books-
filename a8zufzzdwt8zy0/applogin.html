@@ -85,9 +85,18 @@
     });
   }
 
+  var freshSignIn = false;
   auth.onAuthStateChanged(function (user) {
     if (user) {
-      handOff(user);
+      if (freshSignIn) {
+        handOff(user);
+      } else {
+        // Do not silently reuse the last Google account. Clear it
+        // so the user always gets the account chooser and can pick
+        // a different email.
+        auth.signOut().catch(function () { });
+        btn.style.display = "block";
+      }
     } else {
       btn.style.display = "block";
     }
@@ -95,10 +104,13 @@
 
   btn.addEventListener("click", function () {
     errBox.style.display = "none";
+    freshSignIn = true;
     var provider = new firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
     auth.signInWithPopup(provider).then(function (result) {
       if (result && result.user) handOff(result.user);
     }).catch(function (e) {
+      freshSignIn = false;
       if (e && e.code === "auth/popup-closed-by-user") {
         fail("The sign-in window was closed before finishing. " +
              "Please try again.");
