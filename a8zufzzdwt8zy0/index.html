@@ -42,12 +42,24 @@
     </div>
     <p class="hint">Allow = the app opens for this person.
       Block = the app stays locked for them.</p>
+    <div style="display:flex;gap:8px;margin:12px 0">
+      <input id="addEmail" type="email" placeholder="Add email to pre-allow"
+        style="flex:1;font:inherit;padding:9px 12px;border:1px solid #ccd6dd;border-radius:8px">
+      <button class="allow" id="btnAddEmail">Add email</button>
+    </div>
+    <p class="hint" id="allowNote"></p>
     <table>
       <thead><tr><th>Name</th><th>Email</th><th>Last sign-in</th>
       <th>Status</th><th>Action</th></tr></thead>
       <tbody id="userRows"></tbody>
     </table>
     <p class="hint" id="emptyNote">No users have signed in yet.</p>
+    <h3 style="margin:18px 0 6px">Pre-allowed emails</h3>
+    <table>
+      <thead><tr><th>Email</th><th>Added</th><th>Action</th></tr></thead>
+      <tbody id="allowRows"></tbody>
+    </table>
+    <p class="hint" id="allowEmpty">No pre-allowed emails yet.</p>
   </div>
 </main>
 
@@ -91,6 +103,18 @@
     }
     login.style.display = "none";
     panel.style.display = "block";
+    document.getElementById("btnAddEmail").addEventListener("click", function () {
+      var input = document.getElementById("addEmail");
+      var email = (input.value || "").trim().toLowerCase();
+      if (!email || email.indexOf("@") < 1) { fail("Enter a valid email."); return; }
+      db.collection("allowlist").doc(email).set({
+        email: email, authorized: true, addedAt: Date.now()
+      }).then(function () {
+        input.value = "";
+        document.getElementById("allowNote").textContent =
+          email + " added. The app will open for them on sign-in.";
+      }).catch(function (e) { fail(e.message); });
+    });
     db.collection("users").orderBy("lastSignIn", "desc")
       .onSnapshot(function (snap) {
         var tbody = document.getElementById("userRows");
@@ -114,14 +138,44 @@
           btn.textContent = d.authorized ? "Block" : "Allow";
           btn.addEventListener("click", function () {
             btn.disabled = true;
-            db.collection("users").doc(doc.id)
-              .update({ authorized: !d.authorized })
+            var ops = [db.collection("users").doc(doc.id)
+              .update({ authorized: !d.authorized })];
+            if (d.authorized && d.email) {
+              ops.push(db.collection("allowlist")
+                .doc(String(d.email).toLowerCase()).delete());
+            }
+            Promise.all(ops)
               .catch(function (e) { fail(e.message); btn.disabled = false; });
           });
           tr.children[4].appendChild(btn);
           tbody.appendChild(tr);
         });
       }, function (e) { fail("Could not load users: " + e.message); });
+    db.collection("allowlist").orderBy("addedAt", "desc")
+      .onSnapshot(function (snap) {
+        var tbody = document.getElementById("allowRows");
+        tbody.innerHTML = "";
+        document.getElementById("allowEmpty").style.display =
+          snap.empty ? "block" : "none";
+        snap.forEach(function (doc) {
+          var d = doc.data();
+          var tr = document.createElement("tr");
+          tr.innerHTML = "<td></td><td></td><td></td>";
+          tr.children[0].textContent = d.email || doc.id;
+          tr.children[1].textContent = d.addedAt
+            ? new Date(d.addedAt).toLocaleString() : "—";
+          var btn = document.createElement("button");
+          btn.className = "block";
+          btn.textContent = "Remove";
+          btn.addEventListener("click", function () {
+            btn.disabled = true;
+            db.collection("allowlist").doc(doc.id).delete()
+              .catch(function (e) { fail(e.message); btn.disabled = false; });
+          });
+          tr.children[2].appendChild(btn);
+          tbody.appendChild(tr);
+        });
+      }, function (e) { fail("Could not load pre-allowed emails: " + e.message); });
   });
 })();
 </script>
