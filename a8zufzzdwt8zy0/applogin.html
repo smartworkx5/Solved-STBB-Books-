@@ -85,40 +85,43 @@
     });
   }
 
-  var freshSignIn = false;
-  auth.onAuthStateChanged(function (user) {
-    if (user) {
-      if (freshSignIn) {
-        handOff(user);
-      } else {
-        // Do not silently reuse the last Google account. Clear it
-        // so the user always gets the account chooser and can pick
-        // a different email.
-        auth.signOut().catch(function () { });
-        btn.style.display = "block";
-      }
-    } else {
-      btn.style.display = "block";
-    }
-  });
-
-  btn.addEventListener("click", function () {
+  function startSignIn() {
     errBox.style.display = "none";
-    freshSignIn = true;
+    msg.textContent = "Opening Google sign-in…";
+    try { sessionStorage.setItem("omr_si", "1"); } catch (e) { }
     var provider = new firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
-    auth.signInWithPopup(provider).then(function (result) {
-      if (result && result.user) handOff(result.user);
-    }).catch(function (e) {
-      freshSignIn = false;
-      if (e && e.code === "auth/popup-closed-by-user") {
-        fail("The sign-in window was closed before finishing. " +
-             "Please try again.");
-      } else {
-        fail("Sign-in failed: " + (e ? e.message : "unknown error"));
-      }
+    auth.signInWithRedirect(provider).catch(function (e) {
+      try { sessionStorage.removeItem("omr_si"); } catch (x) { }
+      fail("Sign-in failed: " + (e ? e.message : "unknown error"));
+      btn.style.display = "block";
     });
+  }
+
+  // Go straight to Google's account chooser — no second button tap.
+  auth.getRedirectResult().then(function (result) {
+    if (result && result.user) {
+      try { sessionStorage.removeItem("omr_si"); } catch (e) { }
+      handOff(result.user);
+      return;
+    }
+    var started = false;
+    try { started = sessionStorage.getItem("omr_si") === "1"; } catch (e) { }
+    if (started) {
+      // Came back without a user (cancelled): offer a retry button.
+      try { sessionStorage.removeItem("omr_si"); } catch (e) { }
+      msg.textContent = "Sign in with your Google account to continue.";
+      btn.style.display = "block";
+    } else {
+      startSignIn();
+    }
+  }).catch(function (e) {
+    try { sessionStorage.removeItem("omr_si"); } catch (x) { }
+    fail("Sign-in failed: " + (e ? e.message : "unknown error"));
+    btn.style.display = "block";
   });
+
+  btn.addEventListener("click", startSignIn);
 })();
 </script>
 </body>
