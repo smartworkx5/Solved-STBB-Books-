@@ -695,3 +695,5 @@ body.home .filters{margin-bottom:10px}
 
 /* ===== PREVIEW BOX (2026-11-22, Option B — owner's choice): fixed-height reader box; the PDF pages scroll INSIDE the box and the rest of the page stays put. Modal viewer keeps its own max-height cap. ===== */
 .pdf-viewer{height:80vh;height:80dvh;scrollbar-width:thin}
+
+@media (max-width:640px){.btn.small{min-height:44px}}
