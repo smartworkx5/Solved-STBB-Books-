@@ -325,14 +325,14 @@ def blog_index_html(posts, page, total_pages):
     return f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog — Solved Notes, Exam Guides & Study Tips for All 4 Boards | SolvedBooks.pk</title>
-<meta name="description" content="{len(posts)} free guides for students of all 4 boards — Sindh, Punjab, KPK & Balochistan: solved exercises, syllabus, paper patterns, exam dates and study methods.">
-<link rel="canonical" href="{BASE}/blog/">
+<title>Blog{"" if page == 1 else f" Page {page}"} — Solved Notes, Exam Guides & Study Tips for All 4 Boards | SolvedBooks.pk</title>
+<meta name="description" content="{"" if page == 1 else f"Page {page}: "}{len(posts)} free guides for students of all 4 boards — Sindh, Punjab, KPK & Balochistan: solved exercises, syllabus, paper patterns, exam dates and study methods.">
+<link rel="canonical" href="{BASE}/blog/{"" if page == 1 else f"page-{page}.html"}">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="SolvedBooks.pk">
 <meta property="og:title" content="Blog — Solved Notes & Exam Guides for All 4 Boards">
 <meta property="og:description" content="{len(posts)} free guides for students of all 4 boards: solved exercises, syllabus, paper patterns and study tips.">
-<meta property="og:url" content="{BASE}/blog/"><meta property="og:image" content="{BASE}/assets/images/og.svg">
+<meta property="og:url" content="{BASE}/blog/{"" if page == 1 else f"page-{page}.html"}"><meta property="og:image" content="{BASE}/assets/images/og.svg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blog — Solved Notes & Exam Guides for All 4 Boards">
 <meta name="twitter:description" content="{len(posts)} free guides for students of all 4 boards: solved exercises, syllabus, paper patterns and study tips.">

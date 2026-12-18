@@ -1575,41 +1575,6 @@
       "permanent": true
     },
     {
-      "source": "/blog/page-17.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-18.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-19.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-20.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-21.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-22.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/page-23.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
       "source": "/blog/page-24.html",
       "destination": "/blog/",
       "permanent": true
@@ -1621,6 +1586,16 @@
     },
     {
       "source": "/blog/page-26.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index.html",
       "destination": "/blog/",
       "permanent": true
     }
