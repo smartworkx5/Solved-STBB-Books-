@@ -109,9 +109,9 @@ BOARD_INTROS = {
     "Khyber Pakhtunkhwa Textbooks Board": (
         "The Khyber Pakhtunkhwa Textbooks Board (KPTBB), based in Peshawar, "
         "publishes the textbooks used across Khyber Pakhtunkhwa. Our KPTBB "
-        "shelf is the newest and smallest of the four boards — {count} live "
-        "solved books so far, for {class_range}, in {mediums} medium — and "
-        "it grows as more of the board's textbooks are solved. Every book "
+        "shelf collects {count} live "
+        "solved books for {class_range}, in {mediums} medium. "
+        "Every book "
         "listed below is finished and free; classes and subjects that are "
         "still being prepared are shown as coming soon on their class pages "
         "rather than linked to empty downloads."
@@ -220,8 +220,11 @@ def class_label(book):
 
 
 def title_base_for(book):
-    return (f"Class {class_label(book)} {book['subject']} Solved Exercises "
-            f"— {book['medium']} Medium")
+    # Growth phase: shorter, search-intent-first title. Board short name is
+    # appended by build_book_page only when this base collides across boards,
+    # keeping titles unique without lengthening every title.
+    return (f"Class {class_label(book)} {book['subject']} Solved Book "
+            f"({book['medium']})")
 
 
 def title_attrs(book):
