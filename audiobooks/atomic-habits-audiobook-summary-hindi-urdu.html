@@ -7,13 +7,13 @@
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="SolvedBooks.pk">
 <meta property="og:title" content="Atomic Habits Audiobook Summary in Hindi Urdu | 5 Minute Book Summary"><meta property="og:description" content="Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement.">
-<meta property="og:url" content="https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"><meta property="og:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg">
+<meta property="og:url" content="https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"><meta property="og:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Atomic Habits Audiobook Summary in Hindi Urdu | 5 Minute Book Summary">
-<meta name="twitter:description" content="Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."><meta name="twitter:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg">
+<meta name="twitter:description" content="Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."><meta name="twitter:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <meta name="theme-color" content="#0d9488">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:#0f172a;background:#f8fafc}
 a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
@@ -29,11 +29,25 @@ a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
 .hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}
 .hero p{max-width:760px;font-size:17px;line-height:1.6;margin:0}
 .search{margin:22px 0 6px}.search input{width:100%;max-width:520px;padding:13px 16px;border-radius:12px;border:0;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;padding:28px 0}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
-.card-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h2{font-size:19px;margin:0;line-height:1.3}.card h2 a{color:#0f172a;text-decoration:none}
+/* Card grid sized like the SolvedBooks book cards: compact, many per row.
+   Cover is shown FULL at its natural portrait ratio, never cropped. */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:24px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.card>a{display:block;line-height:0}
+.card img{width:100%;height:auto;object-fit:contain;display:block}
+.card-body{padding:12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h2{font-size:16px;margin:0;line-height:1.3;overflow-wrap:break-word}.card h2 a{color:#0f172a;text-decoration:none}
+@media(max-width:560px){
+.container{padding:0 10px}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:16px 0}
+.card-body{padding:10px}
+.card h2{font-size:15px}
+.author,.meta{font-size:12px}
+.tagline{display:none}
+.btn{padding:8px 9px;font-size:13px}
+.btns{gap:6px}
+.hero{padding:28px 0 24px}
+}
 .author{color:#64748b;font-size:14px}.meta{color:#0f766e;font-weight:700;font-size:13px}
 .tagline{color:#475569;font-size:14px;line-height:1.5;flex:1}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
@@ -41,18 +55,26 @@ a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
 .btn-play{background:#0d9488;color:#fff}.btn-play:hover{background:#0f766e}
 .btn-read{background:#0f172a;color:#fff}.btn-dl{background:#e2e8f0;color:#0f172a}
 audio{width:100%;margin-top:10px;display:none}audio.show{display:block}
-.detail{display:grid;grid-template-columns:1fr;gap:28px;padding:32px 0}
-@media(min-width:820px){.detail{grid-template-columns:320px 1fr}}
-.detail img.cover{width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+.detail{display:grid;grid-template-columns:1fr;gap:24px;padding:24px 0 32px}
+@media(min-width:820px){.detail{grid-template-columns:300px 1fr}}
+.detail img.cover{width:100%;max-width:300px;height:auto;object-fit:contain;display:block;margin:0 auto;border-radius:14px;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+@media(min-width:820px){.detail img.cover{margin:0}}
 .detail h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,40px);line-height:1.2;margin:0 0 10px}
+.lang-btns{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.lang-btn{border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer;font-weight:700;font-size:15px;padding:9px 18px;border-radius:999px;font-family:inherit}
+.lang-btn:hover{border-color:#0d9488}
+.lang-btn.active{background:#0d9488;border-color:#0d9488;color:#fff}
 .summary{font-size:18px;line-height:1.95;color:#1e293b}.summary p{margin:0 0 18px}
+.summary[hidden]{display:none}
+.summary-ur{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;direction:rtl;text-align:right;font-size:19px;line-height:2.5}
+.summary-hi{font-family:'Noto Sans Devanagari','DM Sans',Arial,sans-serif}
 .note{background:#fef9c3;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.6;color:#713f12}
 .crumbs{font-size:14px;padding:18px 0 0}.related{padding:10px 0 40px}
 .related ul{line-height:2}
 footer{background:#0f172a;color:#cbd5e1;padding:30px 0;margin-top:20px;font-size:14px;line-height:1.7}
 footer a{color:#5eead4}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Book", "name": "Atomic Habits", "author": {"@type": "Person", "name": "James Clear"}, "url": "https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html", "image": "https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg", "inLanguage": ["hi", "ur"], "description": "Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."}, {"@type": "AudioObject", "name": "Atomic Habits Audiobook Summary in Hindi Urdu", "contentUrl": "https://solvedbooks.pk/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64?v=1", "encodingFormat": "audio/mpeg", "duration": "PT4M54S", "inLanguage": "hi", "description": "Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solvedbooks.pk/"}, {"@type": "ListItem", "position": 2, "name": "Audio Books", "item": "https://solvedbooks.pk/audiobooks/"}, {"@type": "ListItem", "position": 3, "name": "Atomic Habits", "item": "https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Book", "name": "Atomic Habits", "author": {"@type": "Person", "name": "James Clear"}, "url": "https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html", "image": "https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3", "inLanguage": ["hi", "ur"], "description": "Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."}, {"@type": "AudioObject", "name": "Atomic Habits Audiobook Summary in Hindi Urdu", "contentUrl": "https://solvedbooks.pk/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64", "encodingFormat": "audio/mpeg", "duration": "PT4M54S", "inLanguage": "hi", "description": "Listen to Atomic Habits by James Clear audiobook summary in Hindi Urdu in 5 minutes. Free MP3 download and written book summary on habits, discipline and self-improvement."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://solvedbooks.pk/"}, {"@type": "ListItem", "position": 2, "name": "Audio Books", "item": "https://solvedbooks.pk/audiobooks/"}, {"@type": "ListItem", "position": 3, "name": "Atomic Habits", "item": "https://solvedbooks.pk/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"}]}]}</script>
 </head><body><header class="site-header"><div class="header-inner">
 <a class="logo" href="/"><img src="/assets/images/logo-sm.png" alt="SolvedBooks.pk" width="52" height="52"><span class="logo-text">SolvedBooks<em>.pk</em></span></a>
 <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
@@ -60,19 +82,52 @@ footer a{color:#5eead4}
 <main><div class="container">
 <nav class="crumbs"><a href="/">Home</a> / <a href="/audiobooks/">Audio Books</a> / Atomic Habits</nav>
 <div class="detail">
-<div><img class="cover" src="/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg" alt="Atomic Habits audiobook summary in Hindi Urdu cover" width="600" height="900"></div>
+<div><img class="cover" src="/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3" alt="Atomic Habits audiobook summary in Hindi Urdu cover" width="800" height="1067"></div>
 <div>
 <h1>Atomic Habits Audiobook Summary in Hindi / Urdu</h1>
 <p class="author">Book by James Clear</p>
 <p class="meta">&#127911; 5 Minute Book Summary · Duration 4:54 · Hindi / Urdu Audio · Free MP3 Download</p>
 <p>Tiny changes, remarkable results. This 5-minute audio summary covers the main points of Atomic Habits on habits, discipline and self-improvement, in simple storytelling style so it is easy to remember.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-main" data-src="/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-main" data-src="/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <button type="button" class="btn btn-dl" data-audio="audio-main" data-filename="atomic-habits-audiobook-summary-hindi-urdu.mp3">&#11015; Download MP3</button>
 </div>
 <audio id="audio-main" controls preload="none"></audio>
-<h2>Written Summary (Khulasa)</h2>
-<div class="summary" lang="hi"><p>किताब का नाम है, एटॉमिक हैबिट्स। लिखने वाले हैं, जेम्स क्लियर।</p>
+<h2 id="summary-heading">Written Summary</h2>
+<div class="lang-btns" role="group" aria-label="Summary language">
+<button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+<button type="button" class="lang-btn" data-lang="ur" aria-pressed="false" lang="ur">اردو</button>
+<button type="button" class="lang-btn" data-lang="hi" aria-pressed="false" lang="hi">Hindi</button>
+</div>
+<div class="summary summary-en" lang="en" data-summary-lang="en"><p>The name of the book is Atomic Habits. The writer is James Clear.</p>
+<p>Imagine a cycling team that has been losing for a hundred years. Then a new coach comes. He does no magic. He simply makes every small thing one percent better. The seat, the tyres, the way of washing hands, the pillow for sleeping, everything a little better. Separately, these changes look like a joke. But in a few years, that same team becomes the strongest team in the world. This is the heart of this book. Life does not change with a big explosion; it changes when small, right steps keep adding up.</p>
+<p>The writer says, if you become just one percent better every day, by the end of the year you can become thirty-seven times better. And if you become one percent worse every day, you almost finish yourself. Habits are like interest. In the beginning the benefit is not seen, but with time that same small amount becomes a mountain. That is why people often give up in the middle. They are like a piece of ice that is warming up from minus ten degrees, but it does not melt. Then at thirty-two degrees it suddenly becomes water. The work was happening from before; only the result appeared late. Remember, you do not rise to the level of your goal; you fall to the level of your system.</p>
+<p>This is the second big lesson. Everyone&#x27;s goals are the same. The winner also wants to win, and the loser also wants to win. The difference is not in the goal; it is in the daily system. Losing weight is the goal; eating well and walking daily is the system. Make a system, and then you will get a small win every day.</p>
+<p>The third lesson is the deepest. There are three layers of changing a habit. The first is the result, like losing weight. The second is the method, like running daily. The third is identity, like saying, I am a person who takes care of his health. Most people start from the result, so the habit does not last. Real change starts from identity. Every small action is a vote for the person you want to become. You read a book one day, so a vote is given: I am a person who reads. You left sweets one day, so a vote is given: I am the owner of my health. When identity changes, the habit will stay by itself.</p>
+<p>Now the question is, how is a habit formed? The writer tells four steps. First, the cue, like the ring of a phone. Second, the craving; the mind says, let me see what has come. Third, the action; you pick up the phone. Fourth, the reward; you get new information and the mind feels happy. This cycle runs again and again, and the habit becomes strong. If you want to make a good habit, make all four of these work in your favour.</p>
+<p>The first law: make the cue clear. Keep the book on your pillow, keep your shoes at the door, keep the water bottle on the table. The thing that is in front of your eyes will come into your life. Join the new habit with an old habit. Reading for ten minutes after tea, thinking for five minutes after prayer, walking after eating food. Fix the time and place, and then you will not have to make the decision every day.</p>
+<p>The second law: make the habit attractive. The mind runs towards the work that has enjoyment in it. Listen to your favourite song only at exercise time. Stay with people for whom your good habit is a normal thing. The environment pulls a person.</p>
+<p>The third law: make the habit easy. We do the work that takes the least effort. So reduce the obstacles in the path. Keep your clothes ready at night, keep the book open, keep food made in advance. And remember the two-minute rule. Start every new habit with two minutes. Not running, only wearing shoes. Not reading, only one page. Not writing, only one sentence. When starting becomes easy, moving forward becomes easy by itself.</p>
+<p>The fourth law: make the habit satisfying. The brain remembers the reward that comes at once, not the benefit that is far away. So mark every small win. Put a tick on the calendar, cross the work off your list, and praise yourself. Keeping a record of the habit itself becomes a reward. And the most important rule: never miss twice. Missing one day is a human thing, but missing the second day is the start of a new bad habit. If a bad day comes, do it small if you must, but do not break the chain.</p>
+<p>Now, if you want to break a bad habit, reverse all four laws. Hide the cue. Keep the phone in another room, and do not bring sweets into the house. Make the craving unattractive; remember where this habit will take you. Make the action hard; increase the obstacles. And join the reward with a punishment; give your account to a friend, so that you feel ashamed if you miss. Do not trust willpower; change the environment. Disciplined people are not stronger; they simply stay away from temptation.</p>
+<p>In the end, there is also a warning. When a habit becomes strong, progress can stop. So from time to time, review yourself: what is working, and what will be better next.</p>
+<p>So the whole book in one sentence is this. Do not wait for a big change. Become one percent better every day, change your identity, make your environment, and do not break the chain.</p>
+<p>The line to remember is this: you are the result of your habits, so every small action is a vote for the person you want to become.</p></div>
+<div class="summary summary-ur" lang="ur" dir="rtl" data-summary-lang="ur" hidden><p>کتاب کا نام ہے، ایٹامک ہیبٹس۔ لکھنے والے ہیں، جیمز کلیئر۔</p>
+<p>سوچیے، ایک سائیکل ٹیم ہے، جو سو سال سے ہار رہی ہے۔ پھر ایک نیا کوچ آتا ہے۔ وہ کوئی جادو نہیں کرتا۔ وہ بس ہر چھوٹی چیز کو ایک فیصد بہتر کرتا ہے۔ سیٹ، ٹائر، ہاتھ دھونے کا طریقہ، سونے کا تکیہ، ہر چیز تھوڑی بہتر۔ الگ الگ یہ تبدیلیاں مذاق جیسی لگتی ہیں۔ لیکن کچھ سال میں وہی ٹیم دنیا کی سب سے طاقتور ٹیم بن جاتی ہے۔ یہی اس کتاب کا دل ہے۔ زندگی بڑے دھماکے سے نہیں بدلتی، چھوٹے چھوٹے صحیح قدموں کے جمع ہونے سے بدلتی ہے۔</p>
+<p>لکھنے والا کہتا ہے، اگر آپ روز صرف ایک فیصد بہتر ہوں، تو سال کے آخر میں آپ سینتیس گنا بہتر ہو سکتے ہیں۔ اور اگر روز ایک فیصد بدتر ہوں، تو آپ تقریباً ختم ہو جاتے ہیں۔ عادتیں سود کی طرح ہیں۔ شروع میں فائدہ نظر نہیں آتا، لیکن وقت کے ساتھ وہی چھوٹی رقم پہاڑ بن جاتی ہے۔ اسی لیے اکثر لوگ بیچ میں ہار مان لیتے ہیں۔ وہ برف کے اس ٹکڑے جیسے ہیں، جو منفی دس درجے سے گرم ہو رہا ہے، لیکن پگھلتا نہیں۔ پھر بتیس درجے پر اچانک پانی بن جاتا ہے۔ کام پہلے سے ہو رہا تھا، بس نتیجہ دیر سے دکھا۔ یاد رکھیے، آپ اپنے مقصد کے درجے تک نہیں اٹھتے، آپ اپنے نظام کے درجے تک گرتے ہیں۔</p>
+<p>یہی دوسرا بڑا سبق ہے۔ مقصد سب کے ایک جیسے ہوتے ہیں۔ جیتنے والا بھی جیتنا چاہتا ہے، ہارنے والا بھی۔ فرق مقصد میں نہیں، روز کے نظام میں ہے۔ وزن گھٹانا مقصد ہے، روز کھانا اور چلنا نظام ہے۔ نظام بنا لیجیے، پھر ہر دن چھوٹی جیت ملے گی۔</p>
+<p>تیسرا سبق سب سے گہرا ہے۔ عادت بدلنے کی تین تہیں ہیں۔ پہلی، نتیجہ، جیسے وزن کم کرنا۔ دوسری، طریقہ، جیسے روز دوڑنا۔ تیسری، پہچان، جیسے میں وہ انسان ہوں جو اپنی صحت کا خیال رکھتا ہے۔ زیادہ تر لوگ نتیجے سے شروع کرتے ہیں، اس لیے عادت ٹکتی نہیں۔ اصل تبدیلی پہچان سے شروع ہوتی ہے۔ ہر چھوٹا کام ایک ووٹ ہے، اس انسان کے لیے جو آپ بننا چاہتے ہیں۔ ایک دن کتاب پڑھی، تو ووٹ ملا، میں پڑھنے والا انسان ہوں۔ ایک دن میٹھا چھوڑا، تو ووٹ ملا، میں اپنی صحت کا مالک ہوں۔ پہچان بدلے گی، تو عادت خود ٹکے گی۔</p>
+<p>اب سوال ہے، عادت بنتی کیسے ہے؟ لکھنے والا چار قدم بتاتا ہے۔ پہلا، اشارہ۔ جیسے فون کی گھنٹی۔ دوسرا، چاہت۔ من کہتا ہے، دیکھوں کیا آیا ہے۔ تیسرا، عمل۔ آپ فون اٹھا لیتے ہیں۔ چوتھا، انعام۔ نئی خبر ملتی ہے، من خوش ہوتا ہے۔ یہی چکر بار بار چلتا ہے، اور عادت پکی ہو جاتی ہے۔ اچھی عادت بنانی ہے، تو ان چاروں کو اپنے حق میں کیجیے۔</p>
+<p>پہلا قانون، اشارے کو صاف بنائیے۔ کتاب تکیے پر رکھیے، جوتے دروازے پر رکھیے، پانی کی بوتل میز پر رکھیے۔ جو چیز آنکھ کے سامنے ہوگی، وہی زندگی میں آئے گی۔ نئی عادت کو پرانی عادت سے جوڑ دیجیے۔ چائے کے بعد دس منٹ پڑھنا، نماز کے بعد پانچ منٹ سوچنا، کھانا کھانے کے بعد ٹہلنا۔ وقت اور جگہ طے کر دیجیے، پھر فیصلہ روز نہیں کرنا پڑے گا۔</p>
+<p>دوسرا قانون، عادت کو دلچسپ بنائیے۔ من اسی کام کی طرف بھاگتا ہے، جس میں مزہ ہو۔ پسندیدہ گانا صرف ورزش کے وقت سنیے۔ ایسے لوگوں کے ساتھ رہیے، جن کے لیے آپ کی اچھی عادت عام بات ہو۔ ماحول انسان کو کھینچتا ہے۔</p>
+<p>تیسرا قانون، عادت کو آسان بنائیے۔ ہم وہ کام کرتے ہیں، جس میں سب سے کم زور لگے۔ اس لیے راستے کی رکاوٹ گھٹائیے۔ رات کو کپڑے تیار رکھیے، کتاب کھلی رکھیے، کھانا پہلے سے بنا رکھیے۔ اور دو منٹ کا اصول یاد رکھیے۔ ہر نئی عادت کو دو منٹ سے شروع کیجیے۔ دوڑنا نہیں، صرف جوتے پہننا۔ پڑھنا نہیں، صرف ایک صفحہ۔ لکھنا نہیں، صرف ایک جملہ۔ شروع کرنا آسان ہو جائے، تو آگے بڑھنا خود آسان ہو جاتا ہے۔</p>
+<p>چوتھا قانون، عادت کو تسلی دینے والا بنائیے۔ دماغ فوراً ملنے والے انعام کو یاد رکھتا ہے، دور کے فائدے کو نہیں۔ اس لیے ہر چھوٹی جیت پر نشان لگائیے۔ کیلنڈر پر ٹک لگائیے، فہرست میں کام کاٹیے، خود کو شاباشی دیجیے۔ عادت کا حساب رکھنا خود ایک انعام بن جاتا ہے۔ اور سب سے ضروری اصول، دو بار مت چوکیے۔ ایک دن چھوٹ جانا انسانی بات ہے، لیکن دوسرا دن چھوٹنا نئی بری عادت کی شروعات ہے۔ برا دن آئے، تو چھوٹا ہی سہی، لیکن سلسلہ مت توڑیے۔</p>
+<p>اب بری عادت توڑنی ہو، تو چاروں قانون الٹ دیجیے۔ اشارہ چھپا دیجیے۔ فون دوسرے کمرے میں رکھیے، میٹھا گھر میں مت لائیے۔ چاہت کو بے مزہ بنائیے، یاد کیجیے کہ یہ عادت آپ کو کہاں لے جائے گی۔ عمل کو مشکل بنائیے، رکاوٹ بڑھائیے۔ اور انعام کو سزا سے جوڑیے، کسی دوست کو حساب دیجیے، تاکہ چوکنے پر شرم آئے۔ قوتِ ارادی پر بھروسا مت کیجیے، ماحول بدلیے۔ نظم و ضبط والے لوگ زیادہ مضبوط نہیں ہوتے، وہ بس لالچ سے دور رہتے ہیں۔</p>
+<p>آخر میں ایک تنبیہ بھی ہے۔ عادت پکی ہو جائے، تو ترقی رک سکتی ہے۔ اس لیے وقتاً فوقتاً اپنا جائزہ لیجیے، کیا چل رہا ہے اور آگے کیا بہتر ہوگا۔</p>
+<p>تو پوری کتاب ایک جملے میں یہ ہے۔ بڑی تبدیلی کا انتظار مت کیجیے۔ روز ایک فیصد بہتر بنیے، پہچان بدلیے، ماحول بنائیے، اور سلسلہ مت توڑیے۔</p>
+<p>یاد رکھنے والی لائن یہ ہے، آپ اپنی عادتوں کا نتیجہ ہیں، اس لیے ہر چھوٹا کام اس انسان کے لیے ووٹ ہے، جو آپ بننا چاہتے ہیں۔</p></div>
+<div class="summary summary-hi" lang="hi" data-summary-lang="hi" hidden><p>किताब का नाम है, एटॉमिक हैबिट्स। लिखने वाले हैं, जेम्स क्लियर।</p>
 <p>सोचिए, एक साइकिल टीम है, जो सौ साल से हार रही है। फिर एक नया कोच आता है। वह कोई जादू नहीं करता। वह बस हर छोटी चीज़ को एक फ़ीसद बेहतर करता है। सीट, टायर, हाथ धोने का तरीक़ा, सोने का तकिया, हर चीज़ थोड़ी बेहतर। अलग-अलग ये बदलाव हँसी जैसे लगते हैं। लेकिन कुछ साल में वही टीम दुनिया की सबसे ताक़तवर टीम बन जाती है। यही इस किताब का दिल है। ज़िंदगी बड़े धमाके से नहीं बदलती, छोटे-छोटे सही क़दमों के जमा होने से बदलती है।</p>
 <p>लेखक कहता है, अगर आप रोज़ सिर्फ़ एक फ़ीसद बेहतर हों, तो साल के आख़िर में आप सैंतीस गुना बेहतर हो सकते हैं। और अगर रोज़ एक फ़ीसद बदतर हों, तो आप लगभग ख़त्म हो जाते हैं। आदतें ब्याज की तरह हैं। शुरू में फ़ायदा नज़र नहीं आता, लेकिन वक़्त के साथ वही छोटी रक़म पहाड़ बन जाती है। इसीलिए अक्सर लोग बीच में हार मान लेते हैं। वे बर्फ़ के उस टुकड़े जैसे हैं, जो माइनस दस डिग्री से गरम हो रहा है, लेकिन पिघलता नहीं। फिर बत्तीस डिग्री पर अचानक पानी बन जाता है। काम पहले से हो रहा था, बस नतीजा देर से दिखा। याद रखिए, आप अपने मक़सद के स्तर तक नहीं उठते, आप अपने निज़ाम के स्तर तक गिरते हैं।</p>
 <p>यही दूसरा बड़ा सबक़ है। मक़सद सबके एक जैसे होते हैं। जीतने वाला भी जीतना चाहता है, हारने वाला भी। फ़र्क़ मक़सद में नहीं, रोज़ के निज़ाम में है। वज़न घटाना मक़सद है, रोज़ खाना और चलना निज़ाम है। निज़ाम बना लीजिए, फिर हर दिन छोटी जीत मिलेगी।</p>
@@ -140,6 +195,21 @@ if(search){ search.addEventListener('input',()=>{
   const q=search.value.toLowerCase();
   document.querySelectorAll('.card').forEach(c=>{ c.style.display=c.dataset.search.includes(q)?'':'none'; });
 });}
+const langBtns=document.querySelectorAll('.lang-btn');
+if(langBtns.length){
+  const headings={en:'Written Summary',ur:'\u062e\u0644\u0627\u0635\u06c1',hi:'\u0938\u093e\u0930\u093e\u0902\u0936'};
+  const setLang=(lang)=>{
+    if(!headings[lang]) lang='en';
+    document.querySelectorAll('[data-summary-lang]').forEach(s=>{ s.hidden = s.dataset.summaryLang!==lang; });
+    langBtns.forEach(b=>{ const on=b.dataset.lang===lang; b.classList.toggle('active',on); b.setAttribute('aria-pressed',on?'true':'false'); });
+    const h=document.getElementById('summary-heading');
+    if(h){ h.textContent=headings[lang]; h.dir = lang==='ur' ? 'rtl' : 'ltr'; }
+    try{ localStorage.setItem('ab-summary-lang',lang); }catch(e){}
+  };
+  langBtns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  let saved='en'; try{ saved=localStorage.getItem('ab-summary-lang')||'en'; }catch(e){}
+  setLang(saved);
+}
 const tog=document.getElementById('nav-toggle');
 if(tog) tog.addEventListener('click',()=>document.getElementById('main-nav').classList.toggle('open'));
 </script></body></html>

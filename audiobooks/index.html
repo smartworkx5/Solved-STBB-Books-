@@ -7,13 +7,13 @@
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website"><meta property="og:site_name" content="SolvedBooks.pk">
 <meta property="og:title" content="Audio Books in Hindi Urdu | Famous Book Summaries Free | SolvedBooks.pk"><meta property="og:description" content="Free Hindi Urdu audiobook summaries of famous powerful books: Atomic Habits, 48 Laws of Power, Laws of Human Nature and more. Listen online, read the summary or download MP3 free.">
-<meta property="og:url" content="https://solvedbooks.pk/audiobooks/"><meta property="og:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg">
+<meta property="og:url" content="https://solvedbooks.pk/audiobooks/"><meta property="og:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Audio Books in Hindi Urdu | Famous Book Summaries Free | SolvedBooks.pk">
-<meta name="twitter:description" content="Free Hindi Urdu audiobook summaries of famous powerful books: Atomic Habits, 48 Laws of Power, Laws of Human Nature and more. Listen online, read the summary or download MP3 free."><meta name="twitter:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg">
+<meta name="twitter:description" content="Free Hindi Urdu audiobook summaries of famous powerful books: Atomic Habits, 48 Laws of Power, Laws of Human Nature and more. Listen online, read the summary or download MP3 free."><meta name="twitter:image" content="https://solvedbooks.pk/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <meta name="theme-color" content="#0d9488">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:#0f172a;background:#f8fafc}
 a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
@@ -29,11 +29,25 @@ a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
 .hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}
 .hero p{max-width:760px;font-size:17px;line-height:1.6;margin:0}
 .search{margin:22px 0 6px}.search input{width:100%;max-width:520px;padding:13px 16px;border-radius:12px;border:0;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;padding:28px 0}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
-.card-body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h2{font-size:19px;margin:0;line-height:1.3}.card h2 a{color:#0f172a;text-decoration:none}
+/* Card grid sized like the SolvedBooks book cards: compact, many per row.
+   Cover is shown FULL at its natural portrait ratio, never cropped. */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:24px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.card>a{display:block;line-height:0}
+.card img{width:100%;height:auto;object-fit:contain;display:block}
+.card-body{padding:12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h2{font-size:16px;margin:0;line-height:1.3;overflow-wrap:break-word}.card h2 a{color:#0f172a;text-decoration:none}
+@media(max-width:560px){
+.container{padding:0 10px}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:16px 0}
+.card-body{padding:10px}
+.card h2{font-size:15px}
+.author,.meta{font-size:12px}
+.tagline{display:none}
+.btn{padding:8px 9px;font-size:13px}
+.btns{gap:6px}
+.hero{padding:28px 0 24px}
+}
 .author{color:#64748b;font-size:14px}.meta{color:#0f766e;font-weight:700;font-size:13px}
 .tagline{color:#475569;font-size:14px;line-height:1.5;flex:1}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
@@ -41,11 +55,19 @@ a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
 .btn-play{background:#0d9488;color:#fff}.btn-play:hover{background:#0f766e}
 .btn-read{background:#0f172a;color:#fff}.btn-dl{background:#e2e8f0;color:#0f172a}
 audio{width:100%;margin-top:10px;display:none}audio.show{display:block}
-.detail{display:grid;grid-template-columns:1fr;gap:28px;padding:32px 0}
-@media(min-width:820px){.detail{grid-template-columns:320px 1fr}}
-.detail img.cover{width:100%;border-radius:16px;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+.detail{display:grid;grid-template-columns:1fr;gap:24px;padding:24px 0 32px}
+@media(min-width:820px){.detail{grid-template-columns:300px 1fr}}
+.detail img.cover{width:100%;max-width:300px;height:auto;object-fit:contain;display:block;margin:0 auto;border-radius:14px;box-shadow:0 10px 30px rgba(15,23,42,.18)}
+@media(min-width:820px){.detail img.cover{margin:0}}
 .detail h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,4vw,40px);line-height:1.2;margin:0 0 10px}
+.lang-btns{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.lang-btn{border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer;font-weight:700;font-size:15px;padding:9px 18px;border-radius:999px;font-family:inherit}
+.lang-btn:hover{border-color:#0d9488}
+.lang-btn.active{background:#0d9488;border-color:#0d9488;color:#fff}
 .summary{font-size:18px;line-height:1.95;color:#1e293b}.summary p{margin:0 0 18px}
+.summary[hidden]{display:none}
+.summary-ur{font-family:'Noto Nastaliq Urdu','Noto Naskh Arabic',serif;direction:rtl;text-align:right;font-size:19px;line-height:2.5}
+.summary-hi{font-family:'Noto Sans Devanagari','DM Sans',Arial,sans-serif}
 .note{background:#fef9c3;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.6;color:#713f12}
 .crumbs{font-size:14px;padding:18px 0 0}.related{padding:10px 0 40px}
 .related ul{line-height:2}
@@ -60,130 +82,130 @@ footer a{color:#5eead4}
 <main>
 <section class="hero"><div class="container">
 <h1>Audio Books in Hindi / Urdu</h1>
-<p>Famous powerful books, explained in simple Hindi / Urdu storytelling style. Every audiobook summary is only 3 to 5 minutes — main points only, easy to remember. Press Play to listen, Read for the written summary, or Download the free MP3.</p>
+<p>Famous powerful books, explained in simple Hindi / Urdu storytelling style. Every audiobook summary is only 3 to 5 minutes — main points only, easy to remember. Press Play to listen, Read for the written summary in English, اردو or Hindi, or Download the free MP3.</p>
 <div class="search"><input type="search" id="ab-search" placeholder="Search book... e.g. Atomic Habits" aria-label="Search audio books"></div>
 </div></section>
 <div class="container"><div class="grid"><article class="card" data-search="talking with psychopaths and savages christopher berry-dee psychopaths, crime and human behaviour hindi urdu audiobook summary">
-<a href="/audiobooks/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.svg" alt="Talking with Psychopaths and Savages audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.svg?v=3" alt="Talking with Psychopaths and Savages audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.html">Talking with Psychopaths and Savages</a></h2>
 <div class="author">by Christopher Berry-Dee</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 3:02 min</div>
 <p class="tagline">Inside the mind of dangerous people. Listen to the full book summary in 3 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-0" data-src="/audiobooks/audio/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-0" data-src="/audiobooks/audio/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-0" data-filename="talking-with-psychopaths-and-savages-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-0" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="the art of persuasion  persuasion, influence and communication hindi urdu audiobook summary">
-<a href="/audiobooks/the-art-of-persuasion-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-art-of-persuasion-audiobook-summary-hindi-urdu.svg" alt="The Art of Persuasion audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/the-art-of-persuasion-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-art-of-persuasion-audiobook-summary-hindi-urdu.svg?v=3" alt="The Art of Persuasion audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/the-art-of-persuasion-audiobook-summary-hindi-urdu.html">The Art of Persuasion</a></h2>
 
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 2:54 min</div>
 <p class="tagline">How to win people to your way of thinking. Listen to the full book summary in 3 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-1" data-src="/audiobooks/audio/the-art-of-persuasion-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-1" data-src="/audiobooks/audio/the-art-of-persuasion-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/the-art-of-persuasion-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-1" data-filename="the-art-of-persuasion-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-1" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="the laws of human nature robert greene human nature, psychology and power hindi urdu audiobook summary">
-<a href="/audiobooks/the-laws-of-human-nature-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-laws-of-human-nature-audiobook-summary-hindi-urdu.svg" alt="The Laws of Human Nature audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/the-laws-of-human-nature-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-laws-of-human-nature-audiobook-summary-hindi-urdu.svg?v=3" alt="The Laws of Human Nature audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/the-laws-of-human-nature-audiobook-summary-hindi-urdu.html">The Laws of Human Nature</a></h2>
 <div class="author">by Robert Greene</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 3:04 min</div>
 <p class="tagline">Understand people. Master yourself.. Listen to the full book summary in 3 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-2" data-src="/audiobooks/audio/the-laws-of-human-nature-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-2" data-src="/audiobooks/audio/the-laws-of-human-nature-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/the-laws-of-human-nature-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-2" data-filename="the-laws-of-human-nature-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-2" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="the courage to be disliked ichiro kishimi and fumitake koga happiness, freedom and self-confidence hindi urdu audiobook summary">
-<a href="/audiobooks/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.svg" alt="The Courage to Be Disliked audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.svg?v=3" alt="The Courage to Be Disliked audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.html">The Courage to Be Disliked</a></h2>
 <div class="author">by Ichiro Kishimi and Fumitake Koga</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 3:01 min</div>
 <p class="tagline">Freedom from the opinion of others. Listen to the full book summary in 3 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-3" data-src="/audiobooks/audio/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-3" data-src="/audiobooks/audio/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/the-courage-to-be-disliked-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-3" data-filename="the-courage-to-be-disliked-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-3" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="atomic habits james clear habits, discipline and self-improvement hindi urdu audiobook summary">
-<a href="/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg" alt="Atomic Habits audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/atomic-habits-audiobook-summary-hindi-urdu.svg?v=3" alt="Atomic Habits audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html">Atomic Habits</a></h2>
 <div class="author">by James Clear</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 4:54 min</div>
 <p class="tagline">Tiny changes, remarkable results. Listen to the full book summary in 5 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-4" data-src="/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-4" data-src="/audiobooks/audio/atomic-habits-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/atomic-habits-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-4" data-filename="atomic-habits-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-4" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="thinking, fast and slow daniel kahneman decision making, bias and the mind hindi urdu audiobook summary">
-<a href="/audiobooks/thinking-fast-and-slow-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/thinking-fast-and-slow-audiobook-summary-hindi-urdu.svg" alt="Thinking, Fast and Slow audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/thinking-fast-and-slow-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/thinking-fast-and-slow-audiobook-summary-hindi-urdu.svg?v=3" alt="Thinking, Fast and Slow audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/thinking-fast-and-slow-audiobook-summary-hindi-urdu.html">Thinking, Fast and Slow</a></h2>
 <div class="author">by Daniel Kahneman</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 5:08 min</div>
 <p class="tagline">Two systems drive the way you think. Listen to the full book summary in 5 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-5" data-src="/audiobooks/audio/thinking-fast-and-slow-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-5" data-src="/audiobooks/audio/thinking-fast-and-slow-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/thinking-fast-and-slow-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-5" data-filename="thinking-fast-and-slow-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-5" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="the 48 laws of power robert greene power, strategy and human behaviour hindi urdu audiobook summary">
-<a href="/audiobooks/the-48-laws-of-power-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-48-laws-of-power-audiobook-summary-hindi-urdu.svg" alt="The 48 Laws of Power audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/the-48-laws-of-power-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/the-48-laws-of-power-audiobook-summary-hindi-urdu.svg?v=3" alt="The 48 Laws of Power audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/the-48-laws-of-power-audiobook-summary-hindi-urdu.html">The 48 Laws of Power</a></h2>
 <div class="author">by Robert Greene</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 5:10 min</div>
 <p class="tagline">The laws of power, explained simply. Listen to the full book summary in 5 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-6" data-src="/audiobooks/audio/the-48-laws-of-power-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-6" data-src="/audiobooks/audio/the-48-laws-of-power-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/the-48-laws-of-power-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-6" data-filename="the-48-laws-of-power-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-6" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="how to win friends and influence people dale carnegie friendship, people skills and success hindi urdu audiobook summary">
-<a href="/audiobooks/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.svg" alt="How to Win Friends and Influence People audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.svg?v=3" alt="How to Win Friends and Influence People audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.html">How to Win Friends and Influence People</a></h2>
 <div class="author">by Dale Carnegie</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 5:09 min</div>
 <p class="tagline">Win hearts. Influence people.. Listen to the full book summary in 5 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-7" data-src="/audiobooks/audio/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-7" data-src="/audiobooks/audio/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-7" data-filename="how-to-win-friends-and-influence-people-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
 <audio id="audio-7" controls preload="none"></audio>
 </div></article>
 <article class="card" data-search="man&#x27;s search for meaning viktor e. frankl meaning, purpose and resilience hindi urdu audiobook summary">
-<a href="/audiobooks/mans-search-for-meaning-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/mans-search-for-meaning-audiobook-summary-hindi-urdu.svg" alt="Man&#x27;s Search for Meaning audiobook summary in Hindi Urdu cover" width="600" height="900" loading="lazy"></a>
+<a href="/audiobooks/mans-search-for-meaning-audiobook-summary-hindi-urdu.html"><img src="/audiobooks/covers/mans-search-for-meaning-audiobook-summary-hindi-urdu.svg?v=3" alt="Man&#x27;s Search for Meaning audiobook summary in Hindi Urdu cover" width="800" height="1067" loading="lazy"></a>
 <div class="card-body">
 <h2><a href="/audiobooks/mans-search-for-meaning-audiobook-summary-hindi-urdu.html">Man&#x27;s Search for Meaning</a></h2>
 <div class="author">by Viktor E. Frankl</div>
 <div class="meta">&#127911; Hindi / Urdu Audio Summary · 4:58 min</div>
 <p class="tagline">Finding purpose in suffering. Listen to the full book summary in 5 minutes, or read it free.</p>
 <div class="btns">
-<button type="button" class="btn btn-play" data-audio="audio-8" data-src="/audiobooks/audio/mans-search-for-meaning-audiobook-summary-hindi-urdu.mp3.b64?v=1">&#9654; Play</button>
+<button type="button" class="btn btn-play" data-audio="audio-8" data-src="/audiobooks/audio/mans-search-for-meaning-audiobook-summary-hindi-urdu.mp3.b64">&#9654; Play</button>
 <a class="btn btn-read" href="/audiobooks/mans-search-for-meaning-audiobook-summary-hindi-urdu.html">Read</a>
 <button type="button" class="btn btn-dl" data-audio="audio-8" data-filename="mans-search-for-meaning-audiobook-summary-hindi-urdu.mp3">&#11015; Download</button>
 </div>
@@ -234,6 +256,21 @@ if(search){ search.addEventListener('input',()=>{
   const q=search.value.toLowerCase();
   document.querySelectorAll('.card').forEach(c=>{ c.style.display=c.dataset.search.includes(q)?'':'none'; });
 });}
+const langBtns=document.querySelectorAll('.lang-btn');
+if(langBtns.length){
+  const headings={en:'Written Summary',ur:'\u062e\u0644\u0627\u0635\u06c1',hi:'\u0938\u093e\u0930\u093e\u0902\u0936'};
+  const setLang=(lang)=>{
+    if(!headings[lang]) lang='en';
+    document.querySelectorAll('[data-summary-lang]').forEach(s=>{ s.hidden = s.dataset.summaryLang!==lang; });
+    langBtns.forEach(b=>{ const on=b.dataset.lang===lang; b.classList.toggle('active',on); b.setAttribute('aria-pressed',on?'true':'false'); });
+    const h=document.getElementById('summary-heading');
+    if(h){ h.textContent=headings[lang]; h.dir = lang==='ur' ? 'rtl' : 'ltr'; }
+    try{ localStorage.setItem('ab-summary-lang',lang); }catch(e){}
+  };
+  langBtns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  let saved='en'; try{ saved=localStorage.getItem('ab-summary-lang')||'en'; }catch(e){}
+  setLang(saved);
+}
 const tog=document.getElementById('nav-toggle');
 if(tog) tog.addEventListener('click',()=>document.getElementById('main-nav').classList.toggle('open'));
 </script></body></html>
