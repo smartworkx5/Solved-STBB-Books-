@@ -59,7 +59,8 @@ th{background:#0b2a5b;color:#fff}
  label{font-size:11.5px;margin:4px 0 1px}
  select,input,textarea{padding:5px 9px;font-size:16px;min-height:36px}
  .row{gap:8px}
- #entryTab{display:flex;flex-direction:column}
+ #entryTab{display:flex;flex-direction:column;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:none}
+ #entryTab::-webkit-scrollbar{display:none}
  #entryTab.hidden{display:none}
  .setupCard{flex:none;padding:7px 10px}
  .setupCard label{font-size:10.5px;margin:3px 0 1px}
@@ -78,10 +79,10 @@ th{background:#0b2a5b;color:#fff}
  .recent summary::-webkit-details-marker{display:none}
  .recent summary:after{content:'▾';float:right;color:#1450a0}
  .recent[open] summary:after{content:'▴'}
- .recent #recent{max-height:150px;overflow-y:auto}
+ .recent #recent{max-height:none;overflow:visible}
  .gridCard{flex:none;padding:7px 11px;margin-bottom:0}
  .gridCard>button{padding:8px}
- #gridWrap{max-height:190px;overflow-y:auto}
+ #gridWrap{max-height:none;overflow:visible;padding-bottom:8px}
  .footer{display:none}
  /* Results: controls fixed, table scrolls inside its own box */
  #resultsTab{display:flex;flex-direction:column}
@@ -270,7 +271,7 @@ function renderGrid(){
   for(let i=1;i<=n;i++){const e=ENTRIES[i];h+='<div class="cell"><div class="r">Roll '+i+'</div><input data-roll="'+i+'" value="'+(e?e.m:'')+'" inputmode="decimal" onchange="gridSave(this)"></div>'}
   $('grid').innerHTML=h;
 }
-function toggleGrid(){$('gridWrap').classList.toggle('hidden');renderGrid()}
+function toggleGrid(){const w=$('gridWrap');w.classList.toggle('hidden');renderGrid();if(!w.classList.contains('hidden'))setTimeout(()=>w.scrollIntoView({behavior:'smooth',block:'start'}),60)}
 async function gridSave(inp){$('roll').value=inp.dataset.roll;$('marks').value=inp.value;await saveEntry(true)}
 function editEntry(r){$('roll').value=r;$('marks').value=ENTRIES[r]?ENTRIES[r].m:'';$('marks').focus();$('marks').select()}
 async function delEntry(r){
