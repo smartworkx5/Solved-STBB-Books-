@@ -45,39 +45,42 @@ th{background:#0b2a5b;color:#fff}
 @media (max-width:640px){
  html,body{height:100%}
  body{height:var(--vvh,100dvh);display:flex;flex-direction:column;overflow:hidden}
- header{display:grid;grid-template-columns:48px 1fr;column-gap:10px;align-items:center;text-align:left;padding:8px 12px;flex:none}
- header img{width:48px;height:48px;grid-row:1/4}
+ header{display:grid;grid-template-columns:44px 1fr;column-gap:10px;align-items:center;text-align:left;padding:6px 12px;flex:none}
+ header img{width:44px;height:44px;grid-row:1/4}
  header h1{font-size:15px;line-height:1.15;margin:0}
  header p{font-size:11.5px;margin:1px 0}
  header .exam{justify-self:start;margin-top:3px;padding:2px 10px;font-size:11.5px}
- main{width:100%;flex:1;min-height:0;display:flex;flex-direction:column;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
- .tabs{margin-bottom:6px;flex:none}
- .tabs button{padding:9px 2px;font-size:13.5px;white-space:nowrap}
- #msg{min-height:15px;margin:2px 0 4px;font-size:14px;flex:none}
+ main{width:100%;flex:1;min-height:0;display:flex;flex-direction:column;padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+ .tabs{margin-bottom:4px;flex:none}
+ .tabs button{padding:8px 2px;font-size:13.5px;white-space:nowrap}
+ #msg{min-height:14px;margin:1px 0 3px;font-size:13.5px;flex:none}
  section{flex:1;min-height:0}
- .card{padding:9px 12px;margin-bottom:6px;border-radius:12px}
- label{font-size:11.5px;margin:5px 0 2px}
- select,input,textarea{padding:6px 10px;font-size:16px;min-height:38px}
+ .card{padding:8px 11px;margin-bottom:5px;border-radius:12px}
+ label{font-size:11.5px;margin:4px 0 1px}
+ select,input,textarea{padding:5px 9px;font-size:16px;min-height:36px}
  .row{gap:8px}
  #entryTab{display:flex;flex-direction:column}
  #entryTab.hidden{display:none}
- .setupCard{flex:none}
- .entryCard{flex:none}
- .big{font-size:25px;padding:6px 4px;min-height:46px}
- .saveRow{position:sticky;bottom:0;background:#fff;padding-top:8px;margin-top:2px!important;z-index:2}
- .saveRow button{padding:12px 8px}
- .hint{margin:6px 0 4px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .setupCard{flex:none;padding:7px 10px}
+ .setupCard label{font-size:10.5px;margin:3px 0 1px}
+ .setupCard select,.setupCard input{min-height:34px;padding:3px 8px}
+ .entryCard{flex:none;padding:10px 11px}
+ .entryCard label{font-size:13px;margin:2px 0 3px}
+ .big{font-size:34px;padding:10px 4px;min-height:62px}
+ .saveRow{position:sticky;bottom:0;background:#fff;padding-top:6px;margin-top:2px!important;z-index:2}
+ .saveRow button{padding:16px 8px;font-size:18px}
+ .hint{margin:5px 0 3px;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .progress{height:9px}
- #progressText{margin:4px 0 0;font-size:12.5px}
+ #progressText{margin:3px 0 0;font-size:12.5px}
  #missing{margin:2px 0 0;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .recent{flex:none;padding:0 12px}
- .recent summary{font-weight:700;padding:9px 0;cursor:pointer;list-style:none}
+ .recent summary{font-weight:700;padding:7px 0;cursor:pointer;list-style:none}
  .recent summary::-webkit-details-marker{display:none}
  .recent summary:after{content:'▾';float:right;color:#1450a0}
  .recent[open] summary:after{content:'▴'}
  .recent #recent{max-height:150px;overflow-y:auto}
- .gridCard{flex:none;padding:8px 12px;margin-bottom:0}
- .gridCard>button{padding:9px}
+ .gridCard{flex:none;padding:7px 11px;margin-bottom:0}
+ .gridCard>button{padding:8px}
  #gridWrap{max-height:190px;overflow-y:auto}
  .footer{display:none}
  /* Results: controls fixed, table scrolls inside its own box */
@@ -103,14 +106,19 @@ th{background:#0b2a5b;color:#fff}
  header{padding:5px 12px;grid-template-columns:38px 1fr}
  header img{width:38px;height:38px;grid-row:1/2}
  header h1{font-size:14.5px}
- header p,header .exam,.hint,#missing,.recent,.gridCard,.teacherWrap{display:none}
+ header p,header .exam,.hint,#missing,.recent,.gridCard{display:none}
+ .teacherWrap,.teacherWrap:focus-within{display:block}
+ #entryTab{overflow-y:auto;-webkit-overflow-scrolling:touch}
+ .adminCard textarea{min-height:70px}
+ input,textarea{scroll-margin-top:70px;scroll-margin-bottom:20px}
  .tabs button{padding:7px 4px;font-size:13.5px}
  #msg{min-height:0;margin:0;font-size:13px}
  .card{padding:7px 10px;margin-bottom:6px}
  label{margin:3px 0 1px;font-size:10.5px}
- select,input{min-height:35px;padding:5px 8px}
- .big{font-size:24px;min-height:44px;padding:5px 4px}
- .saveRow button{padding:9px 8px}
+ select,input{min-height:34px;padding:4px 8px}
+ .setupCard select,.setupCard input{min-height:32px;padding:2px 8px}
+ .big{font-size:30px;min-height:56px;padding:8px 4px}
+ .saveRow button{padding:12px 8px;font-size:17px}
  #progressText{font-size:11.5px;margin-top:3px}
 }
 @media print{header,.tabs,#entryTab,#adminTab,.noprint{display:none!important}body{background:#fff}main{max-width:none}.card{box-shadow:none}}
@@ -140,19 +148,19 @@ th{background:#0b2a5b;color:#fff}
 <div><label>Total Marks</label><input id="total" type="number" inputmode="numeric" value="100"></div>
 <div><label>Total Students</label><input id="size" type="number" inputmode="numeric" value="60" onchange="renderProgress()"></div>
 </div>
-<div class="teacherWrap"><label>Your Name (teacher)</label><input id="teacher" placeholder="e.g. Sir Ahmed" autocomplete="name"></div>
+<div class="teacherWrap"><label>Your Name (teacher)</label><input id="teacher" type="text" inputmode="text" placeholder="e.g. Sir Ahmed" autocomplete="name" autocapitalize="words" enterkeyhint="done"></div>
 </div>
 
 <div class="card entryCard">
 <div class="row">
-<div><label>Roll No</label><input id="roll" class="big" type="number" inputmode="numeric" min="1"></div>
-<div><label>Obtained Marks</label><input id="marks" class="big" type="text" inputmode="decimal" placeholder="0"></div>
+<div><label>Roll No</label><input id="roll" class="big" type="text" inputmode="numeric" pattern="[0-9]*" enterkeyhint="next" autocomplete="off"></div>
+<div><label>Obtained Marks</label><input id="marks" class="big" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" placeholder="0"></div>
 </div>
 <div class="row saveRow">
 <button class="btn" style="flex:2" onclick="saveEntry()">✔ Save &amp; Next</button>
 <button class="absent" style="flex:1" onclick="saveAbsent()">Absent</button>
 </div>
-<p class="small hint" style="text-align:center">Enter = Save • Next roll auto • A = Absent</p>
+<p class="small hint" style="text-align:center">Roll Enter → Marks • Marks Enter = Save • A = Absent</p>
 <div class="progress"><div id="bar"></div></div>
 <p class="small" id="progressText" style="text-align:center;font-weight:700"></p>
 <p class="small" id="missing"></p>
@@ -191,16 +199,16 @@ th{background:#0b2a5b;color:#fff}
 <label>Admin PIN</label><input id="aPin" type="password" inputmode="numeric" placeholder="Enter PIN">
 <p class="small">Add class or subject one time. It will stay in dropdown for all teachers.</p>
 <label>New Class (e.g. 6 or 11)</label>
-<div class="row"><div><input id="newClass" placeholder="Class"></div><button class="btn2" onclick="adminOp({op:'addClass',class:v('newClass')})">Add Class</button></div>
+<div class="row"><div><input id="newClass" type="text" inputmode="text" placeholder="Class" autocomplete="off"></div><button class="btn2" onclick="adminOp({op:'addClass',class:v('newClass')})">Add Class</button></div>
 <label>Add Subject to Class</label>
-<div class="row"><div><select id="aCls"></select></div><div><input id="newSub" placeholder="Subject"></div><div><input id="newSubTotal" type="number" inputmode="numeric" placeholder="Total" value="100"></div></div>
+<div class="row"><div><select id="aCls"></select></div><div><input id="newSub" type="text" inputmode="text" placeholder="Subject" autocomplete="off"></div><div><input id="newSubTotal" type="number" inputmode="numeric" placeholder="Total" value="100"></div></div>
 <button class="btn" style="margin-top:8px" onclick="adminOp({op:'addSubject',class:v('aCls'),subject:v('newSub'),total:v('newSubTotal')})">Add Subject</button>
 <label>Set Total Marks (class + subject)</label>
 <div class="row"><div><select id="tCls" onchange="fillSubjects('tCls','tSub')"></select></div><div><select id="tSub"></select></div><div><input id="tTotal" type="number" inputmode="numeric" value="100"></div></div>
 <button class="btn2" style="width:100%;margin-top:8px" onclick="adminOp({op:'setTotal',class:v('tCls'),subject:v('tSub'),total:v('tTotal')})">Save Total Marks</button>
 <label>Student Names (optional) — one line: roll,name</label>
 <div class="row"><div><select id="nCls"></select></div><div><select id="nSec"><option>A</option><option>B</option><option>None</option></select></div></div>
-<textarea id="names" rows="5" placeholder="1,Ali Ahmed&#10;2,Bilal Khan"></textarea>
+<textarea id="names" inputmode="text" autocomplete="off" rows="5" placeholder="1,Ali Ahmed&#10;2,Bilal Khan"></textarea>
 <button class="btn2" style="width:100%;margin-top:8px" onclick="saveNames()">Save Names</button>
 <label>Change Admin PIN</label>
 <div class="row"><div><input id="newPin" type="password" inputmode="numeric" placeholder="New PIN"></div><button class="btn2" onclick="adminOp({op:'setPin',newPin:v('newPin')})">Change PIN</button></div>
@@ -269,12 +277,13 @@ async function delEntry(r){
   if(!confirm('Delete Roll '+r+' marks?'))return;
   try{await api('save',{body:{class:v('cls'),section:v('sec'),subject:v('sub'),roll:r,marks:0,delete:true,replace:true}});delete ENTRIES[r];RECENT=RECENT.filter(e=>e.roll!==r);renderProgress();renderRecent();renderGrid();msg('Deleted ✔',true)}catch(e){msg(e.message,false)}
 }
+function focusRoll(){const r=$('roll');r.focus();try{r.select()}catch(e){}}
 async function saveAbsent(){$('marks').value='A';await saveEntry()}
 async function saveEntry(fromGrid){
   const roll=parseInt(v('roll'),10);let marks=v('marks').toUpperCase();
   const total=+$('total').value||100;
-  if(!roll||roll<1)return msg('Roll No likhen',false);
-  if(marks==='')return msg('Marks likhen, ya Absent dabayen',false);
+  if(!roll||roll<1){msg('Roll No likhen',false);focusRoll();return}
+  if(marks===''){msg('Marks likhen, ya Absent dabayen',false);$('marks').focus();return}
   if(marks!=='A'&&(isNaN(+marks)||+marks<0||+marks>total))return msg('Marks 0 se '+total+' tak hon, ya A absent',false);
   localStorage.setItem('gbhsTeacher',v('teacher'));
   const send=async replace=>api('save',{body:{class:v('cls'),section:v('sec'),subject:v('sub'),roll,marks:marks==='A'?'A':+marks,total,teacher:v('teacher'),replace}});
@@ -288,7 +297,7 @@ async function saveEntry(fromGrid){
     RECENT=[{roll,m:ENTRIES[roll].m},...RECENT.filter(e=>e.roll!==roll)].slice(0,12);
     renderProgress();renderRecent();if(!$('gridWrap').classList.contains('hidden'))renderGrid();
     msg('✔ Saved — Roll '+roll+' : '+(marks==='A'?'Absent':marks),true);
-    if(!fromGrid){$('roll').value=roll+1;$('marks').value='';$('marks').focus()}
+    if(!fromGrid){$('roll').value=roll+1;$('marks').value='';focusRoll()}
   }catch(e){msg(e.message,false)}
 }
 $('marks').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveEntry()}});
@@ -339,7 +348,9 @@ async function saveNames(){
   const names={};v('names').split('\n').forEach(l=>{const i=l.indexOf(',');if(i>0){const r=parseInt(l.slice(0,i),10);if(r)names[r]=l.slice(i+1).trim()}});
   await adminOp({op:'setNames',class:v('nCls'),section:v('nSec'),names});
 }
-if(window.visualViewport){const fit=()=>document.documentElement.style.setProperty('--vvh',visualViewport.height+'px');visualViewport.addEventListener('resize',fit);fit()}
+function keepFocusedVisible(){const a=document.activeElement;if(!a||!/INPUT|TEXTAREA/.test(a.tagName))return;const r=a.getBoundingClientRect(),h=window.visualViewport?visualViewport.height:innerHeight;if(r.top<56||r.bottom>h-8)a.scrollIntoView({block:'center',behavior:'smooth'})}
+document.addEventListener('focusin',e=>{if(/INPUT|TEXTAREA/.test(e.target.tagName))setTimeout(keepFocusedVisible,300)});
+if(window.visualViewport){const fit=()=>{document.documentElement.style.setProperty('--vvh',visualViewport.height+'px');setTimeout(keepFocusedVisible,60)};visualViewport.addEventListener('resize',fit);fit()}
 if(matchMedia('(max-width:640px)').matches)$('recentCard').removeAttribute('open');
 init();
 </script></body></html>
