@@ -51,7 +51,7 @@ async function storeGet(key) {
   if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
   const cached = urlCache.get(key);
   if (cached) {
-    const r = await fetch(cached + '?t=' + Date.now());
+    const r = await fetch(cached + '?t=' + Date.now() + Math.random(), { cache: 'no-store' });
     if (r.ok) return await r.json();
     urlCache.delete(key);
   }
@@ -59,7 +59,7 @@ async function storeGet(key) {
   const b = blobs.find(x => x.pathname === 'gbhs-marks/' + key + '.json');
   if (!b) return null;
   urlCache.set(key, b.url);
-  const r = await fetch(b.url + '?t=' + Date.now());
+  const r = await fetch(b.url + '?t=' + Date.now() + Math.random(), { cache: 'no-store' });
   if (!r.ok) return null;
   return await r.json();
 }
@@ -91,7 +91,7 @@ async function storeGetPrefix(prefix) {
   await Promise.all(blobs.map(async b => {
     const key = b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '');
     urlCache.set(key, b.url);
-    try { const r = await fetch(b.url + '?t=' + Date.now()); if (r.ok) out[key] = await r.json(); } catch (e) {}
+    try { const r = await fetch(b.url + '?t=' + Date.now() + Math.random(), { cache: 'no-store' }); if (r.ok) out[key] = await r.json(); } catch (e) {}
   }));
   return out;
 }
