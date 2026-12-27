@@ -8,9 +8,9 @@
 // Private link: app sirf sahi token par khulta hai. Purana solvedbooks link
 // Schoolify domain live hotay hi wahan redirect ho jata hai (token hash saath jata hai).
 (function(){var h=location.hostname;
- if(h==="marks.schoolify.online"&&location.pathname==="/"){location.replace("/marks-entry/"+location.hash);return;}
+ if(h==="marks.schoolify.online"&&location.pathname==="/"){location.replace("/marks-entry/"+location.search+location.hash);return;}
  if(/(^|\.)solvedbooks\.pk$/.test(h)&&location.pathname.indexOf("/marks-entry")===0){
-  var done=false;var go=function(){if(!done){done=true;location.replace("https://marks.schoolify.online/marks-entry/"+location.hash)}};
+  var done=false;var go=function(){if(!done){done=true;location.replace("https://marks.schoolify.online/marks-entry/"+location.search+location.hash)}};
   try{var c=new AbortController();setTimeout(function(){c.abort()},2500);fetch("https://marks.schoolify.online/marks-entry/",{mode:"no-cors",signal:c.signal}).then(go).catch(function(){});}catch(e){}
  }
 })();
