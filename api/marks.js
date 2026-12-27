@@ -273,7 +273,7 @@ module.exports = async (req, res) => {
         await storeSet('names/' + keyPart(body.class) + '_' + keyPart(body.section), body.names || {});
         return res.json({ ok: true });
       } else if (op === 'setPin') {
-        if (!/^\d{4,8}$/.test(String(body.newPin || ''))) return res.status(400).json({ error: 'PIN must be 4 to 8 numbers' });
+        if (!/^\d{4,12}$/.test(String(body.newPin || ''))) return res.status(400).json({ error: 'PIN must be 4 to 12 numbers' });
         config.adminHash = hash(body.newPin);
       } else if (op === 'clearSubject') {
         const ck = keyPart(body.class) + '_' + keyPart(body.section) + '_' + keyPart(body.subject);
