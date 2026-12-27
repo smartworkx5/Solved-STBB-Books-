@@ -179,7 +179,7 @@ th{background:#0b2a5b;color:#fff}
 </div>
 
 <div class="card listCard">
-<div class="listHead"><b id="listTitle">Entered List</b><button class="btn2" id="toggleGridBtn" onclick="toggleGrid()">Full Roll List</button></div>
+<div class="listHead"><b id="listTitle">Entered List</b><span id="syncStatus" class="small" style="font-weight:700;color:#1b7a4d"></span><button class="btn2" id="toggleGridBtn" onclick="toggleGrid()">Full Roll List</button></div>
 <p class="small" id="progressText" style="text-align:center;font-weight:700"></p>
 <p class="small" id="missing"></p>
 <div id="listScroll">
@@ -247,7 +247,42 @@ const $=id=>document.getElementById(id), v=id=>$(id).value.trim();
 const frag=new URLSearchParams(location.hash.slice(1));
 const CODE=frag.get('code')||localStorage.getItem('gbhsCode')||'';
 if(CODE)localStorage.setItem('gbhsCode',CODE);
-let CFG=null, ENTRIES={}, RECENT=[], RESULT=null, SESSION_PIN='';
+let CFG=null, ENTRIES={}, RECENT=[], RESULT=null, SESSION_PIN='', EDITING=0;
+let PENDING=[];try{PENDING=JSON.parse(localStorage.getItem('gbhsPendingV1')||'[]')}catch(e){PENDING=[]}
+let FLUSHING=false,FLUSH_TIMER=null,RETRY_MS=2000;
+function persistPending(){try{localStorage.setItem('gbhsPendingV1',JSON.stringify(PENDING))}catch(e){}}
+function pendingKey(i){return i.class+'|'+i.section+'|'+i.subject+'|'+i.roll}
+function syncStatus(){
+  const el=$('syncStatus');if(!el)return;
+  if(!PENDING.length){el.textContent='✔ Saved';el.style.color='#1b7a4d'}
+  else if(FLUSHING){el.textContent='Saving '+PENDING.length+'…';el.style.color='#b7791f'}
+  else{el.textContent='⏳ Pending '+PENDING.length;el.style.color='#b7791f'}
+}
+function enqueue(item){
+  item.id=Date.now()+'-'+Math.random().toString(36).slice(2,8);
+  PENDING=PENDING.filter(i=>pendingKey(i)!==pendingKey(item));
+  PENDING.push(item);persistPending();syncStatus();scheduleFlush(250);
+}
+function scheduleFlush(ms){clearTimeout(FLUSH_TIMER);FLUSH_TIMER=setTimeout(flushPending,ms==null?250:ms)}
+async function flushPending(){
+  if(FLUSHING||!PENDING.length){syncStatus();return}
+  if(!navigator.onLine){syncStatus();scheduleFlush(3000);return}
+  FLUSHING=true;syncStatus();
+  const batch=PENDING.slice(0,200);
+  try{
+    const r=await api('batch',{body:{items:batch}});
+    const done=new Set(r.saved||[]);
+    PENDING=PENDING.filter(i=>!done.has(i.id));
+    persistPending();RETRY_MS=2000;
+    if(r.failed&&r.failed.length)msg('Kuch entries save nahi hui, dobara try ho raha hai',false);
+  }catch(e){
+    RETRY_MS=Math.min(RETRY_MS*2,30000);scheduleFlush(RETRY_MS);
+  }
+  FLUSHING=false;syncStatus();renderRecent();
+  if(PENDING.length&&navigator.onLine)scheduleFlush(300);
+}
+window.addEventListener('online',()=>{RETRY_MS=2000;scheduleFlush(100)});
+window.addEventListener('offline',syncStatus);
 function msg(t,ok){const m=$('msg');m.textContent=t;m.className=ok?'ok':'err';if(ok)setTimeout(()=>{if(m.textContent===t)m.textContent=''},2500)}
 async function api(action,opts={}){
   const h={'Content-Type':'application/json','x-entry-code':CODE};
@@ -279,7 +314,7 @@ async function init(){
   try{CFG=(await api('config')).config}catch(e){msg(e.message,false);return}
   ['cls','rCls','aCls','tCls','nCls'].forEach(fillClasses);
   onClass();onRClass();fillSubjects('tCls','tSub');
-  $('roll').value=1;
+  $('roll').value=1;syncStatus();scheduleFlush(500);
 }
 function onClass(){fillSections('cls','sec');fillSubjects('cls','sub');loadSubject()}
 function onRClass(){fillSections('rCls','rSec')}
@@ -288,6 +323,7 @@ async function loadSubject(){
   $('total').value=totalFor(v('cls'),v('sub'));
   $('size').value=CFG.classSize[v('cls')+'|'+v('sec')]||60;
   try{ENTRIES=(await api('subject&class='+encodeURIComponent(v('cls'))+'&section='+encodeURIComponent(v('sec'))+'&subject='+encodeURIComponent(v('sub')))).data.entries||{}}catch(e){msg(e.message,false);ENTRIES={}}
+  PENDING.filter(i=>i.class===v('cls')&&i.section===v('sec')&&i.subject===v('sub')).forEach(i=>{if(i.delete)delete ENTRIES[i.roll];else ENTRIES[i.roll]={m:i.marks,at:i.at}});
   RECENT=Object.entries(ENTRIES).sort((a,b)=>(b[1].at||0)-(a[1].at||0)).slice(0,12).map(([r,e])=>({roll:+r,m:e.m}));
   renderProgress();renderRecent();renderGrid();
   const next=nextMissing();if(next)$('roll').value=next;
@@ -302,7 +338,8 @@ function renderProgress(){
 }
 function renderRecent(){
   const rolls=Object.keys(ENTRIES).map(Number).sort((a,b)=>a-b);
-  $('recent').innerHTML=rolls.length?rolls.map(r=>{const e=ENTRIES[r];return '<div><span>Roll <b>'+r+'</b> — '+(e.m==='A'?'<b style="color:#b42318">Absent</b>':'<b>'+e.m+'</b> marks')+'</span><span><button class="btn2" onclick="editEntry('+r+')">Edit</button> <button class="btn2" onclick="delEntry('+r+')">Delete</button></span></div>'}).join(''):'<div class="empty">No marks entered yet. Roll aur marks bharein, yahan list banti jayegi.</div>';
+  const pend=new Set(PENDING.filter(i=>i.class===v('cls')&&i.section===v('sec')&&i.subject===v('sub')).map(i=>i.roll));
+  $('recent').innerHTML=rolls.length?rolls.map(r=>{const e=ENTRIES[r];return '<div><span>Roll <b>'+r+'</b> — '+(e.m==='A'?'<b style="color:#b42318">Absent</b>':'<b>'+e.m+'</b> marks')+(pend.has(r)?' <span style="color:#b7791f">⏳</span>':'')+'</span><span><button class="btn2" onclick="editEntry('+r+')">Edit</button> <button class="btn2" onclick="delEntry('+r+')">Delete</button></span></div>'}).join(''):'<div class="empty">No marks entered yet. Roll aur marks bharein, yahan list banti jayegi.</div>';
 }
 function renderGrid(){
   const n=+$('size').value||60;let h='';
@@ -310,34 +347,37 @@ function renderGrid(){
   $('grid').innerHTML=h;
 }
 function toggleGrid(){const w=$('gridWrap'),open=w.classList.contains('hidden');w.classList.toggle('hidden',!open);$('recent').classList.toggle('hidden',open);$('listTitle').textContent=open?'Full Roll List':'Entered List';$('toggleGridBtn').textContent=open?'Entered List':'Full Roll List';renderGrid();$('listScroll').scrollTop=0}
-async function gridSave(inp){$('roll').value=inp.dataset.roll;$('marks').value=inp.value;await saveEntry(true)}
-function editEntry(r){$('roll').value=r;$('marks').value=ENTRIES[r]?ENTRIES[r].m:'';$('marks').focus();$('marks').select()}
-async function delEntry(r){
+function gridSave(inp){if(inp.value.trim()==='')return;$('roll').value=inp.dataset.roll;$('marks').value=inp.value;saveEntry(true)}
+function editEntry(r){EDITING=r;$('roll').value=r;$('marks').value=ENTRIES[r]?ENTRIES[r].m:'';$('marks').focus();$('marks').select()}
+function delEntry(r){
   if(!confirm('Delete Roll '+r+' marks?'))return;
-  try{await api('save',{body:{class:v('cls'),section:v('sec'),subject:v('sub'),roll:r,marks:0,delete:true,replace:true}});delete ENTRIES[r];RECENT=RECENT.filter(e=>e.roll!==r);renderProgress();renderRecent();renderGrid();msg('Deleted ✔',true)}catch(e){msg(e.message,false)}
+  delete ENTRIES[r];RECENT=RECENT.filter(e=>e.roll!==r);
+  enqueue({class:v('cls'),section:v('sec'),subject:v('sub'),roll:r,marks:0,delete:true,teacher:v('teacher'),at:Date.now()});
+  renderProgress();renderRecent();renderGrid();msg('Deleted ✔',true);
 }
 function focusRoll(){const r=$('roll');r.focus();try{r.select()}catch(e){}}
-async function saveAbsent(){$('marks').value='A';await saveEntry()}
-async function saveEntry(fromGrid){
+function saveAbsent(){$('marks').value='A';saveEntry()}
+function saveEntry(fromGrid){
   const roll=parseInt(v('roll'),10);let marks=v('marks').toUpperCase();
   const total=+$('total').value||100;
   if(!roll||roll<1){msg('Roll No likhen',false);focusRoll();return}
   if(marks===''){msg('Marks likhen, ya Absent dabayen',false);$('marks').focus();return}
   if(marks!=='A'&&(isNaN(+marks)||+marks<0||+marks>total))return msg('Marks 0 se '+total+' tak hon, ya A absent',false);
+  const val=marks==='A'?'A':+marks;
+  const old=ENTRIES[roll];
+  if(old&&old.m!==val&&!fromGrid&&EDITING!==roll){
+    if(!confirm('Roll '+roll+' ke marks pehle se hain: '+(old.m==='A'?'Absent':old.m)+'\nReplace karen new marks '+marks+' se?')){$('marks').focus();$('marks').select();return}
+  }
+  EDITING=0;
   localStorage.setItem('gbhsTeacher',v('teacher'));
-  const send=async replace=>api('save',{body:{class:v('cls'),section:v('sec'),subject:v('sub'),roll,marks:marks==='A'?'A':+marks,total,teacher:v('teacher'),replace}});
-  try{
-    let r=await send(false);
-    if(r.duplicate){
-      if(!confirm('Roll '+roll+' ke marks pehle se hain: '+(r.old.m==='A'?'Absent':r.old.m)+'\nReplace karen new marks '+marks+' se?'))return;
-      r=await send(true);
-    }
-    ENTRIES[roll]={m:marks==='A'?'A':+marks,at:Date.now()};
-    RECENT=[{roll,m:ENTRIES[roll].m},...RECENT.filter(e=>e.roll!==roll)].slice(0,12);
-    renderProgress();renderRecent();if(!$('gridWrap').classList.contains('hidden'))renderGrid();else{const rows=$('recent').children;const idx=Object.keys(ENTRIES).map(Number).sort((a,b)=>a-b).indexOf(roll);if(rows[idx])rows[idx].scrollIntoView({block:'nearest'})}
-    msg('✔ Saved — Roll '+roll+' : '+(marks==='A'?'Absent':marks),true);
-    if(!fromGrid){$('roll').value=roll+1;$('marks').value='';focusRoll()}
-  }catch(e){msg(e.message,false)}
+  ENTRIES[roll]={m:val,at:Date.now()};
+  RECENT=[{roll,m:val},...RECENT.filter(e=>e.roll!==roll)].slice(0,12);
+  enqueue({class:v('cls'),section:v('sec'),subject:v('sub'),roll,marks:val,total,teacher:v('teacher'),at:Date.now()});
+  renderProgress();renderRecent();
+  if(!$('gridWrap').classList.contains('hidden'))renderGrid();
+  else{const rows=$('recent').children;const idx=Object.keys(ENTRIES).map(Number).sort((a,b)=>a-b).indexOf(roll);if(rows[idx])rows[idx].scrollIntoView({block:'nearest'})}
+  msg('✔ Roll '+roll+' : '+(marks==='A'?'Absent':marks),true);
+  if(!fromGrid){$('roll').value=roll+1;$('marks').value='';focusRoll()}
 }
 $('marks').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveEntry()}});
 $('roll').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const r=parseInt(v('roll'),10);if(ENTRIES[r])$('marks').value=ENTRIES[r].m;$('marks').focus();$('marks').select()}});

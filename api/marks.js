@@ -46,11 +46,19 @@ async function blobList(prefix) {
   if (!r.ok) throw new Error('blob list ' + r.status);
   return (await r.json()).blobs || [];
 }
+const urlCache = new Map();
 async function storeGet(key) {
   if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
+  const cached = urlCache.get(key);
+  if (cached) {
+    const r = await fetch(cached + '?t=' + Date.now());
+    if (r.ok) return await r.json();
+    urlCache.delete(key);
+  }
   const blobs = await blobList('gbhs-marks/' + key + '.json');
   const b = blobs.find(x => x.pathname === 'gbhs-marks/' + key + '.json');
   if (!b) return null;
+  urlCache.set(key, b.url);
   const r = await fetch(b.url + '?t=' + Date.now());
   if (!r.ok) return null;
   return await r.json();
@@ -63,11 +71,41 @@ async function storeSet(key, obj) {
     body: JSON.stringify(obj)
   });
   if (!r.ok) throw new Error('blob put ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  try { const j = await r.json(); if (j && j.url) urlCache.set(key, j.url); } catch (e) {}
 }
 async function storeKeys(prefix) {
   if (hasKV) { const ks = await kvCmd(['KEYS', 'gbhs:' + prefix + '*']); return (ks || []).map(k => k.slice(5)); }
   const blobs = await blobList('gbhs-marks/' + prefix);
   return blobs.map(b => b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, ''));
+}
+// Read every object under a prefix in parallel (one list + parallel fetches).
+async function storeGetPrefix(prefix) {
+  if (hasKV) {
+    const ks = await storeKeys(prefix);
+    const vals = await Promise.all(ks.map(k => storeGet(k)));
+    const out = {}; ks.forEach((k, i) => { if (vals[i]) out[k] = vals[i]; });
+    return out;
+  }
+  const blobs = await blobList('gbhs-marks/' + prefix);
+  const out = {};
+  await Promise.all(blobs.map(async b => {
+    const key = b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '');
+    urlCache.set(key, b.url);
+    try { const r = await fetch(b.url + '?t=' + Date.now()); if (r.ok) out[key] = await r.json(); } catch (e) {}
+  }));
+  return out;
+}
+async function storeDeletePrefix(prefix) {
+  if (hasKV) { const ks = await storeKeys(prefix); if (ks.length) await kvCmd(['DEL'].concat(ks.map(k => 'gbhs:' + k))); return; }
+  const blobs = await blobList('gbhs-marks/' + prefix);
+  if (!blobs.length) return;
+  const r = await fetch('https://blob.vercel-storage.com/delete', {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ urls: blobs.map(b => b.url) })
+  });
+  if (!r.ok) throw new Error('blob delete ' + r.status);
+  blobs.forEach(b => urlCache.delete(b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '')));
 }
 
 // ---------- rate limit (per instance, best effort) ----------
@@ -78,10 +116,56 @@ function rateOk(ip, limit) {
   return arr.length <= (limit || 240);
 }
 
+let cfgCache = null, cfgCacheAt = 0;
 async function getConfig() {
+  if (cfgCache && Date.now() - cfgCacheAt < 30000) return cfgCache;
   const c = await storeGet('config');
-  if (c && c.classes) return c;
-  return JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+  cfgCache = (c && c.classes) ? c : JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+  cfgCacheAt = Date.now();
+  return cfgCache;
+}
+function setConfigCache(c) { cfgCache = c; cfgCacheAt = Date.now(); }
+
+// Entries: legacy one-blob-per-subject data stays as base; every new save is
+// one small object per roll (e2/...) so two teachers never overwrite each
+// other and a batch save is parallel puts, no read-modify-write.
+function entryKey(cls, sec, sub, roll) { return 'e2/' + cls + '_' + sec + '_' + sub + '/' + roll; }
+function overlayRolls(entries, rolls) {
+  for (const [key, val] of Object.entries(rolls)) {
+    const roll = key.split('/').pop();
+    if (!val) continue;
+    if (val.deleted) { if (!entries[roll] || (val.at || 0) >= (entries[roll].at || 0)) delete entries[roll]; }
+    else if (!entries[roll] || (val.at || 0) >= (entries[roll].at || 0)) entries[roll] = { m: val.m, by: val.by || '', at: val.at || 0 };
+  }
+  return entries;
+}
+async function readSubject(cls, sec, sub) {
+  const [legacy, rolls] = await Promise.all([
+    storeGet('e/' + cls + '_' + sec + '_' + sub),
+    storeGetPrefix('e2/' + cls + '_' + sec + '_' + sub + '/')
+  ]);
+  const data = legacy && legacy.entries ? legacy : { entries: {} };
+  overlayRolls(data.entries, rolls);
+  return data;
+}
+function validateEntry(config, item) {
+  const cls = keyPart(item.class), sec = keyPart(item.section), sub = keyPart(item.subject);
+  const roll = parseInt(item.roll, 10);
+  if (!config.classes[cls]) return { error: 'Class not found' };
+  if (!config.classes[cls].subjects.includes(sub)) return { error: 'Subject not found for this class' };
+  if (!roll || roll < 1 || roll > 500) return { error: 'Roll number wrong' };
+  const total = Number(config.totals[cls + '|' + sub] || item.total || 100);
+  let marks = item.marks;
+  if (marks !== 'A' && !item.delete) { marks = Number(marks); if (!isFinite(marks) || marks < 0 || marks > total) return { error: 'Marks must be 0 to ' + total + ', or A for absent' }; }
+  return { cls, sec, sub, roll, total, marks };
+}
+async function writeEntry(config, item) {
+  const v = validateEntry(config, item);
+  if (v.error) return v;
+  const at = Number(item.at) || Date.now();
+  const obj = item.delete ? { deleted: true, at } : { m: v.marks, by: clean(item.teacher, 40), at };
+  await storeSet(entryKey(v.cls, v.sec, v.sub, v.roll), obj);
+  return { ok: true };
 }
 
 module.exports = async (req, res) => {
@@ -109,40 +193,61 @@ module.exports = async (req, res) => {
 
     if (action === 'subject') { // GET one class/section/subject entries
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
-      const k = 'e/' + keyPart(q.class) + '_' + keyPart(q.section) + '_' + keyPart(q.subject);
-      return res.json({ data: (await storeGet(k)) || { entries: {} } });
+      return res.json({ data: await readSubject(keyPart(q.class), keyPart(q.section), keyPart(q.subject)) });
     }
 
     if (action === 'save') { // one roll entry (teacher)
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
-      const cls = keyPart(body.class), sec = keyPart(body.section), sub = keyPart(body.subject);
-      const roll = parseInt(body.roll, 10);
-      if (!config.classes[cls]) return res.status(400).json({ error: 'Class not found' });
-      if (!config.classes[cls].subjects.includes(sub)) return res.status(400).json({ error: 'Subject not found for this class' });
-      if (!roll || roll < 1 || roll > 500) return res.status(400).json({ error: 'Roll number wrong' });
-      const total = Number(config.totals[cls + '|' + sub] || body.total || 100);
-      let marks = body.marks;
-      if (marks !== 'A') { marks = Number(marks); if (!isFinite(marks) || marks < 0 || marks > total) return res.status(400).json({ error: 'Marks must be 0 to ' + total + ', or A for absent' }); }
-      const k = 'e/' + cls + '_' + sec + '_' + sub;
-      const data = (await storeGet(k)) || { entries: {} };
-      const old = data.entries[roll];
-      if (old && !body.replace) return res.json({ duplicate: true, old });
-      if (body.delete) delete data.entries[roll];
-      else data.entries[roll] = { m: marks, by: clean(body.teacher, 40), at: Date.now() };
-      data.total = total; data.updated = Date.now();
-      await storeSet(k, data);
-      return res.json({ ok: true, count: Object.keys(data.entries).length });
+      const v = validateEntry(config, body);
+      if (v.error) return res.status(400).json({ error: v.error });
+      if (!body.replace && !body.delete) {
+        const cur = await readSubject(v.cls, v.sec, v.sub);
+        const old = cur.entries[v.roll];
+        if (old) return res.json({ duplicate: true, old });
+      }
+      const r = await writeEntry(config, body);
+      if (r.error) return res.status(400).json({ error: r.error });
+      return res.json({ ok: true });
+    }
+
+    if (action === 'batch') { // many roll entries in one request (background queue)
+      if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
+      const items = Array.isArray(body.items) ? body.items.slice(0, 200) : [];
+      const saved = [], failed = [];
+      for (let i = 0; i < items.length; i += 20) {
+        await Promise.all(items.slice(i, i + 20).map(async item => {
+          try {
+            const r = await writeEntry(config, item);
+            if (r.error) failed.push({ id: item.id, error: r.error });
+            else saved.push(item.id);
+          } catch (e) { failed.push({ id: item.id, error: String(e.message || e).slice(0, 120) }); }
+        }));
+      }
+      return res.json({ ok: true, saved, failed });
     }
 
     if (action === 'results') { // admin: all subjects of one class/section + names
       if (!isAdmin) return res.status(401).json({ error: 'Wrong PIN' });
       const cls = keyPart(q.class), sec = keyPart(q.section);
       const subjects = (config.classes[cls] || {}).subjects || [];
+      const [legacies, rolls, names] = await Promise.all([
+        Promise.all(subjects.map(sub => storeGet('e/' + cls + '_' + sec + '_' + sub))),
+        storeGetPrefix('e2/' + cls + '_' + sec + '_'),
+        storeGet('names/' + cls + '_' + sec)
+      ]);
       const out = {};
-      for (const sub of subjects) out[sub] = (await storeGet('e/' + cls + '_' + sec + '_' + sub)) || { entries: {} };
-      const names = (await storeGet('names/' + cls + '_' + sec)) || {};
+      subjects.forEach((sub, i) => { out[sub] = legacies[i] && legacies[i].entries ? legacies[i] : { entries: {} }; });
+      const bySubject = {};
+      for (const [key, val] of Object.entries(rolls)) {
+        const parts = key.split('/'); // e2, cls_sec_subject, roll
+        const sub = parts[1].slice((cls + '_' + sec + '_').length);
+        if (!out[sub]) continue;
+        (bySubject[sub] = bySubject[sub] || {})[key] = val;
+      }
+      for (const sub of subjects) if (bySubject[sub]) overlayRolls(out[sub].entries, bySubject[sub]);
+      const namesObj = names || {};
       const { adminHash, ...pub } = config;
-      return res.json({ config: pub, subjects: out, names });
+      return res.json({ config: pub, subjects: out, names: namesObj });
     }
 
     if (action === 'admin') { // admin changes: add class/subject, totals, size, names, PIN
@@ -170,10 +275,11 @@ module.exports = async (req, res) => {
         if (!/^\d{4,8}$/.test(String(body.newPin || ''))) return res.status(400).json({ error: 'PIN must be 4 to 8 numbers' });
         config.adminHash = hash(body.newPin);
       } else if (op === 'clearSubject') {
-        await storeSet('e/' + keyPart(body.class) + '_' + keyPart(body.section) + '_' + keyPart(body.subject), { entries: {} });
+        const ck = keyPart(body.class) + '_' + keyPart(body.section) + '_' + keyPart(body.subject);
+        await Promise.all([storeSet('e/' + ck, { entries: {} }), storeDeletePrefix('e2/' + ck + '/')]);
         return res.json({ ok: true });
       } else return res.status(400).json({ error: 'Unknown admin action' });
-      await storeSet('config', config);
+      await storeSet('config', config); setConfigCache(config);
       const { adminHash, ...pub } = config;
       return res.json({ ok: true, config: pub });
     }
