@@ -4,7 +4,7 @@
 const crypto = require('crypto');
 
 const SALT = 'gbhs-marks-v1:';
-const ENTRY_HASH = '742b44cb0ad70af023ae71c2e0920fb2f00071beb557e3d65ccce3529455d74c';
+const ENTRY_HASH = '4cdfd892ecc993dfec4ebddadd7a40d8d0e23e407295d693d061d4245bbd354c';
 const ADMIN_HASH = 'd425ffe7786a84fce01bd1bc744e8b0ef927d7e67e0d0e214b0265876a3a8884';
 
 const JUNIOR = ['English','Mathematics','General Science','Islamiat','Mother Tongue','Asan Sindhi','Asan Urdu','Urdu Lazmi','Social Studies'];
@@ -170,6 +170,7 @@ async function writeEntry(config, item) {
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
   const ip = (req.headers['x-forwarded-for'] || 'x').split(',')[0].trim();
   if (!rateOk(ip)) return res.status(429).json({ error: 'Too many requests. Wait one minute.' });
   if (!hasKV && !hasBlob) return res.status(503).json({ error: 'setup_needed', message: 'Storage not connected yet.' });
