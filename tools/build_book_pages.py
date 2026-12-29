@@ -223,7 +223,7 @@ def title_base_for(book):
     # Growth phase: shorter, search-intent-first title. Board short name is
     # appended by build_book_page only when this base collides across boards,
     # keeping titles unique without lengthening every title.
-    return (f"Class {class_label(book)} {book['subject']} Solved Book "
+    return (f"Class {class_label(book)} {book['subject']} Solved Exercise Notes "
             f"({book['medium']})")
 
 
@@ -590,7 +590,7 @@ def build_board_hub(board, ctx):
         class_range=class_range(classes),
         mediums=join_and(mediums),
     )
-    title_tag = f"{board} — Solved Books | SolvedBooks.pk"
+    title_tag = f"{board} Solved Exercise Notes Class 1-12 | Free Notes"
     description = meta_description(intro)
 
     class_links = "".join(
@@ -615,7 +615,7 @@ def build_board_hub(board, ctx):
     body = f"""{ctx['header']}
 <main id="main" class="container">
 {crumbs}
-<h1>{esc(board)} — Solved Books</h1>
+<h1>{esc(board)} — Solved Exercise Notes</h1>
 <p>{esc(intro)}</p>
 <h2>Browse by class</h2>
 <ul>{class_links}</ul>
@@ -651,7 +651,7 @@ def build_class_hub(board, cls, ctx):
         f"{join_and(subjects)} in {join_and(mediums)} medium. Every book "
         f"below is free to read online or download as a PDF."
     )
-    title_tag = f"Class {cls} {board} Solved Books | SolvedBooks.pk"
+    title_tag = f"Class {cls} {board} Solved Exercise Notes | Free Class {cls} Notes"
     description = meta_description(intro)
 
     grouped = []
@@ -691,7 +691,7 @@ def build_class_hub(board, cls, ctx):
     body = f"""{ctx['header']}
 <main id="main" class="container">
 {crumbs}
-<h1>Class {cls} {esc(board)} Solved Books</h1>
+<h1>Class {cls} {esc(board)} Solved Exercise Notes</h1>
 <p>{esc(intro)}</p>
 {grouped_html}
 {coming_html}{nav_html}<p class="print-note">SolvedBooks.pk is an independent study-help site and is not an official website of any textbook board.</p>
