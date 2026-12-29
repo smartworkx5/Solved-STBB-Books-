@@ -7,7 +7,8 @@ const SALT = 'gbhs-marks-v1:';
 const ENTRY_HASH = '4cdfd892ecc993dfec4ebddadd7a40d8d0e23e407295d693d061d4245bbd354c';
 const ADMIN_HASH = 'd425ffe7786a84fce01bd1bc744e8b0ef927d7e67e0d0e214b0265876a3a8884';
 
-const JUNIOR = ['English','Mathematics','General Science','Islamiat','Mother Tongue','Asan Sindhi','Asan Urdu','Urdu Lazmi','Social Studies'];
+const JUNIOR = ['English','Mathematics','General Science','Islamiat','Mother Tongue','Non Mother Tongue','Social Studies'];
+const REMOVED_SUBJECTS = ['Asan Sindhi','Asan Urdu','Urdu Lazmi'];
 const DEFAULT_CONFIG = {
   school: 'Government Boys High School Sabu Rahu',
   exam: 'Mid Term 2026-2027',
@@ -17,8 +18,8 @@ const DEFAULT_CONFIG = {
     '6': { sections: ['A','B','None'], subjects: JUNIOR.slice() },
     '7': { sections: ['A','B','None'], subjects: JUNIOR.slice() },
     '8': { sections: ['A','B','None'], subjects: JUNIOR.concat(['Arabic']) },
-    '9': { sections: ['A','B','None'], subjects: ['English','Mathematics','Physics','Chemistry','Biology','Computer Science','Islamiat','Mother Tongue','Social Studies'] },
-    '10': { sections: ['A','B','None'], subjects: ['English','Mathematics','Physics','Chemistry','Biology','Computer Science','Pakistan Studies','Mother Tongue'] }
+    '9': { sections: ['A','B','None'], subjects: ['English','Mathematics','Physics','Chemistry','Biology','Computer Science','Islamiat','Mother Tongue','Non Mother Tongue','Social Studies'] },
+    '10': { sections: ['A','B','None'], subjects: ['English','Mathematics','Physics','Chemistry','Biology','Computer Science','Pakistan Studies','Mother Tongue','Non Mother Tongue'] }
   },
   totals: {},        // "class|subject" -> total marks (default 100)
   classSize: {},     // "class|section" -> expected students (default 60)
@@ -116,11 +117,24 @@ function rateOk(ip, limit) {
   return arr.length <= (limit || 240);
 }
 
+function normalizeConfig(c) {
+  // Tasleem 2026-12-29: Mother Tongue ke baad Non Mother Tongue;
+  // Asan Sindhi / Asan Urdu / Urdu Lazmi list se hatao.
+  // Sirf subject list badalti hai, purana marks data delete nahi hota.
+  for (const cls of Object.values(c.classes || {})) {
+    if (!Array.isArray(cls.subjects)) continue;
+    cls.subjects = cls.subjects.filter(s => !REMOVED_SUBJECTS.includes(s));
+    const i = cls.subjects.indexOf('Mother Tongue');
+    if (i >= 0 && !cls.subjects.includes('Non Mother Tongue')) cls.subjects.splice(i + 1, 0, 'Non Mother Tongue');
+  }
+  return c;
+}
+
 let cfgCache = null, cfgCacheAt = 0;
 async function getConfig() {
   if (cfgCache && Date.now() - cfgCacheAt < 30000) return cfgCache;
   const c = await storeGet('config');
-  cfgCache = (c && c.classes) ? c : JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+  cfgCache = normalizeConfig((c && c.classes) ? c : JSON.parse(JSON.stringify(DEFAULT_CONFIG)));
   cfgCacheAt = Date.now();
   return cfgCache;
 }
