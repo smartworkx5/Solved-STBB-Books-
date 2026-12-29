@@ -1,0 +1,1973 @@
+{
+ "book": "stbb-c12-pakistan-studies-en",
+ "chapters": [
+  {
+   "title": "The Establishment of Pakistan",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>The Establishment of Pakistan</h4><p>Pakistan came into being on 14 August 1947 after a long political struggle by the Muslims of the subcontinent. The movement was not a sudden event; it grew from a deep concern that Muslims needed to protect their faith, culture, language, social values and political rights in a land where they were a minority. British rule, the fear of permanent majority domination after independence, and repeated disagreements over constitutional safeguards strengthened this demand over time. Sir Syed Ahmad Khan first awakened Muslims through education and social reform, the All India Muslim League later gave them an organised political voice, and Allama Muhammad Iqbal presented a clear vision of a separate Muslim state. Under the leadership of Quaid-e-Azam Muhammad Ali Jinnah, Muslims pursued their case through constitutional and democratic means, won public support in elections, and negotiated firmly with the British government and the Congress. The Lahore Resolution of 1940 fixed the goal, and the elections of 1945-46 proved that the demand had mass support. Pakistan is therefore the result of unity, sacrifice, patience and wise leadership, and its creation places a continuing duty on every citizen to protect and develop it.</p><h4>Key Points</h4><ul><li>The Two-Nation Theory held that Muslims and Hindus were separate nations in religion, culture, history and way of life.</li><li>Sir Syed Ahmad Khan created political and social awareness among Muslims through modern education and the Aligarh Movement.</li><li>The All India Muslim League was founded on 30 December 1906 at Dhaka to protect Muslim political rights.</li><li>In the Lucknow Pact of 1916, the Congress accepted separate electorates for Muslims.</li><li>The Nehru Report of 1928 disappointed Muslims because it rejected many of their constitutional demands.</li><li>Quaid-e-Azam presented his Fourteen Points in 1929 in response to the Nehru Report.</li><li>Allama Iqbal, in his Allahabad Address of 1930, proposed a separate state for Muslims of the north-west.</li><li>The Lahore Resolution was passed on 23 March 1940, demanding independent states in Muslim-majority regions.</li><li>Congress ministries formed after the 1937 elections increased Muslim fears about their rights in a united India.</li><li>The Muslim League&#x27;s great success in the 1945-46 elections gave public approval to the demand for Pakistan.</li><li>Under the 3 June 1947 Plan, the subcontinent was to be partitioned and Pakistan created.</li><li>Pakistan was established on 14 August 1947, and Quaid-e-Azam Muhammad Ali Jinnah became its first Governor-General.</li></ul>",
+     "mcqs": [
+      {
+       "q": "When was the All India Muslim League founded?",
+       "options": [
+        "1905",
+        "1906",
+        "1916",
+        "1940"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1906."
+      },
+      {
+       "q": "In which city was the Muslim League founded?",
+       "options": [
+        "Lahore",
+        "Delhi",
+        "Dhaka",
+        "Karachi"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Dhaka."
+      },
+      {
+       "q": "In which year was the Lucknow Pact concluded?",
+       "options": [
+        "1911",
+        "1916",
+        "1920",
+        "1928"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1916."
+      },
+      {
+       "q": "In which year was the Nehru Report presented?",
+       "options": [
+        "1927",
+        "1928",
+        "1929",
+        "1930"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1928."
+      },
+      {
+       "q": "In which year did Quaid-e-Azam present the Fourteen Points?",
+       "options": [
+        "1928",
+        "1929",
+        "1932",
+        "1937"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1929."
+      },
+      {
+       "q": "Who delivered the Allahabad Address?",
+       "options": [
+        "Sir Syed Ahmad Khan",
+        "Maulana Muhammad Ali Jauhar",
+        "Allama Muhammad Iqbal",
+        "Liaquat Ali Khan"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Allama Muhammad Iqbal."
+      },
+      {
+       "q": "When was the Lahore Resolution passed?",
+       "options": [
+        "23 March 1940",
+        "14 August 1940",
+        "3 June 1947",
+        "23 March 1946"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 23 March 1940."
+      },
+      {
+       "q": "In which city was the Lahore Resolution passed?",
+       "options": [
+        "Karachi",
+        "Lahore",
+        "Delhi",
+        "Dhaka"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Lahore."
+      },
+      {
+       "q": "When did the Cripps Mission come to the subcontinent?",
+       "options": [
+        "1940",
+        "1942",
+        "1945",
+        "1946"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1942."
+      },
+      {
+       "q": "In which year were the Gandhi-Jinnah talks held?",
+       "options": [
+        "1942",
+        "1944",
+        "1945",
+        "1947"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1944."
+      },
+      {
+       "q": "In which year was the Simla Conference held?",
+       "options": [
+        "1944",
+        "1945",
+        "1946",
+        "1947"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1945."
+      },
+      {
+       "q": "In which year was the Cabinet Mission Plan presented?",
+       "options": [
+        "1945",
+        "1946",
+        "1947",
+        "1948"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1946."
+      },
+      {
+       "q": "Which Viceroy presented the 3 June Plan?",
+       "options": [
+        "Lord Curzon",
+        "Lord Wavell",
+        "Lord Mountbatten",
+        "Lord Minto"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Lord Mountbatten."
+      },
+      {
+       "q": "When was Pakistan established?",
+       "options": [
+        "14 August 1947",
+        "15 August 1947",
+        "23 March 1947",
+        "3 June 1947"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 14 August 1947."
+      },
+      {
+       "q": "Who was the first Governor-General of Pakistan?",
+       "options": [
+        "Liaquat Ali Khan",
+        "Quaid-e-Azam Muhammad Ali Jinnah",
+        "Khawaja Nazimuddin",
+        "Ghulam Muhammad"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Quaid-e-Azam Muhammad Ali Jinnah."
+      },
+      {
+       "q": "On which date was the Muslim League founded?",
+       "options": [
+        "30 December 1906",
+        "23 March 1906",
+        "14 August 1906",
+        "1 January 1907"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 30 December 1906."
+      },
+      {
+       "q": "Which movement was started by Sir Syed Ahmad Khan?",
+       "options": [
+        "Khilafat Movement",
+        "Aligarh Movement",
+        "Quit India Movement",
+        "Non-Cooperation Movement"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Aligarh Movement."
+      },
+      {
+       "q": "The Lahore Resolution demanded independent states in which areas?",
+       "options": [
+        "Hindu-majority areas",
+        "Muslim-majority areas",
+        "Princely states only",
+        "Coastal areas only"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Muslim-majority areas."
+      },
+      {
+       "q": "Which elections proved public support for Pakistan?",
+       "options": [
+        "1937 elections",
+        "1945-46 elections",
+        "1970 elections",
+        "1985 elections"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1945-46 elections."
+      },
+      {
+       "q": "What are Quaid-e-Azam's three guiding principles?",
+       "options": [
+        "Unity, Faith and Discipline",
+        "Peace, Trade and Progress",
+        "Law, Order and Taxation",
+        "Education, Health and Roads"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Unity, Faith and Discipline."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. What is meant by the Two-Nation Theory?</h4><p>The Two-Nation Theory means that Muslims and Hindus of the subcontinent were two separate nations.\nThey differed in religion, culture, history, customs and way of life.\nMuslims regarded Islam as a complete code of life, not only a set of rituals.\nOn this basis they demanded a separate homeland.\nThere they could live according to their own principles and protect their identity.</p><h4>2. When and why was the All India Muslim League founded?</h4><p>The All India Muslim League was founded on 30 December 1906 at Dhaka.\nIts purpose was to protect the political rights of Muslims.\nIt presented Muslim demands before the British government in an organised way.\nIt also created political unity among Muslims of different provinces.\nLater, this party led the Pakistan Movement to success.</p><h4>3. What was the importance of the Lucknow Pact?</h4><p>The Lucknow Pact was concluded in 1916 between the Muslim League and the Congress.\nThe Congress accepted separate electorates for Muslims.\nIt also agreed to fixed Muslim representation in legislatures.\nThis gave Muslims recognised political importance in constitutional talks.\nQuaid-e-Azam was praised as an ambassador of Hindu-Muslim unity for his role.</p><h4>4. Why did Quaid-e-Azam present the Fourteen Points?</h4><p>The Nehru Report of 1928 rejected several important Muslim demands.\nMuslims feared that their rights would not be safe in a future constitution.\nIn reply, Quaid-e-Azam presented the Fourteen Points in 1929.\nThey demanded a federal system, provincial autonomy and separate electorates.\nThey also sought protection for Muslim religious and cultural rights.</p><h4>5. What was the central idea of Iqbal&#x27;s Allahabad Address?</h4><p>Allama Muhammad Iqbal addressed the Muslim League session at Allahabad on 29 December 1930.\nHe proposed joining Punjab, the North-West Frontier Province, Sindh and Balochistan.\nTogether, he said, they should form a separate Muslim state.\nThis was the first clear political vision of Pakistan by a major thinker.\nIt later became the intellectual foundation of the Pakistan Movement.</p><h4>6. What demand was made in the Lahore Resolution?</h4><p>The Lahore Resolution was passed on 23 March 1940 at Lahore.\nIt demanded independent and autonomous states in Muslim-majority areas.\nThese areas lay in the north-western and eastern zones of the subcontinent.\nThe Resolution made the goal of Muslims clear and definite.\nAfter it, the struggle entered its final and most organised phase.</p><h4>7. Why were the elections of 1945-46 important for the Pakistan Movement?</h4><p>In these elections the Muslim League won all Muslim seats in the Central Assembly.\nIt also won most Muslim seats in the provincial assemblies.\nThis proved that the majority of Muslims supported the demand for Pakistan.\nThe British government and the Congress had to accept the League as their representative.\nThe result turned a political demand into a proven public verdict.</p><h4>8. What were the main features of the 3 June 1947 Plan?</h4><p>Viceroy Lord Mountbatten presented the partition plan on 3 June 1947.\nThe subcontinent was to be divided into Pakistan and India.\nPunjab and Bengal were to be partitioned according to assembly decisions.\nPrincely states could join either dominion.\nOn the basis of this plan, Pakistan came into existence in August 1947.</p><h4>9. What role did Sir Syed Ahmad Khan play in Muslim awakening?</h4><p>After 1857, Muslims were weak in education, politics and government service.\nSir Syed Ahmad Khan urged them to acquire modern education.\nThrough the Aligarh Movement he built institutions and removed misunderstandings.\nHe also made Muslims conscious of their separate identity.\nHis work prepared the ground for later political organisation.</p><h4>10. Why did the Cabinet Mission Plan fail?</h4><p>The Cabinet Mission Plan was presented in 1946 to keep India united.\nIt proposed a federal union with grouped provinces.\nThe Muslim League and the Congress interpreted the grouping clause differently.\nNeither side trusted the other&#x27;s intentions.\nIts failure made partition appear unavoidable in practice.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Describe in detail the background and main stages of the establishment of Pakistan.</h4><p>The establishment of Pakistan was not a sudden event. It was the result of decades of educational, social and political struggle by the Muslims of the subcontinent, who gradually realised that their rights and identity could not be protected without a separate homeland.\n\nBackground:\nAfter the War of Independence of 1857, Muslims became weak in politics, education and employment. They faced British suspicion on one side and the growing political strength of the Hindu majority on the other. Sir Syed Ahmad Khan understood that Muslims first needed modern education and self-confidence. Through the Aligarh Movement he encouraged learning, social reform and awareness of a separate Muslim identity. His work created a new generation that could take part in public life.\n\nPolitical organisation:\nIn 1906 the All India Muslim League was founded at Dhaka so that Muslims could present their demands in an organised manner. In the Lucknow Pact of 1916 the Congress accepted separate electorates, which was a major political gain. However, later disagreements weakened Hindu-Muslim unity. The Nehru Report of 1928 rejected many Muslim demands, and Quaid-e-Azam answered with his Fourteen Points in 1929. These events showed that Muslims would not surrender their constitutional safeguards.\n\nVision of a separate state:\nIn 1930 Allama Iqbal proposed a separate state in the Muslim-majority north-west. After the elections of 1937, Congress ministries in several provinces increased Muslim anxiety about language, culture and religious freedom. Muslims increasingly felt that a united India would mean permanent majority rule. Therefore, on 23 March 1940, the Lahore Resolution demanded independent states in the Muslim-majority north-western and eastern regions.\n\nFinal stage:\nDuring the Second World War several proposals were discussed, but the Cripps Mission of 1942, the Gandhi-Jinnah talks of 1944 and the Simla Conference of 1945 all failed. The elections of 1945-46 then gave the Muslim League an overwhelming victory and proved public support for Pakistan. When the Cabinet Mission Plan of 1946 also failed, partition became unavoidable. Under the 3 June 1947 Plan and the Indian Independence Act of July 1947, Pakistan was established on 14 August 1947. Its creation teaches that freedom is won through unity, sacrifice and lawful struggle, and it is preserved through hard work and respect for law.</p><h4>2. Write a note on the role of Quaid-e-Azam Muhammad Ali Jinnah in the Pakistan Movement.</h4><p>Quaid-e-Azam Muhammad Ali Jinnah was the central leader of the Pakistan Movement. His legal insight, principled politics and firm determination turned scattered Muslim demands into one clear national goal.\n\nEarly role:\nIn his early career Quaid-e-Azam supported Hindu-Muslim unity. He played an important part in the Lucknow Pact of 1916, where separate electorates for Muslims were accepted. He believed that both communities could work together if Muslim rights were constitutionally protected. When the Congress refused to accept just Muslim demands, especially in the Nehru Report, he concluded that Muslims needed stronger safeguards. His Fourteen Points of 1929 expressed this position clearly and logically.\n\nReorganising the Muslim League:\nAfter returning to active politics in 1934, Quaid-e-Azam reorganised the Muslim League. He toured the provinces, met workers and students, and carried his message to ordinary people. His famous principles of Unity, Faith and Discipline gave the movement moral strength and direction. Under his leadership the Muslim League changed from a small party of notables into a mass political organisation with branches across the subcontinent.\n\nLahore Resolution and negotiations:\nIn 1940, under his presidentship, the Lahore Resolution was passed and the destination became clear. After that, Quaid-e-Azam presented the Muslim case before the British government and the Congress with strong constitutional arguments. In the Gandhi-Jinnah talks of 1944 and the Simla Conference of 1945 he refused to compromise on the principle that Muslims were a separate nation entitled to self-determination. His honesty and consistency earned respect even from opponents.\n\nAchievement:\nThe Muslim League victory in the elections of 1945-46 showed public confidence in his leadership. Finally, through continuous lawful struggle, Pakistan was established on 14 August 1947 and Quaid-e-Azam became its first Governor-General. For this reason he is called Baba-e-Qaum, the Father of the Nation. His life teaches principled conduct, hard work, honesty and national unity. These qualities remain as necessary for Pakistan&#x27;s stability and progress today as they were at the time of its creation.</p><h4>3. Review the political struggle from the Lahore Resolution to the establishment of Pakistan.</h4><p>The Lahore Resolution was the decisive turning point of the Pakistan Movement. After 23 March 1940 the aim of Muslim politics was no longer only safeguards within India; it was the creation of independent Muslim-majority states.\n\nMeaning of the Resolution:\nThe Resolution demanded that the north-western and eastern zones, where Muslims were in a majority, should be grouped to form independent states. In his presidential address Quaid-e-Azam explained the Two-Nation Theory and argued that Muslims had a distinct civilisation and deserved to live according to their own faith and culture. This clear message united Muslims around one destination and gave the movement new energy in every province.\n\nWar years and failed talks:\nDuring the Second World War the British government made several offers to secure Indian support. The Cripps Mission came in 1942, but its proposals satisfied neither the Muslim League nor the Congress. In 1944 Gandhi and Quaid-e-Azam held talks, yet they could not agree on the very idea of Pakistan. The Simla Conference of 1945 also failed because of disagreement over Muslim representation. Each failure showed that a united constitutional settlement was becoming impossible.\n\nElections and public support:\nThe elections of 1945-46 were a referendum in practice. The Muslim League won all Muslim seats in the Central Assembly and most Muslim seats in the provinces. This proved that Pakistan was not merely the wish of a few leaders but the demand of the Muslim majority. In 1946 the Cabinet Mission proposed a united federal India, but disagreement over provincial grouping destroyed the plan. Communal tension increased and the British decided to transfer power quickly.\n\nPartition and independence:\nLord Mountbatten&#x27;s Plan of 3 June 1947 accepted partition. Punjab and Bengal were divided, boundary commissions drew new borders, and princely states chose which dominion to join. On 14 August 1947 Pakistan appeared on the map of the world. This success came from Muslim unity, countless sacrifices and the leadership of Quaid-e-Azam. For students, the lesson is clear: a definite goal, organised leadership and public support together can change the destiny of a nation.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>The Two-Nation Theory held that Muslims and Hindus were separate nations in religion, culture, history and way of life.</li><li>Sir Syed Ahmad Khan created political and social awareness among Muslims through modern education and the Aligarh Movement.</li><li>The All India Muslim League was founded on 30 December 1906 at Dhaka to protect Muslim political rights.</li><li>In the Lucknow Pact of 1916, the Congress accepted separate electorates for Muslims.</li><li>The Nehru Report of 1928 disappointed Muslims because it rejected many of their constitutional demands.</li><li>Quaid-e-Azam presented his Fourteen Points in 1929 in response to the Nehru Report.</li><li>Allama Iqbal, in his Allahabad Address of 1930, proposed a separate state for Muslims of the north-west.</li><li>The Lahore Resolution was passed on 23 March 1940, demanding independent states in Muslim-majority regions.</li><li>Congress ministries formed after the 1937 elections increased Muslim fears about their rights in a united India.</li><li>The Muslim League&#x27;s great success in the 1945-46 elections gave public approval to the demand for Pakistan.</li><li>Under the 3 June 1947 Plan, the subcontinent was to be partitioned and Pakistan created.</li><li>Pakistan was established on 14 August 1947, and Quaid-e-Azam Muhammad Ali Jinnah became its first Governor-General.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "History of Pakistan",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>History of Pakistan</h4><p>The history of Pakistan begins on 14 August 1947, when a new state started its journey amid enormous difficulties. Resettling millions of refugees, building an administrative system from almost nothing, facing a shortage of money and trained staff, and framing a constitution made the early years extremely hard. The death of Quaid-e-Azam in 1948 and the assassination of Prime Minister Liaquat Ali Khan in 1951 deprived the country of experienced leadership at a critical time. In later decades constitutions were made and abrogated, martial laws were imposed, democratic governments were formed, and the country faced wars as well as internal disagreements. The separation of East Pakistan in 1971 was the greatest tragedy in national history. After it, the Constitution of 1973 was adopted by consensus and remains the supreme law of the country today. Pakistan has made progress in defence, agriculture, industry, education and technology, became a nuclear power in 1998, and continues to work for stronger democracy, a better economy and national unity. Studying this history helps students learn from past mistakes and build a better future with honesty, patience and respect for the constitution.</p><h4>Key Points</h4><ul><li>Soon after independence Pakistan faced refugees, weak administration, financial shortage and canal-water disputes.</li><li>Quaid-e-Azam Muhammad Ali Jinnah died on 11 September 1948.</li><li>The Objectives Resolution was passed on 12 March 1949 and became a basis for constitution-making.</li><li>Pakistan&#x27;s first constitution came into force on 23 March 1956.</li><li>In 1958 General Muhammad Ayub Khan imposed martial law and later gave the Constitution of 1962.</li><li>After the war of 1965, the Tashkent Agreement was signed in January 1966.</li><li>Political crisis after the 1970 general elections led to the separation of East Pakistan in 1971.</li><li>The present consensus Constitution of Pakistan came into force on 14 August 1973.</li><li>On 28 May 1998 Pakistan conducted nuclear tests at Chagai and became a nuclear power.</li><li>The lesson of Pakistan&#x27;s history is that national unity, democracy and rule of law are essential for progress.</li><li>Liaquat Ali Khan, the first Prime Minister, was assassinated on 16 October 1951.</li><li>The Indus Waters Treaty between Pakistan and India was signed in 1960.</li></ul>",
+     "mcqs": [
+      {
+       "q": "When did Quaid-e-Azam Muhammad Ali Jinnah die?",
+       "options": [
+        "14 August 1947",
+        "11 September 1948",
+        "16 October 1951",
+        "23 March 1956"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 11 September 1948."
+      },
+      {
+       "q": "When was the Objectives Resolution passed?",
+       "options": [
+        "12 March 1949",
+        "23 March 1956",
+        "14 August 1973",
+        "28 May 1998"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 12 March 1949."
+      },
+      {
+       "q": "Who was the first Prime Minister of Pakistan?",
+       "options": [
+        "Khawaja Nazimuddin",
+        "Liaquat Ali Khan",
+        "Zulfikar Ali Bhutto",
+        "Muhammad Ali Bogra"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Liaquat Ali Khan."
+      },
+      {
+       "q": "In which year was Liaquat Ali Khan assassinated?",
+       "options": [
+        "1948",
+        "1951",
+        "1956",
+        "1958"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1951."
+      },
+      {
+       "q": "When did Pakistan's first constitution come into force?",
+       "options": [
+        "14 August 1947",
+        "23 March 1956",
+        "8 June 1962",
+        "14 August 1973"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 23 March 1956."
+      },
+      {
+       "q": "Who imposed martial law in 1958?",
+       "options": [
+        "General Yahya Khan",
+        "General Muhammad Ayub Khan",
+        "General Zia-ul-Haq",
+        "General Pervez Musharraf"
+       ],
+       "answer": 1,
+       "why": "Correct answer: General Muhammad Ayub Khan."
+      },
+      {
+       "q": "Which system was adopted in the Constitution of 1962?",
+       "options": [
+        "Parliamentary system",
+        "Presidential system",
+        "Monarchy",
+        "Federal monarchy"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Presidential system."
+      },
+      {
+       "q": "The Tashkent Agreement followed which war?",
+       "options": [
+        "War of 1948",
+        "War of 1965",
+        "War of 1971",
+        "Kargil conflict"
+       ],
+       "answer": 1,
+       "why": "Correct answer: War of 1965."
+      },
+      {
+       "q": "In which year was the Indus Waters Treaty signed?",
+       "options": [
+        "1948",
+        "1956",
+        "1960",
+        "1972"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1960."
+      },
+      {
+       "q": "When were the first general elections held in Pakistan?",
+       "options": [
+        "1956",
+        "1965",
+        "1970",
+        "1973"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1970."
+      },
+      {
+       "q": "When did East Pakistan separate?",
+       "options": [
+        "16 December 1971",
+        "14 August 1973",
+        "23 March 1956",
+        "28 May 1998"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 16 December 1971."
+      },
+      {
+       "q": "When did the Constitution of 1973 come into force?",
+       "options": [
+        "12 March 1949",
+        "23 March 1956",
+        "14 August 1973",
+        "5 July 1977"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 14 August 1973."
+      },
+      {
+       "q": "In which year was the Simla Agreement signed?",
+       "options": [
+        "1966",
+        "1971",
+        "1972",
+        "1973"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1972."
+      },
+      {
+       "q": "When did Pakistan conduct nuclear tests?",
+       "options": [
+        "28 May 1998",
+        "14 August 1998",
+        "23 March 1998",
+        "28 May 1974"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 28 May 1998."
+      },
+      {
+       "q": "On which date is Youm-e-Takbir celebrated?",
+       "options": [
+        "23 March",
+        "14 August",
+        "28 May",
+        "6 September"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 28 May."
+      },
+      {
+       "q": "Where were Pakistan's nuclear tests conducted in 1998?",
+       "options": [
+        "Chagai",
+        "Karachi",
+        "Lahore",
+        "Islamabad"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Chagai."
+      },
+      {
+       "q": "East Pakistan became which independent country?",
+       "options": [
+        "Nepal",
+        "Bangladesh",
+        "Sri Lanka",
+        "Bhutan"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Bangladesh."
+      },
+      {
+       "q": "Which constitution is in force in Pakistan today?",
+       "options": [
+        "Constitution of 1956",
+        "Constitution of 1962",
+        "Constitution of 1973",
+        "Objectives Resolution only"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Constitution of 1973."
+      },
+      {
+       "q": "In which month was the Tashkent Agreement signed?",
+       "options": [
+        "January 1966",
+        "August 1965",
+        "December 1971",
+        "March 1956"
+       ],
+       "answer": 0,
+       "why": "Correct answer: January 1966."
+      },
+      {
+       "q": "Which languages were recognised as national languages in 1956?",
+       "options": [
+        "Urdu and Bengali",
+        "Urdu and Punjabi",
+        "Sindhi and Pashto",
+        "English and Arabic"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Urdu and Bengali."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. What initial problems did Pakistan face at independence?</h4><p>Millions of refugees arrived and needed food, shelter and employment.\nGovernment offices, trained staff and financial resources were very limited.\nIndia delayed giving Pakistan its share of common assets.\nCanal water was stopped in 1948, harming agriculture.\nThe Kashmir dispute and defence of new borders were also serious challenges.</p><h4>2. What is the importance of the Objectives Resolution?</h4><p>The Objectives Resolution was passed on 12 March 1949 by the Constituent Assembly.\nIt declared that sovereignty belongs to Allah and authority is a trust.\nThe state was to run on democratic principles.\nMuslims were to be enabled to live according to Islamic teachings.\nMinority rights were to be protected, and it guided later constitutions.</p><h4>3. What were the salient features of the Constitution of 1956?</h4><p>The Constitution of 1956 came into force on 23 March 1956.\nPakistan was declared an Islamic Republic with a parliamentary system.\nEast and West Pakistan received equal representation under the parity principle.\nUrdu and Bengali were recognised as national languages.\nIt remained in force for only about two and a half years.</p><h4>4. What were the main reforms of Ayub Khan&#x27;s era?</h4><p>General Muhammad Ayub Khan imposed martial law in 1958.\nHis government introduced agricultural reforms and promoted industry.\nWork began on major projects such as Mangla and Tarbela dams.\nThe Basic Democracies system was introduced for local representation.\nThe Constitution of 1962 adopted a presidential system.</p><h4>5. What was the outcome of the war of 1965?</h4><p>War broke out between India and Pakistan in September 1965.\nPakistan&#x27;s armed forces and people defended the country bravely.\nThe United Nations intervened and a ceasefire was arranged.\nIn January 1966 the Tashkent Agreement was signed.\nBoth countries agreed to return to their pre-war positions.</p><h4>6. What were the main causes of the separation of East Pakistan?</h4><p>East Pakistan felt under-represented in power and important posts.\nEconomic resources and development were seen as unfairly distributed.\nThe language issue created distrust from the early years.\nResults of the 1970 elections were not accepted in a settlement.\nIndian intervention and war in December 1971 completed the separation.</p><h4>7. What are the main features of the Constitution of 1973?</h4><p>The Constitution of 1973 came into force on 14 August 1973.\nIt is a consensus constitution with a parliamentary and federal system.\nIt guarantees fundamental rights and independence of the judiciary.\nIslam is declared the state religion of Pakistan.\nThe President is constitutional head and the Prime Minister heads the government.</p><h4>8. When and why did Pakistan become a nuclear power?</h4><p>Pakistan conducted nuclear tests on 28 May 1998 at Chagai in Balochistan.\nThis was in response to India&#x27;s nuclear tests earlier that month.\nThe aim was to strengthen national defence.\nIt also restored balance of power in the region.\n28 May is celebrated as Youm-e-Takbir.</p><h4>9. What was the Indus Waters Treaty?</h4><p>In 1948 India stopped canal water flowing to Pakistan.\nThis created a serious threat to Pakistani agriculture.\nAfter long negotiations, the Indus Waters Treaty was signed in 1960.\nIt divided the use of the Indus river system between the two countries.\nThe World Bank played an important role in reaching the agreement.</p><h4>10. What happened after the general elections of 1970?</h4><p>The Awami League won most seats in East Pakistan in 1970.\nThe Pakistan Peoples Party emerged strongest in West Pakistan.\nThe two sides could not agree on transfer of power and a constitution.\nPolitical crisis deepened and negotiations failed.\nWar in 1971 led to East Pakistan becoming Bangladesh.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Write a detailed note on the initial problems faced by Pakistan after independence and their solution.</h4><p>When Pakistan came into being on 14 August 1947, it inherited freedom together with very serious problems. These difficulties were administrative, economic, social and defensive, and solving them required patience, sacrifice and national unity.\n\nRefugee problem:\nAt partition millions of Muslims migrated from India to Pakistan, often in fear and poverty. They needed houses, food, clothes, medical care and jobs. Refugee camps were set up in Karachi and other cities, property claims were recorded, and local people helped the newcomers. Gradually refugees were resettled and many of them contributed greatly to trade, education and administration in their new homeland.\n\nAdministrative and financial difficulties:\nThe new state had few experienced officers, little office equipment and almost no financial reserves. India delayed payment of Pakistan&#x27;s share of cash balances and common assets. The State Bank of Pakistan was established later, in 1948. The government reduced unnecessary expenditure, organised taxation, sought foreign assistance and built new institutions step by step. Despite shortages, the machinery of the state began to function.\n\nCanal water and Kashmir:\nIn 1948 India stopped the flow of canal water to Pakistan, threatening crops in Punjab. Pakistan protested, negotiated for years, and finally signed the Indus Waters Treaty in 1960. The Kashmir dispute also began at independence and caused the first war in 1948. It remains an important unresolved issue between Pakistan and India and a reminder that peace requires justice.\n\nLeadership crisis:\nQuaid-e-Azam died on 11 September 1948, only thirteen months after independence. On 16 October 1951 Prime Minister Liaquat Ali Khan was assassinated. Losing both founding leaders so early weakened political stability and delayed constitution-making.\n\nConclusion:\nDespite all these problems, the people of Pakistan showed courage and unity. Institutions were built, refugees were absorbed, and the country moved towards development. The early period teaches that strong institutions, honest leadership and public cooperation help a nation overcome even the hardest crisis. These lessons are still relevant whenever Pakistan faces economic or political difficulty today.</p><h4>2. Describe the main stages of constitutional development in Pakistan from 1947 to 1973.</h4><p>Pakistan&#x27;s constitutional history passed through many ups and downs. After independence the most urgent task was to frame a constitution, but regional, linguistic and political disagreements delayed it for nine years.\n\nObjectives Resolution:\nOn 12 March 1949 the Constituent Assembly passed the Objectives Resolution. It declared that sovereignty belongs to Allah, that authority is exercised by the people as a trust, and that the state would follow democratic and Islamic principles. It also promised protection of minority rights and fundamental freedoms. This resolution became a guiding basis for later constitutions and is now part of the present constitution.\n\nConstitution of 1956:\nAfter long debate, the first constitution came into force on 23 March 1956. Pakistan became an Islamic Republic with a parliamentary and federal system. East and West Pakistan were given equal representation under the principle of parity, and Urdu and Bengali were accepted as national languages. However, political instability, frequent changes of government and weak democratic traditions led to martial law in 1958, and the constitution was abrogated.\n\nConstitution of 1962:\nGeneral Ayub Khan introduced a new constitution in 1962. It adopted a presidential system, with a strong president, and indirect elections through Basic Democracies. Although some development took place, people demanded direct elections and greater political freedom. Public pressure forced Ayub Khan to resign in 1969, and the 1962 constitution also came to an end.\n\nConstitution of 1973:\nAfter the tragedy of 1971, the government of Zulfikar Ali Bhutto consulted all major parties and prepared a new constitution. It came into force on 14 August 1973 and was adopted by consensus. It provides a parliamentary federal system, fundamental rights, provincial autonomy, independence of the judiciary and Islam as the state religion. The Prime Minister is the real head of government.\n\nConclusion:\nThe Constitution of 1973 remains Pakistan&#x27;s supreme law. Protecting it and acting upon it are essential for democracy and national stability. Constitutional supremacy becomes strong when every institution works within its limits and the fundamental rights of citizens are respected in all circumstances. This is the true mark of a stable democratic state.</p><h4>3. Explain in detail the causes and consequences of the separation of East Pakistan.</h4><p>The separation of East Pakistan in 1971 was the most painful event in Pakistan&#x27;s history. Its causes did not arise in one day; they were the result of long political, economic and emotional grievances.\n\nPolitical causes:\nEast Pakistan had a larger population, yet its people felt that they had less share in power, senior government posts and the armed forces. The language issue increased bitterness: in 1952 a movement was launched for Bengali, and although Bengali was later recognised as a national language, distrust remained. Repeated martial laws also prevented a democratic settlement in which all regions could feel represented.\n\nEconomic causes:\nMany people in East Pakistan believed that development funds, industry and trade benefits were concentrated in West Pakistan. Their jute earnings supported the national economy, but they felt they did not receive a fair return in factories, jobs and infrastructure. This sense of deprivation strengthened regional politics and weakened national unity over time.\n\nElections of 1970:\nIn the general elections of 1970 the Awami League won an overwhelming majority in East Pakistan, while the Pakistan Peoples Party was strongest in the West. A constitutional settlement required compromise, but agreement on transfer of power could not be reached. Negotiations failed, political crisis deepened, and military action began in March 1971, causing immense suffering and driving refugees into India.\n\nIndian intervention and war:\nIndia took advantage of the crisis and intervened in East Pakistan. War broke out in December 1971, and on 16 December 1971 East Pakistan separated as the independent state of Bangladesh. Pakistan lost more than half its population and a large part of its territory.\n\nConsequences and lesson:\nThe tragedy shocked the nation and forced deep self-examination. It teaches that national unity depends on justice, democracy, respect for provincial rights and fair sharing of resources. Differences must be solved through dialogue and constitutional means. Remembering 1971 is necessary so that unity is never again harmed by neglect, mistrust or refusal to accept democratic verdicts.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>Soon after independence Pakistan faced refugees, weak administration, financial shortage and canal-water disputes.</li><li>Quaid-e-Azam Muhammad Ali Jinnah died on 11 September 1948.</li><li>The Objectives Resolution was passed on 12 March 1949 and became a basis for constitution-making.</li><li>Pakistan&#x27;s first constitution came into force on 23 March 1956.</li><li>In 1958 General Muhammad Ayub Khan imposed martial law and later gave the Constitution of 1962.</li><li>After the war of 1965, the Tashkent Agreement was signed in January 1966.</li><li>Political crisis after the 1970 general elections led to the separation of East Pakistan in 1971.</li><li>The present consensus Constitution of Pakistan came into force on 14 August 1973.</li><li>On 28 May 1998 Pakistan conducted nuclear tests at Chagai and became a nuclear power.</li><li>The lesson of Pakistan&#x27;s history is that national unity, democracy and rule of law are essential for progress.</li><li>Liaquat Ali Khan, the first Prime Minister, was assassinated on 16 October 1951.</li><li>The Indus Waters Treaty between Pakistan and India was signed in 1960.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "Establishment of an Islamic Democratic State",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>Establishment of an Islamic Democratic State</h4><p>Pakistan was not created merely to draw a new boundary on the map of the subcontinent. Behind its creation stood a clear idea: the Muslims of the subcontinent wanted a homeland where they could order their religious, social and political life freely in accordance with Islamic principles. As soon as independence was achieved on 14 August 1947, therefore, a set of fundamental questions came before the new state. What should its system of government be? Who is the real owner of authority? What rights should citizens enjoy? And on what basis should laws be made? The concept of an Islamic democratic state offers a balanced answer to all these questions. According to this concept, sovereignty belongs to Allah Almighty, while the elected representatives of the people run the government as a sacred trust and make laws under the guidance of the Holy Quran and Sunnah. Justice, equality, consultation, the rule of law, fundamental rights and protection of minorities hold a central place in this system. The Objectives Resolution, the successive constitutions and especially the Constitution of 1973 gave this concept a legal form. In this chapter we shall study the stages through which this state was established, its constitutional provisions, its democratic institutions and the principles on which a just and welfare-oriented society can be built.</p><h4>Key Points</h4><ul><li>In an Islamic democratic state sovereignty belongs to Allah Almighty, and the people&#x27;s representatives govern as trustees.</li><li>The Objectives Resolution was passed on 12 March 1949 and fixed the basic direction of the future constitution.</li><li>The Objectives Resolution declared democracy, freedom, equality, tolerance and social justice, as enunciated by Islam, to be the foundation of the state.</li><li>Under the Constitution of 1956 the country was named the Islamic Republic of Pakistan and a parliamentary system was introduced.</li><li>The Constitution of 1962 adopted a presidential system; later an amendment restored the name Islamic Republic of Pakistan.</li><li>The Constitution of 1973 came into force on 14 August 1973 and is Pakistan&#x27;s present consensus constitution.</li><li>Under Article 2 of the Constitution of 1973, Islam is the state religion of Pakistan.</li><li>Articles 8 to 28 of the Constitution lay down the fundamental rights of citizens.</li><li>Article 227 provides that no law shall be made repugnant to the Holy Quran and Sunnah and that existing laws shall be brought into conformity with them.</li><li>The Council of Islamic Ideology makes recommendations for bringing laws into conformity with the Quran and Sunnah.</li><li>The Federal Shariat Court examines whether laws conform to the injunctions of Islam.</li><li>Minorities enjoy religious freedom and protection of their rights, which is in keeping with Islamic tolerance.</li></ul>",
+     "mcqs": [
+      {
+       "q": "When was the Objectives Resolution passed?",
+       "options": [
+        "14 August 1947",
+        "12 March 1949",
+        "23 March 1956",
+        "14 August 1973"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 12 March 1949."
+      },
+      {
+       "q": "Who presented the Objectives Resolution?",
+       "options": [
+        "Quaid-e-Azam Muhammad Ali Jinnah",
+        "Khawaja Nazimuddin",
+        "Liaquat Ali Khan",
+        "Zulfikar Ali Bhutto"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Liaquat Ali Khan."
+      },
+      {
+       "q": "When did Pakistan's first constitution come into force?",
+       "options": [
+        "23 March 1956",
+        "8 June 1962",
+        "10 April 1973",
+        "12 March 1949"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 23 March 1956."
+      },
+      {
+       "q": "Who became the first President of Pakistan under the Constitution of 1956?",
+       "options": [
+        "Ayub Khan",
+        "Iskander Mirza",
+        "Ghulam Muhammad",
+        "Yahya Khan"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Iskander Mirza."
+      },
+      {
+       "q": "During the rule of which President was the Constitution of 1962 enforced?",
+       "options": [
+        "Iskander Mirza",
+        "Yahya Khan",
+        "Ayub Khan",
+        "Zia-ul-Haq"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Ayub Khan."
+      },
+      {
+       "q": "When did the Constitution of 1973 come into force?",
+       "options": [
+        "23 March 1973",
+        "14 August 1973",
+        "10 April 1973",
+        "25 December 1973"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 14 August 1973."
+      },
+      {
+       "q": "In which article of the Constitution of 1973 is Islam declared the state religion?",
+       "options": [
+        "Article 1",
+        "Article 2",
+        "Article 25",
+        "Article 251"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Article 2."
+      },
+      {
+       "q": "Through which article was the Objectives Resolution made a regular part of the Constitution?",
+       "options": [
+        "Article 2A",
+        "Article 8",
+        "Article 41",
+        "Article 227"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Article 2A."
+      },
+      {
+       "q": "In which articles of the Constitution of 1973 are fundamental rights described?",
+       "options": [
+        "Articles 1 to 7",
+        "Articles 8 to 28",
+        "Articles 50 to 70",
+        "Articles 227 to 231"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Articles 8 to 28."
+      },
+      {
+       "q": "In which article is the principle of bringing laws into conformity with the Quran and Sunnah stated?",
+       "options": [
+        "Article 31",
+        "Article 91",
+        "Article 227",
+        "Article 251"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Article 227."
+      },
+      {
+       "q": "What is the basic work of the Council of Islamic Ideology?",
+       "options": [
+        "To conduct elections",
+        "To give Islamic recommendations about laws",
+        "To pass the budget",
+        "To command the army"
+       ],
+       "answer": 1,
+       "why": "Correct answer: To give Islamic recommendations about laws."
+      },
+      {
+       "q": "What is the work of the Federal Shariat Court?",
+       "options": [
+        "To examine the conformity of laws with the injunctions of Islam",
+        "To collect taxes",
+        "To create provinces",
+        "To appoint ambassadors"
+       ],
+       "answer": 0,
+       "why": "Correct answer: To examine the conformity of laws with the injunctions of Islam."
+      },
+      {
+       "q": "What is the Parliament of Pakistan called in the Constitution?",
+       "options": [
+        "Majlis-e-Shoora",
+        "Majlis-e-Amla",
+        "Majlis-e-Qaza",
+        "Majlis-e-Baldia"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Majlis-e-Shoora."
+      },
+      {
+       "q": "According to the Constitution, which is the national language of Pakistan?",
+       "options": [
+        "Arabic",
+        "Persian",
+        "Urdu",
+        "English"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Urdu."
+      },
+      {
+       "q": "When did Quaid-e-Azam deliver his historic address to the Constituent Assembly?",
+       "options": [
+        "11 August 1947",
+        "14 August 1947",
+        "25 December 1947",
+        "12 March 1949"
+       ],
+       "answer": 0,
+       "why": "Correct answer: 11 August 1947."
+      },
+      {
+       "q": "What system of government was adopted under the Constitution of 1956?",
+       "options": [
+        "Presidential system",
+        "Parliamentary system",
+        "Unitary system",
+        "One-party system"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Parliamentary system."
+      },
+      {
+       "q": "What system of government was adopted under the Constitution of 1962?",
+       "options": [
+        "Parliamentary system",
+        "Presidential system",
+        "Federal parliamentary system",
+        "Monarchy"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Presidential system."
+      },
+      {
+       "q": "Under the Constitution of 1973, who must be a Muslim?",
+       "options": [
+        "Only the Chief Justice",
+        "The President and the Prime Minister",
+        "Only the governors",
+        "Only the senators"
+       ],
+       "answer": 1,
+       "why": "Correct answer: The President and the Prime Minister."
+      },
+      {
+       "q": "Which article makes it the state's responsibility to enable Muslims to live according to Islamic teachings?",
+       "options": [
+        "Article 31",
+        "Article 2",
+        "Article 227",
+        "Article 8"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Article 31."
+      },
+      {
+       "q": "In an Islamic democratic state, the authority of the people's representatives is regarded as what?",
+       "options": [
+        "Personal property",
+        "A sacred trust",
+        "A hereditary right",
+        "Unlimited power"
+       ],
+       "answer": 1,
+       "why": "Correct answer: A sacred trust."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. What is meant by an Islamic democratic state?</h4><p>An Islamic democratic state is a state in which sovereignty is recognised as belonging to Allah Almighty. The people establish the government through their elected representatives. Law-making takes place under the guidance of the Holy Quran and Sunnah. Justice, equality, consultation and fundamental rights are protected in such a state.</p><h4>2. When and by whom was the Objectives Resolution presented?</h4><p>The Objectives Resolution was presented in the Constituent Assembly by Pakistan&#x27;s first Prime Minister, Liaquat Ali Khan. It was passed on 12 March 1949. It provided the basic principles for Pakistan&#x27;s future constitution. Later it was also made a substantive part of the Constitution of 1973.</p><h4>3. Describe the main features of the Objectives Resolution.</h4><p>The Objectives Resolution declared that sovereignty belongs to Allah Almighty and that the authority exercised by the people is a sacred trust. It promised democracy, freedom, equality, tolerance and social justice. Muslims were to be enabled to order their lives according to Islamic teachings. Minorities were guaranteed religious freedom and protection of their rights.</p><h4>4. What were the prominent Islamic provisions of the Constitution of 1956?</h4><p>Under the Constitution of 1956 the country was named the Islamic Republic of Pakistan. The President was required to be a Muslim. No law could be made repugnant to the Holy Quran and Sunnah. Arrangements were also made to bring existing laws into conformity with Islamic teachings.</p><h4>5. What was the position of Islamic provisions in the Constitution of 1962?</h4><p>In the Constitution of 1962 the country was at first named simply the Republic of Pakistan, but on public demand an amendment restored the name Islamic Republic of Pakistan. An Advisory Council of Islamic Ideology was set up under this constitution. Bringing laws into conformity with the Quran and Sunnah was also declared a constitutional objective. The system of government under this constitution was presidential.</p><h4>6. Describe the important Islamic provisions of the Constitution of 1973.</h4><p>Under the Constitution of 1973 Islam is the state religion and the Objectives Resolution is part of the Constitution. The President and the Prime Minister must be Muslims. No law can be made repugnant to the injunctions of the Holy Quran and Sunnah. The Council of Islamic Ideology and the Federal Shariat Court exist for this very purpose.</p><h4>7. What rights do minorities enjoy in Pakistan?</h4><p>The Constitution of Pakistan gives minorities freedom to profess their religion, establish places of worship and perform their religious rites. They enjoy protection of life and property and opportunities in education, employment and political representation. All citizens are equal before the law. Discrimination on the basis of religion is prohibited.</p><h4>8. What is the role of the Council of Islamic Ideology?</h4><p>The Council of Islamic Ideology is a constitutional body which makes recommendations to Parliament and the provincial assemblies. Its purpose is to provide guidance for bringing laws into conformity with the Quran and Sunnah. The Council can also give its opinion on proposed laws. The final authority of law-making, however, remains with the elected assemblies.</p><h4>9. What did Quaid-e-Azam say in his address to the Constituent Assembly on 11 August 1947?</h4><p>Quaid-e-Azam Muhammad Ali Jinnah addressed the Constituent Assembly on 11 August 1947. He made it clear that there would be rule of law in Pakistan and that all citizens would be equal. Every person was to enjoy religious freedom. This address fixed the democratic direction of the new state.</p><h4>10. What is the work of the Federal Shariat Court?</h4><p>The Federal Shariat Court examines laws and decides whether a law conforms to the injunctions of Islam or not. It is a constitutional court established for this purpose. Its work supports the principle that no law should be repugnant to the Quran and Sunnah. In this way it helps keep the legal system within Islamic limits.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Describe in detail the historical stages of the establishment of an Islamic democratic state in Pakistan.</h4><p>Pakistan came into being on 14 August 1947. At the time of independence the country faced great problems such as the rehabilitation of refugees, the formation of an administrative system, a shortage of financial resources and constitution-making. In his address to the Constituent Assembly on 11 August 1947, Quaid-e-Azam Muhammad Ali Jinnah made it clear that Pakistan would have the rule of law, that all citizens would be equal and that every person would enjoy religious freedom. This address fixed the democratic direction of the new state. After this, the Objectives Resolution was passed on 12 March 1949, in which the sovereignty of Allah Almighty, the authority of the people as a sacred trust, democracy, equality, tolerance and social justice were declared the basis of the constitution. This resolution was the first strong constitutional step towards the establishment of an Islamic democratic state.\n\nAfter long discussion, Pakistan&#x27;s first constitution came into force on 23 March 1956. Under it the country was named the Islamic Republic of Pakistan, a parliamentary system was adopted and fundamental rights were guaranteed. But because of political instability this constitution could not last long, and martial law was imposed in 1958. Then a new constitution was given in 1962, which included a presidential system and the concept of Basic Democracies. As a result of public pressure the country&#x27;s name was restored to the Islamic Republic of Pakistan and an Advisory Council of Islamic Ideology was set up.\n\nAfter the separation of East Pakistan in 1971, the need for a new constitution was felt keenly. With the agreement of all political parties, the Constitution of 1973 was prepared, and it came into force on 14 August 1973. This constitution gave a balanced form to the federal parliamentary system, provincial autonomy, fundamental rights, an independent judiciary and Islamic provisions. Thus the establishment of an Islamic democratic state in Pakistan was a gradual historical process in which the ideology of Pakistan, the struggle of the people, constitutional experiments and democratic consensus were all included. The real purpose of this process was to build a state where Islamic values and public representation work together in harmony to establish a system of justice and welfare for all citizens.</p><h4>2. Give a detailed review of the Islamic provisions of the Constitution of Pakistan, 1973.</h4><p>The Constitution of Pakistan, 1973, may be called a fine combination of Islamic and democratic principles. Its preamble contains the principles of the Objectives Resolution, according to which sovereignty belongs to Allah Almighty and the authority obtained by the people is a sacred trust. Later, through Article 2A, the Objectives Resolution was made a regular and effective part of the Constitution. Under Article 2, Islam is the state religion of Pakistan. Article 227 lays down that all existing laws shall be brought into conformity with the injunctions of the Holy Quran and the Sunnah of the Holy Prophet (peace be upon him), and that no law shall be enacted which is repugnant to such injunctions.\n\nFor this purpose the Council of Islamic Ideology was established, which makes recommendations to Parliament and the provincial assemblies. Likewise, the Federal Shariat Court examines laws and decides whether a law conforms to the injunctions of Islam or not. It is a constitutional condition for the President and the Prime Minister to be Muslims, and they also take the oath of their office in the light of Islamic teachings. The Constitution also includes principles such as the promotion of the Islamic way of life, the teaching of the Holy Quran and Islamiat, the teaching of the Arabic language, the system of Zakat and Ushr and the elimination of Riba (interest). Article 31 places on the state the responsibility of enabling Muslims to order their lives according to Islamic teachings.\n\nAlong with this, the Constitution also protects the rights of minorities and gives them religious freedom, which is fully in keeping with Islamic tolerance. The provisions on fundamental rights, equality before the law and social justice also strengthen the Islamic concept of justice. However, the real success of these provisions does not depend merely on their being written in the Constitution, but on their honest implementation. If Islamic principles are given practical shape in law-making, the judicial system, education, the economy and administration, Pakistan can become a truly Islamic welfare democratic state. The Constitution has provided the framework; it is now the duty of the rulers and the citizens to act upon it with sincerity so that its benefits reach every section of society.</p><h4>3. Describe the features of democracy in an Islamic democratic state and the ways to strengthen it.</h4><p>The basic principle of democracy is that the government should be established with the consent of the people and that the rulers should be answerable to the people. In an Islamic democratic state this concept is further strengthened by the principles of consultation, trust, justice and accountability. Pakistan has a federal parliamentary system in which the National Assembly and the Senate make laws, the Prime Minister and the cabinet run the administration, and the judiciary interprets and protects the Constitution. The provincial assemblies and local governments provide representation to the people at the lower level. Free and fair elections, freedom of expression, a free press, the activity of political parties and fundamental rights are important features of democracy. In Islam the ruler is regarded as a servant and trustee of the people, so power cannot be used for personal benefit.\n\nTo strengthen democracy, it is first necessary to establish the supremacy of the Constitution, so that no individual or institution is above the law. Elections should be transparent, the voter should be educated and well informed, and political parties should adopt democratic traditions within themselves as well. The judiciary should be independent, accountability should be without discrimination, and corruption should be eliminated. By increasing education, economic justice and opportunities of employment, the people&#x27;s trust in the democratic system becomes stronger. Protection of the rights of minorities and weaker sections is also necessary, because democracy does not mean only the rule of the majority; it also means the protection of the rights of all. Tolerance, respect for difference of opinion and giving preference to the national interest over personal or party interest are the foundations of democratic culture.\n\nIf the people, the political leadership and the state institutions remain within their respective spheres and act upon the Constitution, the Islamic democratic system in Pakistan can become stable. In this way the country can move forward on the path of progress, peace and prosperity, and the true purpose of an Islamic democratic state, namely justice and welfare for every citizen, can be achieved.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>In an Islamic democratic state sovereignty belongs to Allah Almighty, and the people&#x27;s representatives govern as trustees.</li><li>The Objectives Resolution was passed on 12 March 1949 and fixed the basic direction of the future constitution.</li><li>The Objectives Resolution declared democracy, freedom, equality, tolerance and social justice, as enunciated by Islam, to be the foundation of the state.</li><li>Under the Constitution of 1956 the country was named the Islamic Republic of Pakistan and a parliamentary system was introduced.</li><li>The Constitution of 1962 adopted a presidential system; later an amendment restored the name Islamic Republic of Pakistan.</li><li>The Constitution of 1973 came into force on 14 August 1973 and is Pakistan&#x27;s present consensus constitution.</li><li>Under Article 2 of the Constitution of 1973, Islam is the state religion of Pakistan.</li><li>Articles 8 to 28 of the Constitution lay down the fundamental rights of citizens.</li><li>Article 227 provides that no law shall be made repugnant to the Holy Quran and Sunnah and that existing laws shall be brought into conformity with them.</li><li>The Council of Islamic Ideology makes recommendations for bringing laws into conformity with the Quran and Sunnah.</li><li>The Federal Shariat Court examines whether laws conform to the injunctions of Islam.</li><li>Minorities enjoy religious freedom and protection of their rights, which is in keeping with Islamic tolerance.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "The Land of Pakistan",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>The Land of Pakistan</h4><p>Pakistan is an important country of South Asia whose land is rich in natural beauty, geographical variety and economic possibilities. It lies roughly between 23.5 degrees and 37 degrees north latitude and 60.5 degrees and 77 degrees east longitude. To its east lies India, to its west and north-west Afghanistan, to its south-west Iran and to its north-east China, while in the south the Arabian Sea gives it a sea route to the outside world. The total area of Pakistan is about 881,913 square kilometres. Here some of the highest mountain ranges of the world, green plains, vast deserts, high plateaus and a long coastline are found together in one country. The River Indus and its tributaries are the lifeline of the country&#x27;s agriculture and economy. The climate also differs from region to region: in some areas there is snowfall, in others intense heat, and in others the monsoon rains support agriculture. In this chapter we shall study Pakistan&#x27;s location, its borders, its physical regions, its rivers, its climate and its natural resources, so that we may understand the importance of our homeland and learn how its blessings can be used wisely for the progress and prosperity of the nation.</p><h4>Key Points</h4><ul><li>Pakistan is situated in South Asia and its total area is about 881,913 square kilometres.</li><li>Pakistan&#x27;s neighbouring countries are India, Afghanistan, Iran and China, while the Arabian Sea lies to its south.</li><li>Pakistan&#x27;s border with Afghanistan is called the Durand Line and is about 2,430 kilometres long.</li><li>The northern mountains include the Himalaya, Karakoram and Hindu Kush ranges.</li><li>K-2 is the highest peak of Pakistan and the second highest peak in the world, with a height of 8,611 metres.</li><li>Important passes in the western mountains include Khyber, Bolan, Gomal and Tochi.</li><li>The Indus plain is Pakistan&#x27;s most fertile and most densely populated region.</li><li>Thar, Cholistan and Thal are Pakistan&#x27;s famous desert areas.</li><li>Pakistan&#x27;s coastline is about 1,046 kilometres long, and Karachi and Gwadar are its important ports.</li><li>Pakistan&#x27;s climate is mostly hot and dry, while the monsoon is the main rainy season.</li><li>Balochistan is the largest province by area, while Punjab is the largest by population.</li><li>The River Indus is Pakistan&#x27;s largest river, and Tarbela Dam is built on it, while Mangla Dam is built on the River Jhelum.</li></ul>",
+     "mcqs": [
+      {
+       "q": "What is the approximate total area of Pakistan?",
+       "options": [
+        "700,000 square kilometres",
+        "881,913 square kilometres",
+        "950,000 square kilometres",
+        "1,000,000 square kilometres"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 881,913 square kilometres."
+      },
+      {
+       "q": "Which sea lies to the south of Pakistan?",
+       "options": [
+        "Red Sea",
+        "Indian Ocean",
+        "Arabian Sea",
+        "Bay of Bengal"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Arabian Sea."
+      },
+      {
+       "q": "What is Pakistan's border with Afghanistan called?",
+       "options": [
+        "Radcliffe Line",
+        "Durand Line",
+        "McMahon Line",
+        "Line of Control"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Durand Line."
+      },
+      {
+       "q": "Which is the highest peak of Pakistan?",
+       "options": [
+        "Nanga Parbat",
+        "Rakaposhi",
+        "K-2",
+        "Tirich Mir"
+       ],
+       "answer": 2,
+       "why": "Correct answer: K-2."
+      },
+      {
+       "q": "What is the height of K-2?",
+       "options": [
+        "7,708 metres",
+        "8,126 metres",
+        "8,611 metres",
+        "8,848 metres"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 8,611 metres."
+      },
+      {
+       "q": "Which is the highest peak of the Hindu Kush?",
+       "options": [
+        "Tirich Mir",
+        "K-2",
+        "Nanga Parbat",
+        "Broad Peak"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Tirich Mir."
+      },
+      {
+       "q": "Which is the largest river of Pakistan?",
+       "options": [
+        "River Jhelum",
+        "River Chenab",
+        "River Indus",
+        "River Ravi"
+       ],
+       "answer": 2,
+       "why": "Correct answer: River Indus."
+      },
+      {
+       "q": "On which river is Tarbela Dam situated?",
+       "options": [
+        "River Jhelum",
+        "River Indus",
+        "River Kabul",
+        "River Sutlej"
+       ],
+       "answer": 1,
+       "why": "Correct answer: River Indus."
+      },
+      {
+       "q": "On which river was Mangla Dam built?",
+       "options": [
+        "River Chenab",
+        "River Ravi",
+        "River Jhelum",
+        "River Indus"
+       ],
+       "answer": 2,
+       "why": "Correct answer: River Jhelum."
+      },
+      {
+       "q": "Which is the largest province of Pakistan by area?",
+       "options": [
+        "Punjab",
+        "Sindh",
+        "Khyber Pakhtunkhwa",
+        "Balochistan"
+       ],
+       "answer": 3,
+       "why": "Correct answer: Balochistan."
+      },
+      {
+       "q": "Which is the largest province of Pakistan by population?",
+       "options": [
+        "Punjab",
+        "Sindh",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Punjab."
+      },
+      {
+       "q": "Which is the famous desert of Sindh?",
+       "options": [
+        "Cholistan",
+        "Thal",
+        "Thar",
+        "Kharan"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Thar."
+      },
+      {
+       "q": "With which country does the Khyber Pass connect Pakistan?",
+       "options": [
+        "Iran",
+        "China",
+        "India",
+        "Afghanistan"
+       ],
+       "answer": 3,
+       "why": "Correct answer: Afghanistan."
+      },
+      {
+       "q": "In which province is Gwadar port situated?",
+       "options": [
+        "Sindh",
+        "Balochistan",
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Balochistan."
+      },
+      {
+       "q": "In which months do monsoon rains generally fall in Pakistan?",
+       "options": [
+        "January to March",
+        "April to June",
+        "July to September",
+        "October to December"
+       ],
+       "answer": 2,
+       "why": "Correct answer: July to September."
+      },
+      {
+       "q": "What is the approximate length of Pakistan's coastline?",
+       "options": [
+        "500 kilometres",
+        "1,046 kilometres",
+        "1,500 kilometres",
+        "2,430 kilometres"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1,046 kilometres."
+      },
+      {
+       "q": "Which country lies to the east of Pakistan?",
+       "options": [
+        "Iran",
+        "Afghanistan",
+        "India",
+        "China"
+       ],
+       "answer": 2,
+       "why": "Correct answer: India."
+      },
+      {
+       "q": "From which region does the River Indus rise?",
+       "options": [
+        "Tibet",
+        "Balochistan",
+        "Potohar",
+        "Thar"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Tibet."
+      },
+      {
+       "q": "Islamabad and Rawalpindi are situated on which plateau?",
+       "options": [
+        "Balochistan plateau",
+        "Potohar plateau",
+        "Deccan plateau",
+        "Tibetan plateau"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Potohar plateau."
+      },
+      {
+       "q": "Which of the following is an eastern tributary of the Indus?",
+       "options": [
+        "River Kabul",
+        "River Swat",
+        "River Chenab",
+        "River Gomal"
+       ],
+       "answer": 2,
+       "why": "Correct answer: River Chenab."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. Describe the location and borders of Pakistan.</h4><p>Pakistan is situated in South Asia. India lies to its east, Afghanistan to its west and north-west, Iran to its south-west and China to its north-east. The Arabian Sea lies to its south. This location gives Pakistan great importance for trade, defence and regional links.</p><h4>2. What is the area of Pakistan and which are its large provinces?</h4><p>The total area of Pakistan is about 881,913 square kilometres. By area Balochistan is the largest province, while by population Punjab is the largest province. The other provinces are Sindh and Khyber Pakhtunkhwa. Islamabad is the federal capital.</p><h4>3. Describe the importance of the northern mountain ranges.</h4><p>The high mountains of the Himalaya, Karakoram and Hindu Kush are situated in the northern region. Famous peaks such as K-2, Nanga Parbat and Rakaposhi are found here. These mountains are an important source of glaciers, rivers, forests and tourism. They also serve as a natural defensive wall in the north.</p><h4>4. Which are the important passes of the western mountains?</h4><p>In the western mountain ranges the Khyber, Bolan, Gomal, Tochi and Kurram passes are important. The Khyber Pass connects Pakistan with Afghanistan. The Bolan Pass is an important route linking Balochistan with the rest of the country. In historical times these passes were used for trade and movement.</p><h4>5. What is the importance of the Indus plain?</h4><p>The River Indus and its tributaries have formed a vast fertile plain. Wheat, cotton, rice, sugarcane and other crops are produced here. The canal system has made this region one of the great irrigated regions of the world. Most of the country&#x27;s population also lives in this plain.</p><h4>6. Which are the desert areas of Pakistan?</h4><p>Thar in Sindh, Cholistan and Thal in Punjab, and some parts of Balochistan are dry and desert areas. Rainfall is low in these areas and the temperature remains high. Livestock rearing is an important means of livelihood in Thar. The coal reserves of Thar are very important for Pakistan&#x27;s energy needs.</p><h4>7. Describe the importance of Pakistan&#x27;s coastal area and ports.</h4><p>Pakistan&#x27;s coastline along the Arabian Sea is about 1,046 kilometres long. Karachi is the country&#x27;s largest port and commercial centre. Gwadar is a deep-sea port which is important for regional trade. The coastal areas are also a source of fishing, salt making and sea trade.</p><h4>8. Describe the features of Pakistan&#x27;s climate.</h4><p>Pakistan&#x27;s climate is mostly hot and dry, but it varies greatly from region to region. There is cold and snowfall in the northern mountains. Heat is intense in the plains. Monsoon rains fall from July to September and are very important for agriculture.</p><h4>9. Why is the River Indus called the lifeline of Pakistan?</h4><p>The River Indus is Pakistan&#x27;s largest and most important river. Its water irrigates the plains of Punjab and Sindh through canals, barrages and dams. It supports agriculture, drinking water supply and industry. Dams on it and its tributaries also produce cheap hydroelectric power.</p><h4>10. What is the importance of Gwadar port?</h4><p>Gwadar is a deep-sea port situated in Balochistan on the Arabian Sea coast. It can provide a short trade route for China, Central Asia and the Middle East. It connects Pakistan with world trade through the open sea. Its development can increase trade, employment and the strength of the economy.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Describe in detail the physical regions of Pakistan.</h4><p>In physical terms Pakistan can be divided into several major regions. The first region is the northern mountains, which include the Himalaya, Karakoram and Hindu Kush ranges. Some of the highest peaks of the world are situated here, among which K-2, Nanga Parbat, Gasherbrum and Rakaposhi are prominent. Large glaciers exist in these mountains, from which the River Indus and its tributaries obtain water. This region is important for forests, minerals, tourism and hydroelectric power. The second region is the western mountains, which spread through Khyber Pakhtunkhwa and Balochistan. They include the Safed Koh, the hills of Waziristan, and the Sulaiman and Kirthar ranges. Passes such as Khyber and Bolan provide routes through these mountains.\n\nThe third region is the Balochistan plateau, which is dry, rocky and rich in mineral resources. The fourth region is the Potohar plateau, where Islamabad and Rawalpindi are situated and where rainfall is comparatively higher. The fifth and most important region is the Indus plain, which spreads over a vast area of Punjab and Sindh. This fertile plain is the centre of agriculture, industry, population and communications. Besides these, the deserts of Thar, Cholistan and Thal are also an important part of Pakistan&#x27;s physical map. Finally there are the coastal plain and the Makran coast, where ports such as Karachi and Gwadar are situated.\n\nThe variety of all these regions has given Pakistan wide opportunities in agriculture, energy, minerals, tourism and trade. The northern mountains supply water and power, the plains produce food and cotton, the plateau and western mountains hold minerals, the deserts hold coal and livestock, and the coast opens the door to world trade. If these natural resources are used with planning and with protection of the environment, the country&#x27;s economy can become strong and the standard of life of the people can improve. For this reason a proper understanding of the physical regions of Pakistan is essential for every student and citizen.</p><h4>2. Describe the importance of the River Indus and its tributaries for Pakistan.</h4><p>The River Indus is Pakistan&#x27;s largest and most important river. It rises in the region of Tibet, passes through Gilgit-Baltistan and Khyber Pakhtunkhwa, irrigates the plains of Punjab and Sindh, and finally falls into the Arabian Sea. Its eastern tributaries include the Jhelum, Chenab, Ravi, Beas and Sutlej, while its western tributaries include the Kabul, Swat, Kurram and Gomal. Over millions of years these rivers deposited fertile soil and formed a vast plain. Pakistan&#x27;s agriculture depends to a great extent on the water of these rivers. Through canals, barrages and dams, irrigation is provided to crores of acres of land. Wheat, cotton, rice, sugarcane, maize, fruits and vegetables are all produced because of this system.\n\nTarbela, Mangla and other dams store water and also generate cheap hydroelectric power. The Indus river system is also important for controlling floods, supplying drinking water and serving industries. In the Indus delta, the mangrove forests and fishing also depend on the fresh water of the river. However, this system faces dangers from a growing population, wastage of water, climate change and the melting of glaciers. Fair distribution of water is also necessary for agreement among the provinces and for national unity.\n\nIf modern irrigation, the construction of dams, the repair of canals and the habit of saving water are promoted, the River Indus will remain a source of prosperity for coming generations as well. Water must be used carefully in homes, farms and factories, and losses in canals must be reduced. For all these reasons the River Indus is rightly called the lifeline of Pakistan, and its protection and wise use are a national duty. The river also supports fish, trees and wildlife along its banks, and its delta protects the coast from the sea. Towns and villages on its banks depend on it for daily life. By keeping the river clean and using its water fairly, we can protect the food, power and prosperity of the whole country for the future.</p><h4>3. Describe the geographical, commercial and defensive importance of Pakistan&#x27;s location.</h4><p>Pakistan&#x27;s location places it among the most important countries of Asia. It is a natural bridge of contact between South Asia, Central Asia, the Middle East and China. In the north-east, the border with China and the Karakoram Highway are an important means of trade and friendship between the two countries. In the west, access to the Central Asian states is possible through Afghanistan, while the border with Iran provides opportunities for energy and trade. In the east, the long border with India is very sensitive from the defensive and political point of view. In the south, the Arabian Sea gives Pakistan access to the open sea, through which the ports of Karachi and Gwadar are linked with world trade. Gwadar port can become a short trade route for China, Central Asia and the Middle East.\n\nPakistan&#x27;s northern and western mountains serve as a natural defensive barrier, while the passes have been historical routes of movement. Because of this very location, Pakistan can play an important role in regional politics, the transmission of energy, trade and the establishment of peace. However, responsibilities are also attached to this importance. The protection of the borders, good relations with neighbouring countries, prevention of terrorism and smuggling, and the development of trade routes are all necessary.\n\nIf Pakistan uses its location wisely, the country can become a centre of regional trade, employment can increase and the economy can gain new strength. Roads, railways and ports must be developed so that goods can move quickly between the coast, the plains and the neighbouring regions. Therefore it can be said that the land of Pakistan is not merely a piece of earth, but a valuable asset of natural resources, trade opportunities and national honour, whose protection and development are the responsibility of every citizen. Students should understand this importance so that they value their homeland, respect its borders and take part in its progress with honesty, hard work and national unity in every field of life.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>Pakistan is situated in South Asia and its total area is about 881,913 square kilometres.</li><li>Pakistan&#x27;s neighbouring countries are India, Afghanistan, Iran and China, while the Arabian Sea lies to its south.</li><li>Pakistan&#x27;s border with Afghanistan is called the Durand Line and is about 2,430 kilometres long.</li><li>The northern mountains include the Himalaya, Karakoram and Hindu Kush ranges.</li><li>K-2 is the highest peak of Pakistan and the second highest peak in the world, with a height of 8,611 metres.</li><li>Important passes in the western mountains include Khyber, Bolan, Gomal and Tochi.</li><li>The Indus plain is Pakistan&#x27;s most fertile and most densely populated region.</li><li>Thar, Cholistan and Thal are Pakistan&#x27;s famous desert areas.</li><li>Pakistan&#x27;s coastline is about 1,046 kilometres long, and Karachi and Gwadar are its important ports.</li><li>Pakistan&#x27;s climate is mostly hot and dry, while the monsoon is the main rainy season.</li><li>Balochistan is the largest province by area, while Punjab is the largest by population.</li><li>The River Indus is Pakistan&#x27;s largest river, and Tarbela Dam is built on it, while Mangla Dam is built on the River Jhelum.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "The Culture of Pakistan",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>The Culture of Pakistan</h4><p>Culture means the complete way of life of a people. It includes their beliefs, values, customs, dress, food, language, literature, art, festivals and the manner in which they treat one another in daily life. The culture of Pakistan is rich and colourful, yet it has a clear unity. Its roots lie in the ancient civilisation of the Indus Valley, in the teachings of Islam, and in the local traditions of its different regions. People in Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Kashmir speak different languages and have their own dress, music, food and festivals. Even so, Islam, the national flag, the Urdu language and a shared history of struggle join them into one nation. Pakistani society gives great importance to the family, respect for elders, hospitality, generosity, modesty, simplicity and brotherhood. Weddings, the two Eids, Eid Milad-un-Nabi, Basant, folk fairs and the urs of Sufi saints are an important part of social life. Places such as Mohenjo-daro, Taxila, Makli, Lahore Fort and Badshahi Mosque remind us of our civilisational greatness. In this chapter we study the foundations of Pakistani culture, its regional colours, and its role in national unity, so that we may understand our identity and protect it for coming generations.</p><h4>Key Points</h4><ul><li>Culture is the sum of a nation&#x27;s beliefs, values, customs, dress, food, language, literature and art.</li><li>Pakistani culture rests on Islamic teachings, the ancient Indus Valley civilisation and local regional traditions.</li><li>The regional cultures of Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Kashmir together form the national culture.</li><li>Shalwar kameez is the national dress of Pakistan, while ajrak, turbans, waistcoats and regional caps show local identity.</li><li>A strong family system, respect for elders, hospitality and brotherhood are leading values of Pakistani society.</li><li>Eid-ul-Fitr, Eid-ul-Adha, Eid Milad-un-Nabi, Pakistan Day and Independence Day are major religious and national festivals.</li><li>Sufi poets such as Shah Abdul Latif Bhittai, Bulleh Shah, Rahman Baba and Sachal Sarmast preached love and tolerance.</li><li>Folk music, qawwali, dhamal, bhangra, jhoomar and attan are fine examples of regional art and culture.</li><li>Mohenjo-daro, Harappa, Taxila, Makli, Lahore Fort and Mazar-e-Quaid are our historical and civilisational heritage.</li><li>Despite cultural diversity, Islam, Urdu and a shared history bind Pakistanis together in national unity.</li><li>Foods and crafts such as biryani, sajji, chapli kebab, ajrak, embroidery and truck art express regional identity.</li><li>Education, media, folk festivals and protection of historic sites are necessary to preserve Pakistani culture in the modern age.</li></ul>",
+     "mcqs": [
+      {
+       "q": "What is the national dress of Pakistan?",
+       "options": [
+        "Shalwar kameez",
+        "Pant shirt",
+        "Dhoti kurta",
+        "Abaya"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Shalwar kameez."
+      },
+      {
+       "q": "In which province is Mohenjo-daro located?",
+       "options": [
+        "Punjab",
+        "Sindh",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Sindh."
+      },
+      {
+       "q": "Ajrak is the cultural identity of which region?",
+       "options": [
+        "Kashmir",
+        "Gilgit",
+        "Sindh",
+        "Punjab"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Sindh."
+      },
+      {
+       "q": "Shah Abdul Latif Bhittai is a great Sufi poet of which language?",
+       "options": [
+        "Pashto",
+        "Sindhi",
+        "Balochi",
+        "Saraiki"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Sindhi."
+      },
+      {
+       "q": "Bulleh Shah belongs to which culture?",
+       "options": [
+        "Punjabi",
+        "Sindhi",
+        "Balochi",
+        "Kashmiri"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Punjabi."
+      },
+      {
+       "q": "Rahman Baba is a poet of which language?",
+       "options": [
+        "Urdu",
+        "Punjabi",
+        "Pashto",
+        "Brahui"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Pashto."
+      },
+      {
+       "q": "Which is the most prominent value in Pashtunwali?",
+       "options": [
+        "Hospitality",
+        "Trade",
+        "Agriculture",
+        "Tourism"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Hospitality."
+      },
+      {
+       "q": "Bhangra is the famous folk dance of which region?",
+       "options": [
+        "Sindh",
+        "Punjab",
+        "Balochistan",
+        "Kashmir"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Punjab."
+      },
+      {
+       "q": "Attan is the traditional dance of which people?",
+       "options": [
+        "Baloch",
+        "Sindhi",
+        "Pashtun",
+        "Kashmiri"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Pashtun."
+      },
+      {
+       "q": "Where is Badshahi Mosque located?",
+       "options": [
+        "Karachi",
+        "Lahore",
+        "Peshawar",
+        "Quetta"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Lahore."
+      },
+      {
+       "q": "Near which city is the historical Makli graveyard?",
+       "options": [
+        "Thatta",
+        "Multan",
+        "Sukkur",
+        "Bahawalpur"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Thatta."
+      },
+      {
+       "q": "Eid-ul-Fitr is celebrated at the end of which month?",
+       "options": [
+        "Muharram",
+        "Ramadan",
+        "Shaban",
+        "Zil-Hajj"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Ramadan."
+      },
+      {
+       "q": "In which city is the national institution Lok Virsa located?",
+       "options": [
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Quetta"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Islamabad."
+      },
+      {
+       "q": "Sajji is the famous food of which region?",
+       "options": [
+        "Punjab",
+        "Sindh",
+        "Balochistan",
+        "Kashmir"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Balochistan."
+      },
+      {
+       "q": "What is the greatest feature of Pakistani culture?",
+       "options": [
+        "Unity in diversity",
+        "Only one language",
+        "Only one dress",
+        "No festivals"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Unity in diversity."
+      },
+      {
+       "q": "Harappa is located in which province?",
+       "options": [
+        "Sindh",
+        "Punjab",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Punjab."
+      },
+      {
+       "q": "Chapli kebab is most closely associated with which province?",
+       "options": [
+        "Khyber Pakhtunkhwa",
+        "Sindh",
+        "Azad Kashmir",
+        "Gilgit-Baltistan"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Khyber Pakhtunkhwa."
+      },
+      {
+       "q": "The Sindhi cap is a cultural symbol of which province?",
+       "options": [
+        "Punjab",
+        "Sindh",
+        "Balochistan",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Sindh."
+      },
+      {
+       "q": "Truck art is a famous folk art of which country?",
+       "options": [
+        "Pakistan",
+        "Nepal",
+        "Sri Lanka",
+        "Bhutan"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Pakistan."
+      },
+      {
+       "q": "Polo is especially popular in which region of Pakistan?",
+       "options": [
+        "Gilgit-Baltistan",
+        "Thar",
+        "Cholistan",
+        "Makran coast"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Gilgit-Baltistan."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. Define culture.</h4><p>Culture means the beliefs, values, customs, language, dress, food, literature, art and way of life of a nation. It teaches a person how to live in society, how to speak and behave, and how to celebrate joy and face sorrow. Culture passes from one generation to the next, though it also changes slowly with time. In this way, culture becomes the identity and recognition of a people.</p><h4>2. What are the foundations of Pakistani culture?</h4><p>Pakistani culture has three main foundations: the teachings of Islam, the ancient civilisation of the Indus Valley, and the local traditions of different regions. Islam gave us the values of brotherhood, equality, modesty and justice. The ancient civilisation left us a heritage of city life, architecture and handicrafts. Regional traditions made this culture colourful and diverse, giving each area its own language, dress and customs.</p><h4>3. Write the salient features of Sindhi culture.</h4><p>Sindhi culture is famous for love, tolerance and hospitality. Ajrak and the Sindhi cap are its well-known symbols. Shah Abdul Latif Bhittai and Sachal Sarmast are its great Sufi poets, whose verses still guide people towards peace and humanity. Mohenjo-daro, Makli and Bhit Shah are important historical and spiritual centres of this culture, while rilli work and folk music add to its beauty.</p><h4>4. Describe the features of Punjabi culture.</h4><p>Punjabi culture is full of life, hard work and hospitality. Bhangra, luddi, folk songs and village fairs are its special marks. Bulleh Shah, Waris Shah and Mian Muhammad Bakhsh are its famous Sufi poets. Basant and Baisakhi are celebrated with enthusiasm, and foods such as sarson ka saag with makki ki roti are a well-known part of Punjabi life and identity.</p><h4>5. What is meant by Pashtunwali in Pashtun culture?</h4><p>Pashtunwali is the traditional code of honour of Pashtun society. It includes hospitality, giving shelter to one who seeks it, honour and dignity, bravery, loyalty and respect for elders. The hujra is the centre of Pashtun social life, where guests are served and important matters are discussed. Attan is the famous traditional dance of the Pashtuns, performed at weddings and celebrations.</p><h4>6. Write the salient features of Baloch culture.</h4><p>Baloch culture is based on simplicity, bravery, loyalty and hospitality. Balochi dress, fine embroidery, handicrafts and folk music are its identity. The Sibi Mela and other folk fairs are an important part of social life, bringing people and livestock traders together. The remains of Mehrgarh bear witness to the ancient civilisation of this region, showing that its cultural roots are thousands of years old.</p><h4>7. What are the important festivals of Pakistan?</h4><p>Eid-ul-Fitr and Eid-ul-Adha are the two greatest religious festivals of Pakistan. Eid Milad-un-Nabi, Shab-e-Barat and Muharram are also observed with devotion. Pakistan Day, Independence Day and Quaid Day are national festivals that remind us of our freedom struggle. Basant, folk fairs and the urs of Sufi saints keep regional culture alive and bring communities together in happiness.</p><h4>8. What is the role of culture in national unity?</h4><p>Culture brings the people of different regions closer to one another. Shared Islamic values, the Urdu language, national festivals and sports create brotherhood among Pakistanis. When we respect one another&#x27;s language, dress and customs, prejudice decreases and trust increases. In this way cultural diversity does not divide the nation; instead, it becomes a source of national strength, beauty and pride.</p><h4>9. Name some important historical and cultural heritage sites of Pakistan.</h4><p>Mohenjo-daro and Harappa show the greatness of the Indus Valley civilisation. Taxila is famous for its ancient university and Buddhist remains, while Makli near Thatta is a vast historical graveyard. Lahore Fort and Badshahi Mosque represent Mughal architecture at its best. Mazar-e-Quaid in Karachi is a national symbol. These places are our shared heritage and must be protected.</p><h4>10. How can Pakistani culture be preserved in the modern age?</h4><p>Culture can be preserved through education, media and practical support for artists and craftsmen. The curriculum should include Pakistani culture, Sufi poets and regional traditions, and schools should hold cultural days and folk programmes. Historic buildings must be repaired and museums improved. Craftsmen need training, loans and access to markets, while media should present quality programmes based on our own values.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Describe in detail the salient features of the culture of Pakistan.</h4><p>The culture of Pakistan is counted among the ancient and colourful cultures of the world. Its greatest feature is that it is a beautiful blend of Islamic teachings, the old civilisation of the Indus Valley, and the local traditions of different regions. Islam gave Pakistani society the values of the oneness of Allah, prophethood, brotherhood, equality, justice, modesty and service to humanity. Mosques, madrasas, khanqahs and the shrines of Sufi saints are centres of our spiritual life. Ramadan, the two Eids, Milad and the gatherings of Muharram create religious spirit and brotherhood among people. Charity, helping the poor and caring for neighbours are also living parts of this Islamic character.\n\nThe second feature is the strength of the family system. The tradition of the joint family still exists in Pakistan, where parents, children and elders support one another in happiness and difficulty. Respect for elders, service to parents, love for children and good treatment of relatives are an important part of our culture. In wedding customs, mehndi, barat, walima and prayers join two families together. Hospitality is also a world-famous mark of Pakistani culture; a guest is considered a blessing from Allah and is served in the best possible way, even by families of modest means.\n\nThe third feature is regional diversity. The bhangra and folk music of Punjab, the ajrak and Sufi poetry of Sindh, the Pashtunwali and attan of Khyber Pakhtunkhwa, the handicrafts and simplicity of Balochistan, the mountain traditions of Gilgit-Baltistan and the fine crafts of Kashmir together enrich the national culture. Every region has its own dress, food, language and festivals, yet all are Pakistanis. Shalwar kameez is worn all over the country as the national dress. Among foods, biryani, nihari, sajji, chapli kebab, sarson ka saag and Sindhi biryani are famous and loved everywhere.\n\nThe fourth feature is its wealth of literature, art and architecture. Poets such as Allama Iqbal, Faiz Ahmed Faiz, Shah Abdul Latif Bhittai, Bulleh Shah, Rahman Baba and Khushal Khan Khattak trained our minds and hearts. Qawwali, ghazal, folk songs, truck art, calligraphy and painting are our artistic identity. Mohenjo-daro, Harappa, Taxila, Makli, Lahore Fort, Badshahi Mosque and Mazar-e-Quaid are signs of our civilisational greatness. These works show that our people have always valued knowledge, beauty and craftsmanship.\n\nIn the end, it can be said that Pakistani culture is a fine example of unity in diversity. If we protect our values, respect regional cultures and introduce the new generation to our heritage, our national identity will remain strong. A nation that knows its culture walks into the future with confidence, and Pakistan will gain honour and dignity in the world.</p><h4>2. Review the regional cultures of Pakistan and explain how diversity strengthens national unity.</h4><p>Pakistan is a country of many languages, dresses and traditions, but this very diversity is its beauty and strength. Punjab is a large province by population, where Punjabi and Saraiki are spoken. Its people are hardworking, lively and hospitable. Bhangra, luddi, folk fairs, Basant and Sufi poetry are the identity of Punjabi culture. Waris Shah&#x27;s Heer and Bulleh Shah&#x27;s kafis still join the hearts of people. Lahore, Multan and Faisalabad are important centres of this culture, famous for food, gardens, shrines and lively bazaars.\n\nSindh is the heir of the ancient Indus Valley civilisation, and Mohenjo-daro is proof of its antiquity. Sindhi people are known for love, peace and tolerance. Ajrak, the Sindhi cap, rilli and the urs of Sufi saints are the pride of this culture. In his poetry, Shah Abdul Latif Bhittai gave lasting life to the woman, farmer, boatman and common person of Sindh. Karachi, Hyderabad, Sukkur and Larkana are notable cities of Sindhi culture, while the river Indus remains its lifeline.\n\nThe culture of Khyber Pakhtunkhwa is built on Pashtunwali, which includes hospitality, honour, bravery and giving shelter. The hujra, attan, chapli kebab and Peshawari chappal are its marks. Rahman Baba and Khushal Khan Khattak are great names in Pashto literature. Balochistan is the largest province by area, where Balochi, Brahui and Pashto are spoken. Simplicity, loyalty, handicrafts, embroidery and folk music are prominent there, and sajji and the Sibi Mela are famous symbols of Baloch culture.\n\nGilgit-Baltistan and Azad Kashmir are guardians of mountain culture. Shina, Balti, Kashmiri and Pahari languages, beautiful valleys, handicrafts, walnut-wood work and hospitality are the identity of these areas. Polo and local fairs give life to their social gatherings. Their people face hard weather and difficult terrain with patience and courage, and their respect for guests is well known to every visitor.\n\nAll these regional cultures, though different, are joined with one another. Islam, the Urdu language, the national flag, the national anthem, cricket and the shared struggle for freedom thread everyone into one string. When a Punjabi respects Sindhi ajrak, a Sindhi praises Pashtun hospitality and a Baloch likes Kashmiri handicrafts, love increases. Education, media, national festivals and inter-provincial contacts can strengthen this unity further. In this way, cultural diversity becomes not a cause of division but a source of national strength and beauty.</p><h4>3. Describe the challenges faced by Pakistani culture in the modern age and the steps needed for its preservation.</h4><p>In the modern age the world has become a global village. The internet, social media, foreign films and advertisements are deeply affecting our lives. This has some benefits, such as easy access to knowledge and contact with the world, but it has also created cultural challenges. The new generation sometimes considers its own language, dress and traditions old-fashioned and begins to blindly copy a Western way of life. The unnecessary use of English is increasing in place of Urdu and regional languages. The joint family is weakening, distance from elders is growing, and materialism has harmed simplicity and contentment.\n\nThe second challenge is the protection of historical heritage. Many old buildings, forts, shrines and archaeological sites are being damaged because of poor care. Folk artists, craftsmen and traditional skilled workers face economic difficulties. If the government and society do not support them, crafts such as ajrak, khaddar, Balochi embroidery, Kashmiri shawls and truck art may disappear. The unplanned growth of cities is also harming historical places, and pollution and encroachment threaten sites that took centuries to build.\n\nFor the preservation of culture, education must first be used as a means. Pakistani culture, Sufi poets, national heroes and regional traditions should be given a proper place in the curriculum. Cultural days, folk fairs, Urdu debates and programmes in regional languages should be held in schools and colleges. Children should gain skill in both their mother tongue and Urdu so that they remain connected to their roots. Parents should become practical examples of values, respect and simplicity at home, because children learn more from conduct than from words.\n\nThe government should protect archaeological sites, improve museums and strengthen institutions such as Lok Virsa. Craftsmen should be given loans, training and access to international markets so that their work earns a fair price. The media should present quality dramas, documentaries and programmes on Pakistani culture and avoid immoral content. Social media can also be used for a positive purpose, for example when young people present their regional culture before the world with pride and correct information.\n\nThe conclusion is that running away from modernity is not the solution; real success is to progress while keeping our identity. A nation that forgets its culture loses its recognition. If we keep our Islamic and Pakistani values alive along with knowledge, technology and economic progress, our culture will remain safe for the coming generations and will continue to give us dignity among the nations of the world.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>Culture is the sum of a nation&#x27;s beliefs, values, customs, dress, food, language, literature and art.</li><li>Pakistani culture rests on Islamic teachings, the ancient Indus Valley civilisation and local regional traditions.</li><li>The regional cultures of Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Gilgit-Baltistan and Azad Kashmir together form the national culture.</li><li>Shalwar kameez is the national dress of Pakistan, while ajrak, turbans, waistcoats and regional caps show local identity.</li><li>A strong family system, respect for elders, hospitality and brotherhood are leading values of Pakistani society.</li><li>Eid-ul-Fitr, Eid-ul-Adha, Eid Milad-un-Nabi, Pakistan Day and Independence Day are major religious and national festivals.</li><li>Sufi poets such as Shah Abdul Latif Bhittai, Bulleh Shah, Rahman Baba and Sachal Sarmast preached love and tolerance.</li><li>Folk music, qawwali, dhamal, bhangra, jhoomar and attan are fine examples of regional art and culture.</li><li>Mohenjo-daro, Harappa, Taxila, Makli, Lahore Fort and Mazar-e-Quaid are our historical and civilisational heritage.</li><li>Despite cultural diversity, Islam, Urdu and a shared history bind Pakistanis together in national unity.</li><li>Foods and crafts such as biryani, sajji, chapli kebab, ajrak, embroidery and truck art express regional identity.</li><li>Education, media, folk festivals and protection of historic sites are necessary to preserve Pakistani culture in the modern age.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "Languages of Pakistan",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>Languages of Pakistan</h4><p>Language is the most important means of expressing human thoughts, feelings and culture. Pakistan is a multilingual country where Urdu is the national language and English is widely used in official and educational matters. Besides these, Punjabi, Sindhi, Pashto, Saraiki, Balochi, Hindko, Brahui, Kashmiri, Shina and many other regional languages are the mother tongues of millions of people. Every language carries within it the history, folk literature, idioms and culture of its region. Urdu has joined the people of different areas together and played an important role in national unity, while regional languages protect local identity and cultural heritage. The Constitution of Pakistan declares Urdu the national language and also allows the provinces to develop their own languages. English, meanwhile, connects Pakistan with the world of science, trade and international affairs, but its excessive dominance can harm local languages and equal opportunity in education. In this chapter we study the major languages of Pakistan, their literature and scripts, and their role in national life, so that we may understand the importance of respecting and preserving all our languages.</p><h4>Key Points</h4><ul><li>Urdu is the national language of Pakistan and the language of communication between different regions.</li><li>English is important for official, judicial, educational and international communication.</li><li>Punjabi is the mother tongue of the largest number of people in Pakistan.</li><li>Sindhi is the major language of Sindh and has its own old literature and script.</li><li>Pashto is the major language of Khyber Pakhtunkhwa and the adjoining tribal areas.</li><li>Saraiki is spoken in southern Punjab, Balochi in Balochistan and Hindko in Hazara and northern areas.</li><li>Brahui belongs to the Dravidian family of languages and is spoken in Balochistan.</li><li>Kashmiri, Shina, Balti and Pahari languages are the cultural identity of the northern areas.</li><li>Article 251 of the Constitution declares Urdu the national language and allows development of provincial languages.</li><li>Early education in the mother tongue improves children&#x27;s understanding and ability to learn.</li><li>Urdu is written in the Nastaliq script, Punjabi in Pakistan in Shahmukhi, and Sindhi in the Arabic script.</li><li>Respecting and preserving regional languages protects identity, history and cultural heritage.</li></ul>",
+     "mcqs": [
+      {
+       "q": "What is the national language of Pakistan?",
+       "options": [
+        "Punjabi",
+        "Urdu",
+        "Sindhi",
+        "Pashto"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Urdu."
+      },
+      {
+       "q": "From which language did the word Urdu come?",
+       "options": [
+        "Arabic",
+        "Persian",
+        "Turkish",
+        "English"
+       ],
+       "answer": 2,
+       "why": "Correct answer: Turkish."
+      },
+      {
+       "q": "Which is the most widely spoken mother tongue in Pakistan?",
+       "options": [
+        "Urdu",
+        "Punjabi",
+        "Sindhi",
+        "Balochi"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Punjabi."
+      },
+      {
+       "q": "In which article of the Constitution is Urdu declared the national language?",
+       "options": [
+        "Article 25",
+        "Article 251",
+        "Article 62",
+        "Article 140"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Article 251."
+      },
+      {
+       "q": "Shah Abdul Latif Bhittai is a poet of which language?",
+       "options": [
+        "Sindhi",
+        "Pashto",
+        "Saraiki",
+        "Kashmiri"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Sindhi."
+      },
+      {
+       "q": "What is the famous work of Waris Shah?",
+       "options": [
+        "Heer Ranjha",
+        "Diwan-e-Ghalib",
+        "Bang-e-Dara",
+        "Shah Jo Risalo"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Heer Ranjha."
+      },
+      {
+       "q": "Khushal Khan Khattak is a poet of which language?",
+       "options": [
+        "Balochi",
+        "Pashto",
+        "Hindko",
+        "Brahui"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Pashto."
+      },
+      {
+       "q": "Khwaja Ghulam Farid is a Sufi poet of which language?",
+       "options": [
+        "Saraiki",
+        "Sindhi",
+        "Kashmiri",
+        "Shina"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Saraiki."
+      },
+      {
+       "q": "To which language family does Brahui belong?",
+       "options": [
+        "Aryan",
+        "Dravidian",
+        "Semitic",
+        "Turkish"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Dravidian."
+      },
+      {
+       "q": "In which script is Punjabi written in Pakistan?",
+       "options": [
+        "Shahmukhi",
+        "Devanagari",
+        "Latin",
+        "Chinese"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Shahmukhi."
+      },
+      {
+       "q": "In which script is the Sindhi language written?",
+       "options": [
+        "Arabic script",
+        "Latin script",
+        "Devanagari",
+        "Greek"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Arabic script."
+      },
+      {
+       "q": "Hindko is mostly spoken in which area?",
+       "options": [
+        "Hazara",
+        "Thar",
+        "Makran",
+        "Cholistan"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Hazara."
+      },
+      {
+       "q": "Where is the Shina language spoken?",
+       "options": [
+        "Gilgit-Baltistan",
+        "Karachi",
+        "Lahore",
+        "Quetta"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Gilgit-Baltistan."
+      },
+      {
+       "q": "In which script is Urdu written?",
+       "options": [
+        "Nastaliq",
+        "Devanagari",
+        "Latin",
+        "Cyrillic"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Nastaliq."
+      },
+      {
+       "q": "Which language is considered most effective for early education?",
+       "options": [
+        "Mother tongue",
+        "Only English",
+        "A foreign language",
+        "No language"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Mother tongue."
+      },
+      {
+       "q": "To which language family does Balochi belong?",
+       "options": [
+        "Iranian",
+        "Dravidian",
+        "Semitic",
+        "Sino-Tibetan"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Iranian."
+      },
+      {
+       "q": "Saraiki is mostly spoken in which part of Punjab?",
+       "options": [
+        "Southern Punjab",
+        "Northern Punjab",
+        "Central Punjab only",
+        "Potohar only"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Southern Punjab."
+      },
+      {
+       "q": "Burushaski is spoken in which region?",
+       "options": [
+        "Gilgit-Baltistan",
+        "Sindh",
+        "Southern Punjab",
+        "Balochistan coast"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Gilgit-Baltistan."
+      },
+      {
+       "q": "Which language is mainly used for international communication in Pakistan?",
+       "options": [
+        "English",
+        "Brahui",
+        "Hindko",
+        "Balti"
+       ],
+       "answer": 0,
+       "why": "Correct answer: English."
+      },
+      {
+       "q": "Who said that the national language of Pakistan would be Urdu?",
+       "options": [
+        "Quaid-e-Azam Muhammad Ali Jinnah",
+        "Allama Iqbal",
+        "Sir Syed Ahmed Khan",
+        "Liaquat Ali Khan"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Quaid-e-Azam Muhammad Ali Jinnah."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. Why was Urdu declared the national language?</h4><p>Urdu was the common language of the Muslims of the whole subcontinent and played an important role in the Pakistan Movement. It is a means of communication between the people of different regions, and its literature is very rich. It also has a deep relation with Islamic culture. For these reasons, Quaid-e-Azam declared Urdu the national language of Pakistan, a link for the whole nation.</p><h4>2. Describe the features of the Sindhi language.</h4><p>Sindhi is an ancient and important language of Sindh, written in the Arabic script. Great poets such as Shah Abdul Latif Bhittai and Sachal Sarmast were born in this language, and its folk literature, stories and idioms are very rich. Sindhi is also used in education and official matters in Sindh, which helps keep it alive in daily public life.</p><h4>3. Write briefly about the Punjabi language.</h4><p>Punjabi is the mother tongue spoken by the largest number of people in Pakistan. In Pakistan it is written in the Shahmukhi script. Waris Shah, Bulleh Shah and Mian Muhammad Bakhsh are its famous poets. Punjabi folk songs, mahiye and tappe are its cultural identity, expressing the joys, sorrows, love and hard work of the people of Punjab.</p><h4>4. Describe the importance of the Pashto language.</h4><p>Pashto is the major language of Khyber Pakhtunkhwa and the areas adjoining Afghanistan. Khushal Khan Khattak and Rahman Baba are its great poets. In Pashto literature, the themes of bravery, honour, love and Sufism are prominent. This language is the guardian of Pashtun culture and Pashtunwali, carrying its values and traditions from one generation to the next.</p><h4>5. What is the difference between the Balochi and Brahui languages?</h4><p>Balochi belongs to the Iranian family of languages, while Brahui is a language of the Dravidian family. Both languages are spoken mostly in Balochistan. Folk poetry and tales are famous in Balochi and preserve the memory of heroes and past events. The presence of Brahui points towards the ancient civilisational history of this region and its old links with distant lands.</p><h4>6. Where is the Saraiki language spoken?</h4><p>Saraiki is spoken mostly in the southern Punjab areas of Multan, Bahawalpur, Dera Ghazi Khan and Rahim Yar Khan. Khwaja Ghulam Farid is the great Sufi poet of Saraiki, and his kafis are still sung with love. The folk literature and music of this language are very famous. Saraiki is the identity of the culture of the Wasaib region.</p><h4>7. What is the role of English in Pakistan?</h4><p>English is used in Pakistan in official, judicial, higher educational and business matters. It is the language of international contact and of science and technology, so learning it opens doors to the world. However, its excessive dominance can harm Urdu and regional languages and create inequality. Therefore, a balance must be maintained between English and our own languages.</p><h4>8. Why is education in the mother tongue necessary?</h4><p>A child understands things quickly in his mother tongue and learns with confidence. If early education is in the mother tongue, reading and writing become easy and concepts become clear instead of being memorised without understanding. It also strengthens the child&#x27;s cultural identity. Later, learning Urdu and English also becomes easier because the foundation of language is strong.</p><h4>9. What does Article 251 of the Constitution say about languages?</h4><p>Article 251 declares Urdu the national language of Pakistan and provides for arrangements to use it for official and other purposes. It allows English to be used for official purposes until Urdu takes its place. Provincial assemblies may make laws for the teaching, promotion and use of a provincial language. Thus the Constitution values both the national and regional languages.</p><h4>10. Why should small regional languages be preserved?</h4><p>Small languages such as Shina, Balti, Burushaski and Khowar carry folk tales, songs, idioms and historical memories of their people. When a language dies, a whole treasure of culture is lost with it. Preserving these languages through dictionaries, recordings, books and media protects our identity and history. It also gives their speakers respect and a feeling of inclusion in the nation.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Write a detailed note on the history and features of Urdu and its role in national unity.</h4><p>Urdu is the national language of Pakistan and an important symbol of our national identity. The word Urdu came from the Turkish language, meaning an army or a camp. Urdu was born in the subcontinent through the mixing of Muslims, local people, soldiers, traders and Sufi saints. It contains words from Arabic, Persian, Turkish, Hindi and local languages. This mixture made Urdu a soft, sweet and wide-hearted language that could accept new words easily. Urdu is written in the Nastaliq script, which is written from right to left and is known for its beauty.\n\nUrdu literature is very rich. Poets such as Mir Taqi Mir, Mirza Ghalib, Allama Iqbal, Faiz Ahmed Faiz, Ahmed Nadeem Qasmi and Parveen Shakir gave Urdu poetry a place in the world. Sir Syed Ahmed Khan, Maulana Hali, Premchand, Saadat Hasan Manto and Ashfaq Ahmed developed its prose. Through newspapers, magazines, radio, television and social media, Urdu reaches crores of people. Although Urdu is not the mother tongue of many Pakistanis, it is understood and spoken in almost the whole country, in markets, schools, offices and homes.\n\nDuring the Pakistan Movement, Urdu united the Muslims of the subcontinent. Quaid-e-Azam Muhammad Ali Jinnah said that the national language of Pakistan would be Urdu. After the creation of Pakistan, Urdu was given the status of national language, and Article 251 of the Constitution speaks of its promotion and official use. Urdu is a compulsory subject in schools, and the national anthem is also in Urdu. From Karachi to Khyber and from Gwadar to Gilgit, Urdu is the language of communication between people who otherwise speak different tongues.\n\nThe role of Urdu in national unity is very important. When a Sindhi, Punjabi, Pashtun, Baloch and Kashmiri speak to one another in Urdu, linguistic walls fall down. In Parliament, national media, some court matters and official ceremonies, Urdu becomes a shared voice. In Urdu literature, the themes of patriotism, Islamic values and human love join people together. A shared language also helps in national emergencies, elections and public campaigns, when one message must reach every citizen clearly and quickly.\n\nToday there is a need to make Urdu truly a language of science, technology, law and higher education. New terms should be coined, standard books should be translated, and the use of Urdu in the digital world should increase. At the same time, respect for regional languages is also necessary, because the strength of Urdu lies in taking everyone along. In this way, Urdu will remain a strong foundation of national unity, culture and identity for Pakistan.</p><h4>2. Review the regional languages of Pakistan and describe the importance of preserving them.</h4><p>Pakistan is fortunate in languages, because dozens of languages are spoken here. Punjabi is the largest mother tongue, spoken in most areas of Punjab and written in the Shahmukhi script. Waris Shah&#x27;s Heer, Bulleh Shah&#x27;s kafis and Punjabi folk songs are the precious wealth of this language. Sindhi is the ancient language of Sindh, whose literature is world famous because of Shah Abdul Latif Bhittai and Sachal Sarmast. Sindhi is written in the Arabic script and is used in education and official work in Sindh.\n\nPashto is the major language of Khyber Pakhtunkhwa. Khushal Khan Khattak made Pashto the voice of bravery and self-respect, while Rahman Baba gave the message of love and Sufism. Saraiki is the language of southern Punjab, and Khwaja Ghulam Farid is its great Sufi poet. Balochi is an important language of Balochistan, famous for folk tales and poetry. Brahui is also spoken in Balochistan and, because it belongs to the Dravidian family, it holds special importance for the study of languages and ancient history.\n\nHindko is spoken in Hazara and some areas of Peshawar. Kashmiri belongs to Azad Kashmir and occupied Kashmir. In Gilgit-Baltistan, languages such as Shina, Balti, Burushaski and Khowar are spoken. Some of these languages are spoken by only a few thousand people, so there is a danger that they may disappear. With every language are joined folk stories, idioms, songs, customs and historical memories. When a language ends, a whole treasure of culture is wasted and cannot easily be recovered.\n\nPreserving regional languages is necessary because they are the guardians of our identity, history and culture. Children learn better in their mother tongue and remain connected with their elders. Respect for languages increases love between provinces and reduces feelings of deprivation. The government should give the mother tongue a place in early education, publish books of regional literature, increase regional programmes on radio and television, and preserve dictionaries and recordings of small languages before their last speakers are gone.\n\nThe conclusion is that Urdu is the language of national communication, but regional languages are our roots. Just as a tree becomes strong through its roots, a nation becomes strong through respect for its languages. We should protect every language as a national heritage, teach children to be proud of their mother tongue, and at the same time strengthen Urdu as the bond that joins all Pakistanis together.</p><h4>3. Discuss language policy in Pakistan, its constitutional status, and the role of languages in the education system.</h4><p>In any country, language policy deeply affects national unity, education and development. According to Article 251 of the Constitution of Pakistan, Urdu is the national language of Pakistan and arrangements shall be made to use it for official and other purposes. The same article allows English to be used for official purposes until Urdu takes its place. Provincial assemblies can make laws for the teaching, promotion and use of their provincial language. This shows that the Constitution gives importance to regional languages along with the national language, and does not treat them as rivals.\n\nIn practice, the dominance of English in Pakistan is very great. Higher courts, big government offices, private companies and higher education mostly run in English. The benefit is that Pakistan remains connected with the world and access to science and technology becomes easy. But the harm is that the common person finds it difficult to understand official matters, and the development of Urdu and regional languages is stopped. The educational gap between the children of the rich and the poor also grows, because English-medium education is expensive.\n\nThe choice of language in the education system is very important. Research shows that a child learns best in his mother tongue in the early years. If a child is taught from the first day in a language he does not hear at home, he memorises by rote and his understanding remains weak. A better policy is that in the early classes the mother tongue or Urdu should be the medium of instruction, and then English should gradually be strengthened as a subject. In this way the child will gain knowledge and also learn an international language.\n\nBalance is necessary in language policy. To make Urdu truly the national and official language, scientific terms, law books and government forms should be prepared in Urdu. Regional languages should be given a place in schools, media and cultural programmes. English should be taught according to need, but it should not be made a measure of honour and disgrace. Teacher training, standard textbooks and digital material are necessary for the success of this policy, otherwise good intentions will remain only on paper.\n\nIn the end, it can be said that a good language policy is one that creates national unity, gives children easy education and also keeps contact with the world. Urdu is our national voice, regional languages are our roots, and English is our window to the world. By giving all three their proper place, Pakistan will become strong in education and culture, and every citizen will feel respected in his own language.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>Urdu is the national language of Pakistan and the language of communication between different regions.</li><li>English is important for official, judicial, educational and international communication.</li><li>Punjabi is the mother tongue of the largest number of people in Pakistan.</li><li>Sindhi is the major language of Sindh and has its own old literature and script.</li><li>Pashto is the major language of Khyber Pakhtunkhwa and the adjoining tribal areas.</li><li>Saraiki is spoken in southern Punjab, Balochi in Balochistan and Hindko in Hazara and northern areas.</li><li>Brahui belongs to the Dravidian family of languages and is spoken in Balochistan.</li><li>Kashmiri, Shina, Balti and Pahari languages are the cultural identity of the northern areas.</li><li>Article 251 of the Constitution declares Urdu the national language and allows development of provincial languages.</li><li>Early education in the mother tongue improves children&#x27;s understanding and ability to learn.</li><li>Urdu is written in the Nastaliq script, Punjabi in Pakistan in Shahmukhi, and Sindhi in the Arabic script.</li><li>Respecting and preserving regional languages protects identity, history and cultural heritage.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "Economic Planning and Development",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>Economic Planning and Development</h4><p>Economic planning means using a country&#x27;s limited resources in a thoughtful and organised way so that national income rises, more jobs are created, poverty falls and the standard of living of ordinary people improves. At independence in 1947 Pakistan inherited very serious economic problems. There were almost no large industries, agriculture was backward, the resettlement of refugees was a huge task and capital was extremely scarce. In these conditions planning became unavoidable. Formal planning in Pakistan began with the First Five-Year Plan, prepared for 1955 to 1960. After that, five-year plans were made in different periods, giving priority to agriculture, industry, energy, transport, education and health. The Planning Commission prepares development plans at the federal level and supervises the distribution of resources through the annual development programme. However, rapid population growth, energy shortages, political instability, the burden of debt and weak exports have remained obstacles in the path of development. In this chapter we study the history of economic planning in Pakistan, its aims, successes and failures, and its future possibilities, so that students can understand why sound and consistent policies are necessary for balanced and sustainable development for everyone in the country.</p><h4>Key Points</h4><ul><li>The aim of economic planning is the best use of limited resources, growth in national income and public welfare.</li><li>Pakistan&#x27;s First Five-Year Plan covered 1955 to 1960, while the Second Plan, 1960 to 1965, was comparatively successful.</li><li>The Planning Commission prepares development plans at the federal level and supervises the annual development programme.</li><li>Agriculture is the base of Pakistan&#x27;s economy and provides livelihood to a large number of people, so irrigation and modern technology are essential.</li><li>Industrial development needs basic facilities such as electricity, gas, roads, ports and skilled manpower.</li><li>Rapidly growing population, unemployment and inflation reduce the benefits of development.</li><li>Increasing exports and reducing dependence on imports are necessary to reduce the trade deficit.</li><li>Energy shortage and circular debt affect the development of both industry and agriculture.</li><li>The China-Pakistan Economic Corridor has created new opportunities for roads, energy and the development of Gwadar Port.</li><li>For sustainable development, attention to education, health, clean water, protection of the environment and transparent governance is essential.</li><li>The Fourth Five-Year Plan, 1970 to 1975, could not be implemented because of political conditions and the tragedy of 1971.</li><li>Later, regular five-year plans were replaced by annual development programmes, medium-term strategies and vision documents.</li></ul>",
+     "mcqs": [
+      {
+       "q": "For which period was Pakistan's First Five-Year Plan?",
+       "options": [
+        "1947 to 1952",
+        "1955 to 1960",
+        "1960 to 1965",
+        "1970 to 1975"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1955 to 1960."
+      },
+      {
+       "q": "From when to when did the Second Five-Year Plan continue?",
+       "options": [
+        "1955 to 1960",
+        "1960 to 1965",
+        "1965 to 1970",
+        "1978 to 1983"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1960 to 1965."
+      },
+      {
+       "q": "Which important institution prepares development plans at the federal level?",
+       "options": [
+        "Planning Commission",
+        "Election Commission",
+        "National Assembly",
+        "Supreme Court"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Planning Commission."
+      },
+      {
+       "q": "What is the basic aim of economic planning?",
+       "options": [
+        "To waste resources",
+        "Best use of limited resources",
+        "To increase imports",
+        "To increase population"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Best use of limited resources."
+      },
+      {
+       "q": "When imports are greater than exports, it is called:",
+       "options": [
+        "Trade surplus",
+        "Trade deficit",
+        "Foreign exchange",
+        "National income"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Trade deficit."
+      },
+      {
+       "q": "Which is an important export crop of Pakistan?",
+       "options": [
+        "Cotton",
+        "Tea",
+        "Coffee",
+        "Rubber"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Cotton."
+      },
+      {
+       "q": "Development of which port is included in the China-Pakistan Economic Corridor?",
+       "options": [
+        "Karachi",
+        "Gwadar",
+        "Pasni",
+        "Ormara"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Gwadar."
+      },
+      {
+       "q": "Which is a major financial problem of the energy sector?",
+       "options": [
+        "Circular debt",
+        "Export surplus",
+        "Excess of foreign exchange",
+        "Cheap electricity"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Circular debt."
+      },
+      {
+       "q": "Why could the Fourth Five-Year Plan not be implemented?",
+       "options": [
+        "Excess of resources",
+        "Political conditions and the tragedy of 1971",
+        "Completion of industry",
+        "Excess of agriculture"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Political conditions and the tragedy of 1971."
+      },
+      {
+       "q": "In which period was the Fifth Five-Year Plan?",
+       "options": [
+        "1965 to 1970",
+        "1970 to 1975",
+        "1978 to 1983",
+        "1993 to 1998"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1978 to 1983."
+      },
+      {
+       "q": "Which is a major obstacle to economic development?",
+       "options": [
+        "Rapidly growing population",
+        "Excess of education",
+        "Excess of exports",
+        "Cheap energy"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Rapidly growing population."
+      },
+      {
+       "q": "The annual development programme is related to:",
+       "options": [
+        "Distribution of resources for development projects",
+        "Elections",
+        "Court decisions",
+        "Sports competitions"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Distribution of resources for development projects."
+      },
+      {
+       "q": "Which facility is most necessary for industrial development?",
+       "options": [
+        "Reliable energy",
+        "Expensive electricity",
+        "Closed roads",
+        "Unskilled workers"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Reliable energy."
+      },
+      {
+       "q": "What is an important source of earning foreign exchange?",
+       "options": [
+        "Exports",
+        "Imports",
+        "Loans",
+        "Inflation"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Exports."
+      },
+      {
+       "q": "What is kept in view in sustainable development?",
+       "options": [
+        "Protection of the environment",
+        "Destruction of resources",
+        "Increase in pollution",
+        "Cutting of forests"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Protection of the environment."
+      },
+      {
+       "q": "The Third Five-Year Plan covered:",
+       "options": [
+        "1960 to 1965",
+        "1965 to 1970",
+        "1978 to 1983",
+        "1988 to 1993"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 1965 to 1970."
+      },
+      {
+       "q": "Which large water projects made progress during the Second Plan period?",
+       "options": [
+        "Mangla and Tarbela",
+        "Warsak only",
+        "Kalabagh only",
+        "No project"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Mangla and Tarbela."
+      },
+      {
+       "q": "Circular debt mainly weakens which sector?",
+       "options": [
+        "Energy sector",
+        "Sports sector",
+        "Tourism only",
+        "Film industry"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Energy sector."
+      },
+      {
+       "q": "Which product is made from sugarcane?",
+       "options": [
+        "Sugar",
+        "Cloth",
+        "Leather",
+        "Surgical instruments"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Sugar."
+      },
+      {
+       "q": "The Eighth Five-Year Plan covered:",
+       "options": [
+        "1983 to 1988",
+        "1988 to 1993",
+        "1993 to 1998",
+        "1978 to 1983"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1993 to 1998."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. What is meant by economic planning?</h4><p>Economic planning means using a country&#x27;s limited resources in an organised way for fixed aims. Its purpose is to increase national income, create employment and reduce poverty. Priorities are set in a plan so that resources are not wasted. In this way development can become balanced and sustainable.</p><h4>2. When did Pakistan&#x27;s First Five-Year Plan begin and what were its aims?</h4><p>Pakistan&#x27;s First Five-Year Plan was prepared for 1955 to 1960. Its aims were the development of agriculture and industry, an increase in electricity generation and improvement of the transport system. Because of shortage of resources and administrative weaknesses, its targets could not be fully achieved. Even so, it laid the foundation for future planning.</p><h4>3. Why is the Second Five-Year Plan considered comparatively successful?</h4><p>The Second Five-Year Plan continued from 1960 to 1965 and in this period the pace of industrial development became faster. Work on large projects such as Mangla and Tarbela moved forward and agricultural production also improved. Incentives given to the private sector increased investment. That is why this period is called an important period of economic development.</p><h4>4. What are the main functions of the Planning Commission?</h4><p>The Planning Commission prepares the country&#x27;s long-term and short-term development plans. It fixes the priorities of projects in the annual development programme and recommends the distribution of resources. The Commission also reviews the progress of development projects. Its aim is to create coordination among different sectors.</p><h4>5. Explain the importance of agriculture in Pakistan&#x27;s economic development.</h4><p>Agriculture is the source of livelihood for many people in Pakistan and the supply of food is linked with it. Crops such as cotton, rice and wheat provide raw material for exports and industry. If agriculture develops, rural poverty decreases and pressure of population on cities also falls. Therefore attention to water, seed and modern methods is necessary.</p><h4>6. How does energy shortage affect economic development?</h4><p>Because of shortage of electricity and gas, factories cannot work at full capacity and production falls. Exports decrease, unemployment rises and inflation increases. Tube wells in agriculture and small businesses are also affected. Therefore cheap and reliable energy is a basic condition of development.</p><h4>7. What is a trade deficit and how can it be reduced?</h4><p>When the value of a country&#x27;s imports is greater than its exports, the difference is called a trade deficit. To reduce it, increasing exports, improving quality and searching for new markets are necessary. At the same time, goods that are imported should be made inside the country. This saves foreign exchange.</p><h4>8. What are the economic benefits of the China-Pakistan Economic Corridor?</h4><p>Under the China-Pakistan Economic Corridor, roads, railways, energy projects and Gwadar Port are being developed. It is expected to make trade easier, create employment and improve access to backward areas. Investment can also increase through industrial zones. However, timely completion of projects and transparency are necessary for these benefits.</p><h4>9. Why is rapid population growth an obstacle to development?</h4><p>When population grows fast, the demand for education, health, housing and employment increases greatly. The benefits of development are divided among more people and remain small for each person. Unemployment, poverty and pressure on cities also increase. Therefore controlling population growth through education and awareness is necessary.</p><h4>10. What is meant by sustainable development?</h4><p>Sustainable development means development that meets present needs without harming the needs of future generations. In it, protection of the environment, saving of water and energy, education, health and clean water are given importance. Resources are used carefully instead of being wasted. Such development is lasting and benefits everyone.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Review the history of economic planning in Pakistan and its different five-year plans.</h4><p>Pakistan faced serious economic problems along with independence in 1947. There were almost no large industries in the country, the administrative structure was weak, resettlement of refugees was required and foreign exchange reserves were limited. In the early years the government paid attention to solving immediate problems, and then moved towards regular planning. The First Five-Year Plan was prepared for 1955 to 1960. In it, agriculture, industry, electricity and transport were given priority, but because of shortage of resources, political changes and administrative weaknesses, the targets could not be completed. The Second Five-Year Plan continued from 1960 to 1965. In this period industrial development became faster, the private sector received incentives, agricultural production improved and progress was made on large water projects. For this reason this period is considered comparatively successful, although the problem of unequal distribution of income also increased. The Third Five-Year Plan was from 1965 to 1970, but the war of 1965, drought and reduction in foreign aid affected it. The Fourth Plan was prepared for 1970 to 1975, but because of the political conditions of the country and the tragedy of 1971 it could not be implemented. After that, a series of annual plans continued. The Fifth Five-Year Plan lasted from 1978 to 1983, in which attention was given to agriculture, energy and social sectors. The Sixth Plan was from 1983 to 1988 and the Seventh from 1988 to 1993, in which the private sector, exports and basic facilities were given importance. The Eighth Plan was from 1993 to 1998, but political instability and financial difficulties kept its results limited. After that, regular five-year plans were replaced by annual development programmes, medium-term strategies and vision documents. Overall, planning helped in laying the foundation of roads, electricity, irrigation and industry, but population growth, burden of debt, energy shortage and lack of continuity in policies always remained obstacles. The lesson from this history is that merely making a plan is not enough; consistent implementation, transparency and making public welfare the centre are also necessary for real and lasting development in Pakistan.</p><h4>2. Describe the main obstacles in the path of Pakistan&#x27;s economic development and suggest their solution.</h4><p>There are many obstacles in the path of Pakistan&#x27;s economic development, the first of which is rapidly growing population. With increase in population, the demand for education, health, housing and employment rises, and the fruits of development are divided and remain small. The second major obstacle is energy shortage and expensive electricity. If factories do not run at full capacity, production, exports and employment are all affected. Circular debt also weakens the energy sector. The third obstacle is weak exports and heavy imports, which increase the trade deficit and pressure on foreign exchange. Heavy expenditure is made on the import of oil and machinery, while exports remain limited to a few goods and a few markets. The fourth obstacle is fiscal deficit and the burden of debt. If government income is low and expenditure is high, fewer resources remain for development work and payment of interest consumes a large part of the budget. The fifth obstacle is lack of education and skill. Unskilled manpower cannot play an effective role in modern industry and technology. Besides this, political instability, repeated changes in policies, corruption and hurdles in business stop investment. Climate change, floods and water shortage also harm agriculture. The solution to these problems lies in comprehensive reforms. Controlling population growth through education and awareness, increasing local sources of cheap energy, diversifying exports and making the tax system broad and fair are necessary. Investment in education, technical training and health will improve human resources. Easy laws for business, transparent governance and continuity of policies will increase the confidence of investors. In agriculture, saving water, quality seed and modern technology can increase production. If these steps are taken with consistency, Pakistan can achieve sustainable and inclusive development. For this, government, private sector and citizens all have to play their role, because development is not the work of one institution alone but of the whole nation working together with honesty, discipline and a clear long-term vision for the future.</p><h4>3. Why is the development of agriculture and industry necessary for Pakistan&#x27;s economy? Explain in detail.</h4><p>Agriculture and industry are two strong pillars of any economy, and in Pakistan their importance is even greater. Agriculture gives employment to a large population of the country, provides food and supplies raw material to industries. The textile industry runs on cotton, sugar is made from sugarcane, and rice and other grains are exported and bring foreign exchange. If agriculture is weak, food has to be imported, inflation rises and rural poverty increases. Therefore improvement of the irrigation system, fair distribution of water, quality seed, correct use of fertiliser, agricultural research and easy loans to farmers are necessary. In the age of climate change, planning for protection from drought and floods is also essential. On the other hand, industry creates new opportunities of employment, helps in the development of cities and increases exports. Textiles, leather, sports goods, surgical instruments and food products are included in Pakistan&#x27;s important exports. If industry develops, dependence on imports decreases and technology and skill increase. However, industry needs cheap electricity, gas, good roads, ports and skilled workers. If energy is expensive or unavailable, Pakistani products cannot compete in the world market. Agriculture and industry are linked with each other. Agriculture gives raw material to industry and industry provides fertiliser, machinery and other goods. Through the balanced development of both, villages and cities both become prosperous, poverty decreases and national income rises. The government should help small farmers and small businesses, search for export markets and take quality to the world level. In this way Pakistan can become economically self-reliant and strong. Attention must also be given to storage, transport and fair prices so that farmers receive the full reward of their hard work, and to training and modern machinery so that factories produce better goods at lower cost. When farms produce more and factories use that produce wisely, exports grow, jobs increase in villages and cities, and the country moves towards real prosperity for all its people.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>The aim of economic planning is the best use of limited resources, growth in national income and public welfare.</li><li>Pakistan&#x27;s First Five-Year Plan covered 1955 to 1960, while the Second Plan, 1960 to 1965, was comparatively successful.</li><li>The Planning Commission prepares development plans at the federal level and supervises the annual development programme.</li><li>Agriculture is the base of Pakistan&#x27;s economy and provides livelihood to a large number of people, so irrigation and modern technology are essential.</li><li>Industrial development needs basic facilities such as electricity, gas, roads, ports and skilled manpower.</li><li>Rapidly growing population, unemployment and inflation reduce the benefits of development.</li><li>Increasing exports and reducing dependence on imports are necessary to reduce the trade deficit.</li><li>Energy shortage and circular debt affect the development of both industry and agriculture.</li><li>The China-Pakistan Economic Corridor has created new opportunities for roads, energy and the development of Gwadar Port.</li><li>For sustainable development, attention to education, health, clean water, protection of the environment and transparent governance is essential.</li><li>The Fourth Five-Year Plan, 1970 to 1975, could not be implemented because of political conditions and the tragedy of 1971.</li><li>Later, regular five-year plans were replaced by annual development programmes, medium-term strategies and vision documents.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  },
+  {
+   "title": "Pakistan and the Comity of Nations",
+   "lessons": [
+    {
+     "title": "Multiple Choice Questions",
+     "notes_html": "<h4>Pakistan and the Comity of Nations</h4><p>Foreign policy means the principles and methods under which a country establishes relations with other countries and international organisations. Every country makes its foreign policy keeping in view its security, sovereignty, economic interests and national honour. The foundation of Pakistan&#x27;s foreign policy is laid on principles such as peace, justice, respect for sovereignty, non-interference and acting upon the Charter of the United Nations. Quaid-e-Azam Muhammad Ali Jinnah expressed the wish for friendly relations with all countries of the world and made it clear that Pakistan has no aggressive designs against anyone. Pakistan gives importance to special relations with Islamic countries, its friendship with China holds a special place, while relations also exist with the United States, European countries and other regions. With India, the Kashmir issue has remained a major obstacle in improving relations. Relations with Afghanistan, Iran and the countries of Central Asia are important for regional peace and trade. Pakistan is a member of organisations such as the United Nations, the Organisation of Islamic Cooperation, SAARC and the Shanghai Cooperation Organisation, and it has also taken part in peace missions. Pakistan has made great sacrifices in the war against terrorism. In this chapter we study the aims and principles of Pakistan&#x27;s foreign policy, its relations with major countries and international organisations, and the challenges before it.</p><h4>Key Points</h4><ul><li>The foundation of Pakistan&#x27;s foreign policy is peace, respect for sovereignty, non-interference and the Charter of the United Nations.</li><li>Quaid-e-Azam announced friendly relations with all countries and no aggressive designs against anyone.</li><li>Settlement of the Kashmir issue according to United Nations resolutions is an important point of Pakistan&#x27;s foreign policy.</li><li>China is Pakistan&#x27;s close friend and the China-Pakistan Economic Corridor is an important example of their relations.</li><li>Pakistan gives importance to relations with Islamic countries and an active role in the Organisation of Islamic Cooperation (OIC).</li><li>Relations with the United States have seen ups and downs in different periods, but cooperation in trade and security has continued.</li><li>Peace in Afghanistan is necessary for Pakistan because it affects border security and trade.</li><li>Pakistan has played its role for world peace by taking part in United Nations peace missions.</li><li>Nuclear capability is considered important for Pakistan&#x27;s security and balance of power in the region.</li><li>Economic diplomacy, increase in exports and welfare of overseas Pakistanis are priorities of today&#x27;s foreign policy.</li><li>SAARC, founded in 1985, aims at regional cooperation in South Asia, while Pakistan joined the Non-Aligned Movement (NAM) in 1979.</li><li>Pakistan became a member of the United Nations on 30 September 1947, soon after independence.</li></ul>",
+     "mcqs": [
+      {
+       "q": "On which principle is Pakistan's foreign policy based?",
+       "options": [
+        "Aggression",
+        "Peace and non-interference",
+        "Expansionism",
+        "Occupation of others"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Peace and non-interference."
+      },
+      {
+       "q": "What did Quaid-e-Azam say about foreign relations?",
+       "options": [
+        "Friendly relations with all countries",
+        "Relation with only one country",
+        "Preparation for war",
+        "Stopping trade"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Friendly relations with all countries."
+      },
+      {
+       "q": "On the Kashmir issue, Pakistan supports:",
+       "options": [
+        "Right of self-determination",
+        "Aggression",
+        "Occupation",
+        "Indifference"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Right of self-determination."
+      },
+      {
+       "q": "Which country is called Pakistan's all-weather friend?",
+       "options": [
+        "India",
+        "China",
+        "Afghanistan",
+        "Iran"
+       ],
+       "answer": 1,
+       "why": "Correct answer: China."
+      },
+      {
+       "q": "What is the name of the organisation of Islamic countries?",
+       "options": [
+        "United Nations",
+        "Organisation of Islamic Cooperation",
+        "European Union",
+        "ASEAN"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Organisation of Islamic Cooperation."
+      },
+      {
+       "q": "What is the abbreviation of the China-Pakistan Economic Corridor?",
+       "options": [
+        "CPEC",
+        "SAARC",
+        "OIC",
+        "SCO"
+       ],
+       "answer": 0,
+       "why": "Correct answer: CPEC."
+      },
+      {
+       "q": "In which world organisation's peace missions has Pakistan taken part?",
+       "options": [
+        "United Nations",
+        "World Bank",
+        "IMF",
+        "World Cup"
+       ],
+       "answer": 0,
+       "why": "Correct answer: United Nations."
+      },
+      {
+       "q": "What is the abbreviation of the Shanghai Cooperation Organisation?",
+       "options": [
+        "SCO",
+        "OIC",
+        "SAARC",
+        "NATO"
+       ],
+       "answer": 0,
+       "why": "Correct answer: SCO."
+      },
+      {
+       "q": "Which is the basic dispute between Pakistan and India?",
+       "options": [
+        "Kashmir",
+        "Trade",
+        "Sports",
+        "Language"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Kashmir."
+      },
+      {
+       "q": "Why is peace in Afghanistan important for Pakistan?",
+       "options": [
+        "For border security and trade",
+        "For sports",
+        "For weather",
+        "For language"
+       ],
+       "answer": 0,
+       "why": "Correct answer: For border security and trade."
+      },
+      {
+       "q": "How do overseas Pakistanis contribute to the economy?",
+       "options": [
+        "Through remittances",
+        "Through imports",
+        "Through loans",
+        "Through inflation"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Through remittances."
+      },
+      {
+       "q": "What is the aim of economic diplomacy?",
+       "options": [
+        "To increase exports and investment",
+        "To stop trade",
+        "To close borders",
+        "To stop education"
+       ],
+       "answer": 0,
+       "why": "Correct answer: To increase exports and investment."
+      },
+      {
+       "q": "Which is an important principle of the United Nations Charter?",
+       "options": [
+        "Respect for sovereignty",
+        "Aggression",
+        "Occupation",
+        "Inequality"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Respect for sovereignty."
+      },
+      {
+       "q": "In which province is Gwadar Port located?",
+       "options": [
+        "Sindh",
+        "Balochistan",
+        "Punjab",
+        "Khyber Pakhtunkhwa"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Balochistan."
+      },
+      {
+       "q": "On the Palestine issue, Pakistan supports:",
+       "options": [
+        "Rights of the Palestinian people",
+        "Aggression",
+        "Occupation",
+        "Silence"
+       ],
+       "answer": 0,
+       "why": "Correct answer: Rights of the Palestinian people."
+      },
+      {
+       "q": "When did Pakistan become a member of the United Nations?",
+       "options": [
+        "14 August 1947",
+        "30 September 1947",
+        "23 March 1956",
+        "1 January 1950"
+       ],
+       "answer": 1,
+       "why": "Correct answer: 30 September 1947."
+      },
+      {
+       "q": "In which year was SAARC founded?",
+       "options": [
+        "1961",
+        "1969",
+        "1985",
+        "2001"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1985."
+      },
+      {
+       "q": "When did Pakistan join the Non-Aligned Movement?",
+       "options": [
+        "1947",
+        "1961",
+        "1979",
+        "1985"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1979."
+      },
+      {
+       "q": "In which year was the Organisation of Islamic Cooperation founded?",
+       "options": [
+        "1945",
+        "1961",
+        "1969",
+        "1985"
+       ],
+       "answer": 2,
+       "why": "Correct answer: 1969."
+      },
+      {
+       "q": "The Non-Aligned Movement was founded in 1961 at:",
+       "options": [
+        "Dhaka",
+        "Belgrade",
+        "Jeddah",
+        "New York"
+       ],
+       "answer": 1,
+       "why": "Correct answer: Belgrade."
+      }
+     ]
+    },
+    {
+     "title": "Short Questions",
+     "notes_html": "<h4>Short Questions</h4><h4>1. What is meant by foreign policy?</h4><p>Foreign policy means the principles and strategy under which a country establishes relations with other countries. It includes security, trade, diplomacy and participation in international organisations. Every country takes decisions keeping its national interest in view. A good foreign policy increases a country&#x27;s honour and protection.</p><h4>2. What are the basic principles of Pakistan&#x27;s foreign policy?</h4><p>The principles of Pakistan&#x27;s foreign policy include peace, respect for sovereignty, non-interference and equality. Pakistan supports acting upon the Charter of the United Nations and peaceful settlement of disputes. Friendship with Islamic countries and moral support for oppressed nations are also part of its policy. These principles are linked with the guidance of Quaid-e-Azam.</p><h4>3. What guidance did Quaid-e-Azam give about foreign policy?</h4><p>Quaid-e-Azam Muhammad Ali Jinnah said that Pakistan wants friendly relations with all countries of the world. He made it clear that Pakistan has no aggressive designs against any country. In his view, peace, justice and mutual respect should be the basis of foreign relations. Even today this guidance is an important reference for Pakistan&#x27;s policy.</p><h4>4. What is Pakistan&#x27;s position on the Kashmir issue?</h4><p>Pakistan&#x27;s position is that the Kashmir issue should be settled according to United Nations resolutions and the wishes of the Kashmiri people. Pakistan supports the right of self-determination of Kashmiris. In its view, this issue holds basic importance for peace in the region. A peaceful settlement through talks is the guarantee of lasting peace.</p><h4>5. Describe the features of relations between Pakistan and China.</h4><p>Relations between Pakistan and China are based on trust, cooperation and mutual respect. Both countries cooperate in defence, trade, energy and infrastructure. The China-Pakistan Economic Corridor is a major example of this friendship. In difficult times both countries have supported each other, so it is called an all-weather friendship.</p><h4>6. What is Pakistan&#x27;s role in the Organisation of Islamic Cooperation?</h4><p>Pakistan is an important member of the Organisation of Islamic Cooperation and supports the unity of Muslim countries. Pakistan has raised the voice of the Muslim world on issues such as Palestine and Kashmir. Efforts are also made to increase cooperation in trade, education and science. Through this organisation Pakistan&#x27;s relations with Islamic countries become stronger.</p><h4>7. Why is peace in Afghanistan necessary for Pakistan?</h4><p>Afghanistan is Pakistan&#x27;s neighbouring country and there is a long border between the two. Instability in Afghanistan increases problems such as refugees, smuggling and terrorism. If there is peace, trade and routes of access to Central Asia open. Therefore Pakistan supports a peaceful settlement under Afghan leadership.</p><h4>8. What has been Pakistan&#x27;s role in United Nations peace missions?</h4><p>Pakistan has been sending large numbers of military and police personnel to United Nations peace missions. Pakistani contingents have taken part in establishing peace and helping victims in different countries. This has highlighted Pakistan&#x27;s positive image in the world. This role is proof of Pakistan being peace-loving.</p><h4>9. What is SAARC and what is its aim?</h4><p>SAARC is the South Asian Association for Regional Cooperation, founded in 1985. Its members are Pakistan, India, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives and Afghanistan. Its aim is to increase cooperation in trade, education, health, agriculture and other fields in South Asia. However, political disputes have limited its success.</p><h4>10. What is the Non-Aligned Movement and when did Pakistan join it?</h4><p>The Non-Aligned Movement (NAM) is a movement of countries that did not join either of the two power blocs during the Cold War. It was founded in 1961 at Belgrade. Pakistan joined it in 1979. Its principles include independence, non-interference, peaceful coexistence and support for developing countries.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Detailed Questions",
+     "notes_html": "<h4>Detailed Questions</h4><h4>1. Describe in detail the aims and basic principles of Pakistan&#x27;s foreign policy, including its role in the UNO, OIC, SAARC and NAM.</h4><p>The first aim of any country&#x27;s foreign policy is protection of its security and sovereignty. For Pakistan too this is most important, because it has faced many security challenges in the region. The second aim is economic development. For trade, investment, technology and obtaining energy, good relations with other countries are necessary. The third aim is to raise Pakistan&#x27;s honour at the world level and present its positive image. The fourth aim is protection of the interests of Pakistanis living abroad, who contribute greatly to the economy through remittances. The principles of Pakistan&#x27;s foreign policy are based on the guidance of Quaid-e-Azam. Quaid-e-Azam spoke of friendship with all countries, peace and non-aggression. Pakistan respects the Charter of the United Nations, in which principles of sovereignty, equality and non-interference of all countries are included. Pakistan supports settlement of disputes through talks and peaceful means. Special relations with Islamic countries are also an important part of policy, because Pakistan is an Islamic country and gives importance to the unity of the Muslim world. On issues such as Palestine and Kashmir, Pakistan supports justice and the right of self-determination. The principle of non-alignment has also been important, that is, not becoming a party unnecessarily in the rivalry of big powers and taking independent decisions according to its own interest. Pakistan joined the Non-Aligned Movement in 1979. In the United Nations, which Pakistan joined on 30 September 1947, it supports peace, disarmament and the rights of developing countries, and its soldiers serve in peace missions. In the Organisation of Islamic Cooperation, founded in 1969, Pakistan works for Muslim unity and raises issues of the Muslim world. In SAARC, founded in 1985, Pakistan supports regional cooperation in South Asia, although disputes have limited progress. However, in a changing world Pakistan has also increased cooperation with different countries and blocs. Today economic diplomacy holds special importance so that exports increase, investment comes and cooperation in tourism and technology takes place. Cooperation on world problems such as climate change, terrorism and epidemics has also become part of foreign policy. In short, Pakistan&#x27;s foreign policy revolves around peace, justice, sovereignty and national interest, and new priorities keep being added according to the needs of the time.</p><h4>2. Review Pakistan&#x27;s relations with China, the United States, India and the Muslim world.</h4><p>In Pakistan&#x27;s foreign relations, China holds a special place. There is a long history of trust and cooperation between the two countries. China has helped Pakistan in defence, industry, energy and infrastructure. The Karakoram Highway, Gwadar Port and the China-Pakistan Economic Corridor are prominent examples of this cooperation. Both countries also maintain harmony in regional peace and trade. That is why Pak-China friendship is called all-weather and time-tested friendship. Relations with the United States have seen ups and downs in different periods. During the Cold War Pakistan remained close to the United States, cooperation increased at the time of Soviet intervention in Afghanistan, and both also worked together in the war against terrorism. However, differences also remained on some matters, especially the situation of the region and security matters. Despite this, there is scope for cooperation in fields such as trade, education, health and climate change. The United States is also an important market for Pakistan&#x27;s exports. Relations with India have been the most complicated. Since partition, the Kashmir issue is the basic dispute between the two countries. The wars of 1948, 1965 and 1971 and the Kargil incident harmed trust. Pakistan&#x27;s position is that Kashmir should be settled according to United Nations resolutions and the wishes of the Kashmiri people, while India calls it its internal matter. Division of water, border tension and allegations of terrorism also affect relations. Despite this, peace, trade and contacts are beneficial for the people of both countries. Development of South Asia is possible only when big countries settle disputes through talks. Pakistan has offered talks many times because war is not the solution to any problem. With the Muslim world, Pakistan maintains close relations, especially with Saudi Arabia, the United Arab Emirates, Turkey, Iran and other Islamic countries. Millions of Pakistanis work in Gulf countries and send remittances, and cooperation in trade, energy and investment continues. Through the OIC, Pakistan supports Muslim unity and the causes of Palestine and Kashmir. Overall, Pakistan wants to keep friendship with China strong, increase balanced cooperation with the United States, maintain close ties with the Muslim world, and achieve peace with India based on justice.</p><h4>3. Describe the challenges and opportunities before Pakistan&#x27;s foreign policy for regional peace and economic development.</h4><p>Pakistan&#x27;s foreign policy faces many challenges. The biggest challenge is establishment of peace in the region. The Kashmir dispute and border tension with India force resources to be spent on defence. Instability in Afghanistan creates problems of border security, refugees and terrorism. In the war against terrorism Pakistan made sacrifices of life and property, but its image in the world was affected. Economic weakness also limits foreign policy, because due to dependence on loans and imports, independent decisions become difficult. Climate change is a new challenge; Pakistan is severely affected by floods and heat waves although its share in world pollution is small. Along with these challenges, opportunities also exist. Through the China-Pakistan Economic Corridor, new routes of trade and energy can open. Energy and trade projects with Central Asian countries can make Pakistan a centre of regional connectivity. Gwadar Port can play an important role in the trade of the region. Millions of Pakistanis work in Gulf countries and send remittances; there are also opportunities of investment from these countries. Through forums such as the Shanghai Cooperation Organisation, the Organisation of Islamic Cooperation and SAARC, Pakistan can increase regional cooperation. Through economic diplomacy, markets for exports, tourism, information technology and agricultural products can be searched. Using overseas Pakistanis for investment and transfer of skill is also a great opportunity. To benefit from these opportunities, internal stability, good governance, economic reforms and consistent policies are necessary. Foreign policy succeeds only when a country is strong from within. If Pakistan gives priority to peace, trade and cooperation, it can play the role of a bridge in the region and the prosperity of its people can increase. For this, relations with neighbours must improve, disputes must be settled through talks, and economic diplomacy must be made active in every region. A peaceful, stable and economically strong Pakistan will be respected in the comity of nations and will be able to protect its interests with confidence and dignity.</p>",
+     "mcqs": []
+    },
+    {
+     "title": "Activities",
+     "notes_html": "<h4>Activities</h4><p>Revise these important points from the chapter:</p><ul><li>The foundation of Pakistan&#x27;s foreign policy is peace, respect for sovereignty, non-interference and the Charter of the United Nations.</li><li>Quaid-e-Azam announced friendly relations with all countries and no aggressive designs against anyone.</li><li>Settlement of the Kashmir issue according to United Nations resolutions is an important point of Pakistan&#x27;s foreign policy.</li><li>China is Pakistan&#x27;s close friend and the China-Pakistan Economic Corridor is an important example of their relations.</li><li>Pakistan gives importance to relations with Islamic countries and an active role in the Organisation of Islamic Cooperation (OIC).</li><li>Relations with the United States have seen ups and downs in different periods, but cooperation in trade and security has continued.</li><li>Peace in Afghanistan is necessary for Pakistan because it affects border security and trade.</li><li>Pakistan has played its role for world peace by taking part in United Nations peace missions.</li><li>Nuclear capability is considered important for Pakistan&#x27;s security and balance of power in the region.</li><li>Economic diplomacy, increase in exports and welfare of overseas Pakistanis are priorities of today&#x27;s foreign policy.</li><li>SAARC, founded in 1985, aims at regional cooperation in South Asia, while Pakistan joined the Non-Aligned Movement (NAM) in 1979.</li><li>Pakistan became a member of the United Nations on 30 September 1947, soon after independence.</li></ul>",
+     "mcqs": []
+    }
+   ]
+  }
+ ]
+}
