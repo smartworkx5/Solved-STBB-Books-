@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="1018" viewBox="0 0 770 1018">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b6e4f"/><stop offset="1" stop-color="#063d2c"/></linearGradient></defs>
+<rect width="770" height="1018" fill="url(#g)"/>
+<rect x="0" y="0" width="150" height="1018" fill="#ffffff"/>
+<rect x="150" y="0" width="10" height="1018" fill="#f5c542"/>
+<circle cx="465" cy="300" r="105" fill="none" stroke="#ffffff" stroke-width="10"/>
+<path d="M510 225 A95 95 0 1 0 510 375 A78 78 0 1 1 510 225Z" fill="#ffffff"/>
+<polygon points="535,255 545,285 577,285 551,303 561,334 535,315 509,334 519,303 493,285 525,285" fill="#ffffff"/>
+<text x="465" y="485" text-anchor="middle" font-family="Georgia,serif" font-size="64" font-weight="bold" fill="#ffffff">PAKISTAN</text>
+<text x="465" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="64" font-weight="bold" fill="#ffffff">STUDIES</text>
+<rect x="265" y="600" width="400" height="6" fill="#f5c542"/>
+<text x="465" y="665" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" fill="#d9f2e6">Class 12</text>
+<text x="465" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" fill="#d9f2e6">Sindh Textbook Board</text>
+<rect x="245" y="770" width="440" height="70" rx="35" fill="#f5c542"/>
+<text x="465" y="815" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#063d2c">SOLVED EXERCISE NOTES</text>
+<text x="465" y="900" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#ffffff">Urdu Medium</text>
+<text x="465" y="960" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" fill="#bfe6d4">SolvedBooks.pk</text>
+</svg>
