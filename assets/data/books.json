@@ -9928,31 +9928,29 @@
   "chapters": []
  },
  {
-  "id": "stbb-c12-pakistan-studies-ur",
-  "cover": "assets/images/covers/stbb-c12-pakistan-studies-ur.svg",
-  "title": "Class 12 Pakistan Studies — Solved Exercises (Urdu Medium)",
+  "id": "stbb-c12-pakistan-studies-en",
+  "cover": "assets/images/covers/stbb-c12-pakistan-studies-en.svg",
+  "title": "Class 12 Pakistan Studies — Solved Exercises (English Medium)",
   "cls": 12,
   "subject": "Pakistan Studies",
-  "medium": "Urdu",
+  "medium": "English",
   "board": "Sindh Textbook Board",
   "type": "solved-notes",
   "status": "live",
-  "pdf": "assets/pdfs/class-12-pakistan-studies-urdu-stbb.pdf",
-  "pages": 101,
-  "desc": "Complete solved exercises for Sindh Textbook Board Class 12 Pakistan Studies, Urdu medium — chapter-wise solved exercise notes, short and long questions and MCQs with answers, free PDF.",
+  "pdf": "assets/pdfs/class-12-pakistan-studies-english-stbb.pdf",
+  "pages": 67,
+  "desc": "Complete solved exercises for Sindh Textbook Board Class 12 Pakistan Studies, English medium — all 8 chapters with notes, key points, short and long questions and MCQs with answers, free PDF.",
   "chapters": [
-   "باب 1: قیامِ پاکستان",
-   "باب 2: پاکستان کی تاریخ",
-   "باب 3: اسلامی جمہوری ریاست کا قیام",
-   "باب 4: ارضِ پاکستان",
-   "باب 5: پاکستان کی ثقافت",
-   "باب 6: پاکستان کی زبانیں",
-   "باب 7: معاشی منصوبہ بندی اور ترقی",
-   "باب 8: پاکستان کی خارجہ پالیسی",
-   "باب 9: بنیادی حقوق (آئین 1973)",
-   "باب 10: حقوق کی خلاف ورزی اور عدلیہ کا کردار"
+   "Chapter 1: The Establishment of Pakistan",
+   "Chapter 2: History of Pakistan",
+   "Chapter 3: Establishment of an Islamic Democratic State",
+   "Chapter 4: The Land of Pakistan",
+   "Chapter 5: The Culture of Pakistan",
+   "Chapter 6: Languages of Pakistan",
+   "Chapter 7: Economic Planning and Development",
+   "Chapter 8: Pakistan and the Comity of Nations"
   ],
-  "bytes": 407224
+  "bytes": 250243
  },
  {
   "board": "Sindh Textbook Board",
