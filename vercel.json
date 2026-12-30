@@ -1694,5 +1694,6 @@
       ]
     }
   ],
-  "buildCommand": "sh build-pak.sh"
+  "buildCommand": "sh build-pak.sh",
+  "outputDirectory": "."
 }
