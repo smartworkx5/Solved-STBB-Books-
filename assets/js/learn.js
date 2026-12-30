@@ -241,7 +241,14 @@
         '<div class="learn-head-text"><h1 class="learn-book-title">' + esc(dispTitle(BOOK.title)) + '</h1>' +
         '<div class="learn-chips"><span class="chip">' + esc(BOOK.board) + '</span><span class="chip">Class ' + (ROMAN[BOOK.cls] || BOOK.cls) + '</span><span class="chip">' + esc(BOOK.medium) + ' Medium</span></div>' +
         '<p class="learn-sub">' + (MODE === "notes" ? "Select a unit, then a lesson, to read its Easy Notes." : "Select a unit, then a lesson, to practice its MCQs.") + '</p>' +
-        (MODE === "notes" && PDFBOOKS[BOOK.id] ? '<p class="learn-dl"><a class="btn btn-primary" href="/assets/pdfs/' + encodeURIComponent(BOOK.id) + '-notes.pdf" download>Download Notes PDF</a></p>' : "") + '</div></div>';
+        (MODE === "notes" && PDFBOOKS[BOOK.id] ? '<p class="learn-dl"><a class="btn btn-primary" href="/assets/pdfs/' + encodeURIComponent(BOOK.id) + '-notes.pdf" download>Download Notes PDF</a></p>' : "") + '</div></div>' +
+        (MODE === "notes" && PDFBOOKS[BOOK.id] ? '<div class="notes-preview"><div class="pdf-controls"><button type="button" class="btn outline" onclick="zoomPDF(\'notes-pdf-viewer\',-1)">− Zoom Out</button><button type="button" class="btn outline" onclick="zoomPDF(\'notes-pdf-viewer\',1)">+ Zoom In</button> <span>Scroll to read • Pinch or buttons to zoom</span></div><div class="pdf-viewer" id="notes-pdf-viewer"></div></div>' : "");
+      if (MODE === "notes" && PDFBOOKS[BOOK.id]) {
+        var notesPdfUrl = "/assets/pdfs/" + encodeURIComponent(BOOK.id) + "-notes.pdf";
+        var startNotesPreview = function () { if (window.renderPDF) renderPDF(notesPdfUrl, "notes-pdf-viewer"); };
+        if (window.pdfjsLib) startNotesPreview();
+        else { var ps = document.createElement("script"); ps.src = "/assets/js/pdf.min.js"; ps.onload = startNotesPreview; document.body.appendChild(ps); }
+      }
       var qs = new URLSearchParams(location.search);
       var u = Number(qs.get("u") || qs.get("ch"));
       var l = Number(qs.get("l"));
