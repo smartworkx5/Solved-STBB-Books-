@@ -3,7 +3,7 @@
   var MODE = document.body.getAttribute("data-mode"); // notes | mcqs
   var ROMAN = {1:"I",2:"II",3:"III",4:"IV",5:"V",6:"VI",7:"VII",8:"VIII",9:"IX",10:"X",11:"XI",12:"XII"};
   var BOOKS = [];
-  var state = { board: "Sindh Textbook Board", medium: "", cls: "", q: "" };
+  var state = { board: "Sindh Textbook Board", medium: "", cls: "", q: "", page: 1, sig: null };
   function $(s) { return document.querySelector(s); }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function dispTitle(t) { return MODE === "notes" ? String(t == null ? "" : t).replace("Solved Exercises", "Notes") : t; }
@@ -38,6 +38,33 @@
       });
     });
   }
+  var PER_PAGE = 20;
+  function renderPager(grid, total, page, pages) {
+    if (!document.getElementById("sb-pager-style")) {
+      var st = document.createElement("style"); st.id = "sb-pager-style";
+      st.textContent = ".sb-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:18px 0 26px}.sb-pager button{font:inherit;font-weight:700;font-size:14px;padding:10px 14px;min-height:44px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;color:#0f172a;cursor:pointer}.sb-pager button:hover:not(:disabled){border-color:#0d9488;color:#0f766e}.sb-pager button:disabled{opacity:.45;cursor:default}.sb-pager .sb-pageinfo{font-weight:700;font-size:14px;color:#334155;padding:0 4px}.sb-pager .sb-range{width:100%;text-align:center;font-size:13px;color:#64748b}";
+      document.head.appendChild(st);
+    }
+    var pg = document.getElementById("learn-pager");
+    if (!pg) { pg = document.createElement("div"); pg.id = "learn-pager"; pg.className = "sb-pager"; grid.insertAdjacentElement("afterend", pg); }
+    if (!total) { pg.innerHTML = ""; return; }
+    var from = (page - 1) * PER_PAGE + 1, to = Math.min(total, page * PER_PAGE);
+    pg.innerHTML = '<span class="sb-range">Showing ' + from + "\u2013" + to + " of " + total + " books</span>" +
+      '<button type="button" data-go="first"' + (page <= 1 ? " disabled" : "") + ">First</button>" +
+      '<button type="button" data-go="prev"' + (page <= 1 ? " disabled" : "") + ">\u2039 Previous</button>" +
+      '<span class="sb-pageinfo">Page ' + page + " of " + pages + "</span>" +
+      '<button type="button" data-go="next"' + (page >= pages ? " disabled" : "") + ">Next \u203a</button>" +
+      '<button type="button" data-go="last"' + (page >= pages ? " disabled" : "") + ">Last</button>";
+    Array.prototype.forEach.call(pg.querySelectorAll("button[data-go]"), function (b) {
+      b.addEventListener("click", function () {
+        var g = b.getAttribute("data-go");
+        state.page = g === "first" ? 1 : g === "prev" ? page - 1 : g === "next" ? page + 1 : pages;
+        renderGrid();
+        var y = grid.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: y, behavior: "smooth" });
+      });
+    });
+  }
   function renderGrid() {
     var grid = $("#learn-grid"); if (!grid) return;
     var list = BOOKS.filter(function (b) {
@@ -50,7 +77,13 @@
       }
       return true;
     });
-    grid.innerHTML = list.length ? list.map(cardHTML).join("") : '<p class="empty-note">No books match these filters.</p>';
+    var sig = [state.board, state.medium, state.cls, state.q].join("|");
+    if (sig !== state.sig) { state.sig = sig; state.page = 1; }
+    var pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+    state.page = Math.min(Math.max(1, state.page || 1), pages);
+    var shown = list.slice((state.page - 1) * PER_PAGE, state.page * PER_PAGE);
+    grid.innerHTML = shown.length ? shown.map(cardHTML).join("") : '<p class="empty-note">No books match these filters.</p>';
+    renderPager(grid, list.length, state.page, pages);
     var c = $("#learn-count"); if (c) c.textContent = list.length + " books";
     var t = $("#learn-title");
     if (t) t.textContent = state.cls ? ("Class " + (ROMAN[state.cls] || state.cls) + (MODE === "notes" ? " Notes" : " MCQs")) : (MODE === "notes" ? "Easy Notes" : "MCQs Practice");
@@ -74,7 +107,7 @@
       if (q) q.addEventListener("input", function () { state.q = q.value; renderGrid(); });
       var clear = $("#clear-filters");
       if (clear) clear.addEventListener("click", function () {
-        state = { board: "Sindh Textbook Board", medium: "", cls: "", q: "" };
+        state = { board: "Sindh Textbook Board", medium: "", cls: "", q: "", page: 1, sig: null };
         if (q) q.value = "";
         syncPills(); renderGrid();
       });
