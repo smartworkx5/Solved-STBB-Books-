@@ -18,13 +18,13 @@
 *{box-sizing:border-box}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:#0f172a;background:#f8fafc}
 a{color:#0d9488}.container{max-width:1140px;margin:0 auto;padding:0 16px}
 .site-header{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:50}
-.header-inner{display:flex;align-items:center;gap:16px;padding:10px 16px;max-width:1140px;margin:0 auto}
+.header-inner{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;padding:10px 16px;max-width:1140px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f172a;font-weight:700;font-size:22px}
 .logo-text em{color:#0d9488;font-style:normal}.nav-toggle{margin-left:auto;background:none;border:1px solid #cbd5e1;border-radius:8px;font-size:20px;padding:4px 12px;cursor:pointer}
-.main-nav{display:none;flex-direction:column;gap:4px;padding:8px 16px 14px}
-.main-nav.open{display:flex}.main-nav a{text-decoration:none;color:#334155;font-weight:600;padding:8px 10px;border-radius:8px}
-.main-nav a.active,.main-nav a:hover{background:#ccfbf1;color:#115e59}
-@media(min-width:820px){.nav-toggle{display:none}.main-nav{display:flex;flex-direction:row;margin-left:auto;padding:0}}
+.main-nav{display:none;width:100%;flex-basis:100%;flex-direction:column;align-items:stretch;gap:2px;margin:2px 0 10px}
+.main-nav.open{display:flex}.main-nav a{text-decoration:none;color:#334155;font-weight:500;font-size:14px;padding:11px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+.main-nav a.active{background:#0d9488;color:#fff}.main-nav a:hover{background:#f1f5f9;color:#0d9488}.main-nav a.active:hover{background:#0d9488;color:#fff}
+@media(min-width:820px){.nav-toggle{display:none}.main-nav{display:flex;flex-direction:row;width:auto;flex-basis:auto;margin:0 0 0 auto;align-items:center;gap:2px}.main-nav a{min-height:0;padding:9px 14px}}
 .hero{background:linear-gradient(135deg,#042f2e,#0d9488);color:#fff;padding:44px 0 36px}
 .hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,5vw,44px);margin:0 0 12px;line-height:1.15}
 .hero p{max-width:760px;font-size:17px;line-height:1.6;margin:0}
