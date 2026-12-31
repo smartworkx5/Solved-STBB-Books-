@@ -41,6 +41,34 @@ const KV_URL = process.env.KV_REST_API_URL, KV_TOKEN = process.env.KV_REST_API_T
 const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 const hasKV = !!(KV_URL && KV_TOKEN), hasBlob = !!BLOB_TOKEN;
 const INDEX_KEY = 'index-7f3a9c51e8b24d6a';
+// 2026-12-31: data Tasleem ke apne server par move ho gaya (Vercel Blob
+// quota suspend ho gaya tha). Server token sirf Vercel env mein hai,
+// browser mein kabhi nahi jata. Purana Blob data delete/overwrite nahi
+// hota, wo alag mehfooz hai, khulne par merge hoga.
+const https = require('https');
+const SRV_HOST = process.env.MARKS_SERVER_HOST, SRV_TOKEN = process.env.MARKS_SERVER_TOKEN, SRV_FP = process.env.MARKS_SERVER_FP;
+const hasServer = !!(SRV_HOST && SRV_TOKEN);
+function serverReq(method, path, bodyObj) {
+  return new Promise((resolve, reject) => {
+    const body = bodyObj ? JSON.stringify(bodyObj) : null;
+    const req = https.request({ host: SRV_HOST, port: 8445, path, method, rejectUnauthorized: false, timeout: 10000,
+      headers: Object.assign({ Authorization: 'Bearer ' + SRV_TOKEN }, body ? { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) } : {}) }, res => {
+      const fp = res.socket.getPeerCertificate && res.socket.getPeerCertificate().fingerprint256;
+      if (SRV_FP && fp && fp.replace(/:/g, '').toLowerCase() !== SRV_FP.replace(/:/g, '').toLowerCase()) { res.resume(); return reject(storeDownError()); }
+      let data = '';
+      res.on('data', c => data += c);
+      res.on('end', () => {
+        if (res.statusCode >= 200 && res.statusCode < 300) { try { resolve(JSON.parse(data || '{}')); } catch (e) { reject(storeDownError()); } }
+        else reject(storeDownError());
+      });
+    });
+    req.on('timeout', () => { req.destroy(); reject(storeDownError()); });
+    req.on('error', () => reject(storeDownError()));
+    if (body) req.write(body);
+    req.end();
+  });
+}
+
 function storeDownError() { const e = new Error('Storage abhi available nahi hai. Kuch der baad try karein.'); e.code = 'STORE_DOWN'; return e; }
 function blobHost() {
   const parts = String(BLOB_TOKEN || '').split('_');
@@ -66,6 +94,7 @@ async function fetchBlobJson(url, fresh) {
   return await r.json();
 }
 async function storeGet(key, fresh) {
+  if (hasServer) { const r = await serverReq('GET', '/kv?key=' + encodeURIComponent(key)); return r.value || null; }
   if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
   const host = blobHost();
   if (host) return fetchBlobJson('https://' + host + '/gbhs-marks/' + key.split('/').map(encodeURIComponent).join('/') + '.json', fresh);
@@ -74,6 +103,7 @@ async function storeGet(key, fresh) {
   return b ? fetchBlobJson(b.url, fresh) : null;
 }
 async function storeSet(key, obj) {
+  if (hasServer) { await serverReq('PUT', '/kv', { key, value: obj }); return; }
   if (hasKV) { await kvCmd(['SET', 'gbhs:' + key, JSON.stringify(obj)]); return; }
   const r = await fetch('https://blob.vercel-storage.com/gbhs-marks/' + key + '.json', {
     method: 'PUT',
@@ -84,6 +114,7 @@ async function storeSet(key, obj) {
   if (!r.ok) throw new Error('blob put ' + r.status + ' ' + (await r.text()).slice(0, 200));
 }
 async function storeKeys(prefix) {
+  if (hasServer) { const r = await serverReq('GET', '/keys?prefix=' + encodeURIComponent(prefix)); return r.keys || []; }
   if (hasKV) { const ks = await kvCmd(['KEYS', 'gbhs:' + prefix + '*']); return (ks || []).map(k => k.slice(5)); }
   const blobs = await blobList('gbhs-marks/' + prefix);
   return blobs.map(b => b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, ''));
@@ -91,6 +122,7 @@ async function storeKeys(prefix) {
 // Read every object under a prefix in parallel (one list + parallel fetches).
 // Sirf index banane ke liye use hota hai, roz ke reads ke liye nahi.
 async function storeGetPrefix(prefix) {
+  if (hasServer) { const r = await serverReq('GET', '/prefix?prefix=' + encodeURIComponent(prefix)); return r.values || {}; }
   if (hasKV) {
     const ks = await storeKeys(prefix);
     const vals = await Promise.all(ks.map(k => storeGet(k)));
@@ -107,6 +139,7 @@ async function storeGetPrefix(prefix) {
   return out;
 }
 async function storeDeletePrefix(prefix) {
+  if (hasServer) { await serverReq('POST', '/delete-prefix', { prefix }); return; }
   if (hasKV) { const ks = await storeKeys(prefix); if (ks.length) await kvCmd(['DEL'].concat(ks.map(k => 'gbhs:' + k))); return; }
   const blobs = await blobList('gbhs-marks/' + prefix);
   if (!blobs.length) return;
@@ -257,7 +290,7 @@ module.exports = async (req, res) => {
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
   const ip = (req.headers['x-forwarded-for'] || 'x').split(',')[0].trim();
   if (!rateOk(ip)) return res.status(429).json({ error: 'Too many requests. Wait one minute.' });
-  if (!hasKV && !hasBlob) return res.status(503).json({ error: 'setup_needed', message: 'Storage not connected yet.' });
+  if (!hasServer && !hasKV && !hasBlob) return res.status(503).json({ error: 'setup_needed', message: 'Storage not connected yet.' });
 
   let body = {};
   if (req.method === 'POST') { try { body = typeof req.body === 'string' ? JSON.parse(req.body) : (req.body || {}); } catch (e) { return res.status(400).json({ error: 'Bad data' }); } }
