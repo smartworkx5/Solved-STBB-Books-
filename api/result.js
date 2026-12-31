@@ -24,67 +24,147 @@ const DEFAULT_CONFIG = {
 function clean(s, n) { return String(s == null ? '' : s).replace(/[<>&"']/g, '').trim().slice(0, n || 60); }
 function keyPart(s) { return clean(s, 40).replace(/[^A-Za-z0-9 ._-]/g, ''); }
 
-// ---------- storage (same store as api/marks.js, read-only here) ----------
+// ---------- storage ----------
+// 2026-12-31 fix: pehle har read par blob list() hota tha (advanced operation)
+// aur cache-buster se har fetch cache MISS (simple operation) tha. Is se Vercel
+// Blob free quota khatam ho gaya aur store suspend ho gaya, result band ho gaya.
+// Ab: known key direct public URL se parho (koi list nahi), aur ek index blob
+// mein saara data rakho taake result search sirf ek read kare.
 const KV_URL = process.env.KV_REST_API_URL, KV_TOKEN = process.env.KV_REST_API_TOKEN;
 const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 const hasKV = !!(KV_URL && KV_TOKEN), hasBlob = !!BLOB_TOKEN;
-
+const INDEX_KEY = 'index-7f3a9c51e8b24d6a';
+function storeDownError() { const e = new Error('Storage abhi available nahi hai. Kuch der baad try karein.'); e.code = 'STORE_DOWN'; return e; }
+function blobHost() {
+  const parts = String(BLOB_TOKEN || '').split('_');
+  return parts.length >= 4 ? parts[3].toLowerCase() + '.public.blob.vercel-storage.com' : null;
+}
 async function kvCmd(cmd) {
   const r = await fetch(KV_URL, { method: 'POST', headers: { Authorization: 'Bearer ' + KV_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(cmd) });
-  if (!r.ok) throw new Error('kv ' + r.status);
+  if (!r.ok) throw storeDownError();
   const j = await r.json(); return j.result;
 }
-async function blobListAll(prefix) {
-  const out = [];
-  let cursor = null;
-  do {
-    const url = 'https://blob.vercel-storage.com/?prefix=' + encodeURIComponent(prefix) + '&limit=1000' +
-      (cursor ? '&cursor=' + encodeURIComponent(cursor) : '');
-    const r = await fetch(url, { headers: { Authorization: 'Bearer ' + BLOB_TOKEN } });
-    if (!r.ok) throw new Error('blob list ' + r.status);
-    const j = await r.json();
-    out.push(...(j.blobs || []));
-    cursor = j.hasMore ? j.cursor : null;
-  } while (cursor);
-  return out;
+async function blobList(prefix) {
+  const r = await fetch('https://blob.vercel-storage.com/?prefix=' + encodeURIComponent(prefix) + '&limit=1000',
+    { headers: { Authorization: 'Bearer ' + BLOB_TOKEN } });
+  if (r.status === 403) throw storeDownError();
+  if (!r.ok) throw new Error('blob list ' + r.status);
+  return (await r.json()).blobs || [];
 }
-async function fetchJson(url) {
-  try {
-    const r = await fetch(url + '?t=' + Date.now() + Math.random(), { cache: 'no-store' });
-    return r.ok ? await r.json() : null;
-  } catch (e) { return null; }
+async function fetchBlobJson(url, fresh) {
+  const r = await fetch(fresh ? url + '?t=' + Date.now() : url, fresh ? { cache: 'no-store' } : undefined);
+  if (r.status === 403) throw storeDownError();
+  if (r.status === 404) return null;
+  if (!r.ok) return null;
+  return await r.json();
 }
-async function storeGet(key) {
+async function storeGet(key, fresh) {
   if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
-  const blobs = await blobListAll('gbhs-marks/' + key + '.json');
+  const host = blobHost();
+  if (host) return fetchBlobJson('https://' + host + '/gbhs-marks/' + key.split('/').map(encodeURIComponent).join('/') + '.json', fresh);
+  const blobs = await blobList('gbhs-marks/' + key + '.json');
   const b = blobs.find(x => x.pathname === 'gbhs-marks/' + key + '.json');
-  return b ? fetchJson(b.url) : null;
+  return b ? fetchBlobJson(b.url, fresh) : null;
 }
+async function storeSet(key, obj) {
+  if (hasKV) { await kvCmd(['SET', 'gbhs:' + key, JSON.stringify(obj)]); return; }
+  const r = await fetch('https://blob.vercel-storage.com/gbhs-marks/' + key + '.json', {
+    method: 'PUT',
+    headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'x-content-type': 'application/json', 'x-add-random-suffix': '0', 'x-allow-overwrite': '1', 'x-cache-control-max-age': '30' },
+    body: JSON.stringify(obj)
+  });
+  if (r.status === 403) throw storeDownError();
+  if (!r.ok) throw new Error('blob put ' + r.status + ' ' + (await r.text()).slice(0, 200));
+}
+async function storeKeys(prefix) {
+  if (hasKV) { const ks = await kvCmd(['KEYS', 'gbhs:' + prefix + '*']); return (ks || []).map(k => k.slice(5)); }
+  const blobs = await blobList('gbhs-marks/' + prefix);
+  return blobs.map(b => b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, ''));
+}
+// Read every object under a prefix in parallel (one list + parallel fetches).
+// Sirf index banane ke liye use hota hai, roz ke reads ke liye nahi.
 async function storeGetPrefix(prefix) {
-  const out = {};
   if (hasKV) {
-    const ks = (await kvCmd(['KEYS', 'gbhs:' + prefix + '*'])) || [];
-    await Promise.all(ks.map(async k => {
-      const v = await kvCmd(['GET', k]);
-      if (v) out[k.slice(5)] = JSON.parse(v);
-    }));
+    const ks = await storeKeys(prefix);
+    const vals = await Promise.all(ks.map(k => storeGet(k)));
+    const out = {}; ks.forEach((k, i) => { if (vals[i]) out[k] = vals[i]; });
     return out;
   }
-  const blobs = await blobListAll('gbhs-marks/' + prefix);
+  const blobs = await blobList('gbhs-marks/' + prefix);
+  const out = {};
   await Promise.all(blobs.map(async b => {
     const key = b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '');
-    const v = await fetchJson(b.url);
+    const v = await fetchBlobJson(b.url, false);
     if (v) out[key] = v;
   }));
   return out;
 }
-async function storeKeys(prefix) {
-  if (hasKV) {
-    const ks = (await kvCmd(['KEYS', 'gbhs:' + prefix + '*'])) || [];
-    return ks.map(k => k.slice(5));
+async function storeDeletePrefix(prefix) {
+  if (hasKV) { const ks = await storeKeys(prefix); if (ks.length) await kvCmd(['DEL'].concat(ks.map(k => 'gbhs:' + k))); return; }
+  const blobs = await blobList('gbhs-marks/' + prefix);
+  if (!blobs.length) return;
+  const r = await fetch('https://blob.vercel-storage.com/delete', {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ urls: blobs.map(b => b.url) })
+  });
+  if (r.status === 403) throw storeDownError();
+  if (!r.ok) throw new Error('blob delete ' + r.status);
+}
+
+// ---------- index (saara marks data ek blob mein) ----------
+function publicConfig(c) { const { adminHash, ...pub } = c || {}; return pub; }
+function emptyIndex(config) { return { v: 1, updatedAt: Date.now(), config: publicConfig(config), data: {} }; }
+function indexClass(idx, cls, sec) {
+  const k = cls + '_' + sec;
+  if (!idx.data[k]) idx.data[k] = { names: {}, subjects: {} };
+  return idx.data[k];
+}
+function applyToIndex(idx, cls, sec, sub, roll, obj) {
+  const c = indexClass(idx, cls, sec);
+  if (!c.subjects[sub]) c.subjects[sub] = {};
+  if (!obj || obj.deleted) delete c.subjects[sub][roll];
+  else c.subjects[sub][roll] = { m: obj.m, by: obj.by || '', at: obj.at || 0 };
+  idx.updatedAt = Date.now();
+}
+async function buildIndex(config) {
+  const idx = emptyIndex(config);
+  const [legacy, rolls, names] = await Promise.all([
+    storeGetPrefix('e/'), storeGetPrefix('e2/'), storeGetPrefix('names/')
+  ]);
+  for (const [key, val] of Object.entries(names)) {
+    const rest = key.slice(6), i = rest.indexOf('_');
+    if (i > 0) indexClass(idx, rest.slice(0, i), rest.slice(i + 1)).names = val || {};
   }
-  const blobs = await blobListAll('gbhs-marks/' + prefix);
-  return blobs.map(b => b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, ''));
+  for (const [key, val] of Object.entries(legacy)) {
+    if (!val || !val.entries) continue;
+    const rest = key.slice(2), i1 = rest.indexOf('_'), i2 = rest.indexOf('_', i1 + 1);
+    if (i1 < 0 || i2 < 0) continue;
+    const cls = rest.slice(0, i1), sec = rest.slice(i1 + 1, i2), sub = rest.slice(i2 + 1);
+    for (const [roll, e] of Object.entries(val.entries)) applyToIndex(idx, cls, sec, sub, roll, e);
+  }
+  for (const [key, val] of Object.entries(rolls)) {
+    const parts = key.split('/');
+    if (parts.length !== 3) continue;
+    const i1 = parts[1].indexOf('_'), i2 = parts[1].indexOf('_', i1 + 1);
+    if (i1 < 0 || i2 < 0) continue;
+    applyToIndex(idx, parts[1].slice(0, i1), parts[1].slice(i1 + 1, i2), parts[1].slice(i2 + 1), parts[2], val);
+  }
+  idx.config = publicConfig(config); idx.updatedAt = Date.now();
+  await storeSet(INDEX_KEY, idx);
+  return idx;
+}
+async function getIndex(config, buildIfMissing, fresh) {
+  const idx = await storeGet(INDEX_KEY, fresh);
+  if (idx && idx.data) return idx;
+  return buildIfMissing ? buildIndex(config) : null;
+}
+async function updateIndex(config, fn) {
+  const idx = await getIndex(config, true, true);
+  fn(idx);
+  idx.config = publicConfig(config); idx.updatedAt = Date.now();
+  await storeSet(INDEX_KEY, idx);
+  return idx;
 }
 
 // ---------- rate limit (per instance, best effort) ----------
@@ -107,7 +187,7 @@ function normalizeConfig(c) {
 let cfgCache = null, cfgCacheAt = 0;
 async function getConfig() {
   if (cfgCache && Date.now() - cfgCacheAt < 30000) return cfgCache;
-  const c = await storeGet('config');
+  const c = await storeGet('config', true);
   cfgCache = normalizeConfig((c && c.classes) ? c : JSON.parse(JSON.stringify(DEFAULT_CONFIG)));
   cfgCacheAt = Date.now();
   return cfgCache;
@@ -123,40 +203,21 @@ function overlayRolls(entries, rolls) {
   return entries;
 }
 
-// Ek class/section ka pura data (teachers wale Results jaisa hi hisaab).
-async function loadClass(config, cls, sec) {
-  const subjects = (config.classes[cls] || {}).subjects || [];
-  const [legacies, rolls, names] = await Promise.all([
-    Promise.all(subjects.map(sub => storeGet('e/' + cls + '_' + sec + '_' + sub))),
-    storeGetPrefix('e2/' + cls + '_' + sec + '_'),
-    storeGet('names/' + cls + '_' + sec)
-  ]);
-  const out = {};
-  subjects.forEach((sub, i) => { out[sub] = legacies[i] && legacies[i].entries ? legacies[i] : { entries: {} }; });
-  const bySubject = {};
-  for (const [key, val] of Object.entries(rolls)) {
-    const parts = key.split('/');
-    const sub = parts[1].slice((cls + '_' + sec + '_').length);
-    if (!out[sub]) continue;
-    (bySubject[sub] = bySubject[sub] || {})[key] = val;
-  }
-  for (const sub of subjects) if (bySubject[sub]) overlayRolls(out[sub].entries, bySubject[sub]);
-  return { subjects: out, names: names || {} };
-}
-
 function grade(p) { return p >= 80 ? 'A+' : p >= 70 ? 'A' : p >= 60 ? 'B' : p >= 50 ? 'C' : p >= 40 ? 'D' : p >= 33 ? 'E' : 'F'; }
 
-function computeStudent(config, cls, sec, data, seat) {
-  const subs = Object.keys(data.subjects);
+// Index data se ek student ka result (teachers wale Results jaisa hisaab).
+function computeStudent(config, cls, sec, classData, seat) {
+  const subs = (config.classes[cls] || {}).subjects || [];
+  const entriesOf = s => (classData.subjects && classData.subjects[s]) || {};
   const rolls = new Set();
-  subs.forEach(s => Object.keys(data.subjects[s].entries || {}).forEach(r => rolls.add(+r)));
+  subs.forEach(s => Object.keys(entriesOf(s)).forEach(roll => rolls.add(+roll)));
   if (!rolls.has(seat)) return null;
   const rows = [...rolls].map(roll => {
     let obt = 0, tot = 0;
     const cells = {};
     subs.forEach(s => {
       const t = Number(config.totals[cls + '|' + s] || 100);
-      const e = (data.subjects[s].entries || {})[roll];
+      const e = entriesOf(s)[roll];
       tot += t;
       if (!e) cells[s] = null;
       else if (e.m === 'A') cells[s] = 'A';
@@ -166,13 +227,13 @@ function computeStudent(config, cls, sec, data, seat) {
   });
   const sorted = [...rows].sort((a, b) => b.obt - a.obt);
   let pos = 0, prev = null;
-  sorted.forEach((r, i) => { if (r.obt !== prev) { pos = i + 1; prev = r.obt; } r.pos = pos; });
-  const me = rows.find(r => r.roll === seat);
+  sorted.forEach((row, i) => { if (row.obt !== prev) { pos = i + 1; prev = row.obt; } row.pos = pos; });
+  const me = rows.find(row => row.roll === seat);
   const pct = me.tot ? me.obt / me.tot * 100 : 0;
   return {
     school: config.school || DEFAULT_CONFIG.school,
     exam: config.exam || DEFAULT_CONFIG.exam,
-    name: (data.names || {})[seat] || '',
+    name: (classData.names || {})[seat] || '',
     class: cls,
     section: sec,
     seat,
@@ -190,6 +251,20 @@ function computeStudent(config, cls, sec, data, seat) {
   };
 }
 
+let idxCache = null, idxCacheAt = 0;
+async function loadIndex() {
+  if (idxCache && Date.now() - idxCacheAt < 20000) return idxCache;
+  let idx = await storeGet(INDEX_KEY, false);
+  if (!idx || !idx.data) {
+    // Index abhi nahi bana: ek dafa purana data scan karke index banao.
+    // Us ke baad har search sirf index parhega (quota safe).
+    const config = await getConfig();
+    idx = await buildIndex(config);
+  }
+  idxCache = idx; idxCacheAt = Date.now();
+  return idx;
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
@@ -203,47 +278,22 @@ module.exports = async (req, res) => {
   const wantClass = keyPart(q.class), wantSection = keyPart(q.section);
 
   try {
-    const config = await getConfig();
-
-    // Seat number kin class/section mein hai — pehle sirf keys dekho.
-    const candidates = new Map(); // "cls|sec" -> {cls, sec}
-    const addCandidate = (cls, sec) => {
-      if (config.classes[cls]) candidates.set(cls + '|' + sec, { cls, sec });
-    };
-    const e2keys = await storeKeys('e2/');
-    for (const key of e2keys) {
-      const parts = key.split('/'); // e2, cls_sec_subject, roll
-      if (parts.length !== 3 || +parts[2] !== seat) continue;
-      const i1 = parts[1].indexOf('_'), i2 = parts[1].indexOf('_', i1 + 1);
-      if (i1 < 0 || i2 < 0) continue;
-      addCandidate(parts[1].slice(0, i1), parts[1].slice(i1 + 1, i2));
-    }
-    // Purana legacy data (e/...) bhi check karo.
-    const legacy = await storeGetPrefix('e/');
-    for (const [key, val] of Object.entries(legacy)) {
-      if (!val || !val.entries || !val.entries[seat]) continue;
-      const rest = key.slice(2); // cls_sec_subject
-      const i1 = rest.indexOf('_'), i2 = rest.indexOf('_', i1 + 1);
-      if (i1 < 0 || i2 < 0) continue;
-      addCandidate(rest.slice(0, i1), rest.slice(i1 + 1, i2));
-    }
-
-    let list = [...candidates.values()];
-    if (wantClass) list = list.filter(c => c.cls === wantClass && (!wantSection || c.sec === wantSection));
-
-    // Har candidate ka asal data check karo (deleted entry wala match na gina jaye).
+    const idx = await loadIndex();
+    const config = normalizeConfig((idx.config && idx.config.classes) ? idx.config : await getConfig());
     const found = [];
-    for (const c of list) {
-      const data = await loadClass(config, c.cls, c.sec);
-      const student = computeStudent(config, c.cls, c.sec, data, seat);
+    for (const [key, classData] of Object.entries(idx.data || {})) {
+      const i = key.indexOf('_');
+      if (i < 0) continue;
+      const cls = key.slice(0, i), sec = key.slice(i + 1);
+      if (!config.classes[cls]) continue;
+      if (wantClass && (cls !== wantClass || (wantSection && sec !== wantSection))) continue;
+      const student = computeStudent(config, cls, sec, classData, seat);
       if (student) found.push(student);
     }
-
     if (!found.length) {
       return res.status(404).json({ error: 'Is seat number ka result nahi mila. Seat number dobara check karein.' });
     }
     if (found.length > 1) {
-      // Seat number ek se zyada class mein hai — student apni class chune.
       return res.json({
         needClass: true,
         seat,
@@ -252,6 +302,7 @@ module.exports = async (req, res) => {
     }
     return res.json({ student: found[0] });
   } catch (e) {
+    if (e && e.code === 'STORE_DOWN') return res.status(503).json({ error: e.message });
     return res.status(500).json({ error: 'Server error. Kuch der baad dobara try karein.' });
   }
 };

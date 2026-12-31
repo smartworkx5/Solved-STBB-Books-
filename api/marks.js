@@ -32,47 +32,56 @@ function clean(s, n) { return String(s == null ? '' : s).replace(/[<>&"']/g, '')
 function keyPart(s) { return clean(s, 40).replace(/[^A-Za-z0-9 ._-]/g, ''); }
 
 // ---------- storage ----------
+// 2026-12-31 fix: pehle har read par blob list() hota tha (advanced operation)
+// aur cache-buster se har fetch cache MISS (simple operation) tha. Is se Vercel
+// Blob free quota khatam ho gaya aur store suspend ho gaya, result band ho gaya.
+// Ab: known key direct public URL se parho (koi list nahi), aur ek index blob
+// mein saara data rakho taake result search sirf ek read kare.
 const KV_URL = process.env.KV_REST_API_URL, KV_TOKEN = process.env.KV_REST_API_TOKEN;
 const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 const hasKV = !!(KV_URL && KV_TOKEN), hasBlob = !!BLOB_TOKEN;
-
+const INDEX_KEY = 'index-7f3a9c51e8b24d6a';
+function storeDownError() { const e = new Error('Storage abhi available nahi hai. Kuch der baad try karein.'); e.code = 'STORE_DOWN'; return e; }
+function blobHost() {
+  const parts = String(BLOB_TOKEN || '').split('_');
+  return parts.length >= 4 ? parts[3].toLowerCase() + '.public.blob.vercel-storage.com' : null;
+}
 async function kvCmd(cmd) {
   const r = await fetch(KV_URL, { method: 'POST', headers: { Authorization: 'Bearer ' + KV_TOKEN, 'Content-Type': 'application/json' }, body: JSON.stringify(cmd) });
-  if (!r.ok) throw new Error('kv ' + r.status);
+  if (!r.ok) throw storeDownError();
   const j = await r.json(); return j.result;
 }
 async function blobList(prefix) {
   const r = await fetch('https://blob.vercel-storage.com/?prefix=' + encodeURIComponent(prefix) + '&limit=1000',
     { headers: { Authorization: 'Bearer ' + BLOB_TOKEN } });
+  if (r.status === 403) throw storeDownError();
   if (!r.ok) throw new Error('blob list ' + r.status);
   return (await r.json()).blobs || [];
 }
-const urlCache = new Map();
-async function storeGet(key) {
-  if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
-  const cached = urlCache.get(key);
-  if (cached) {
-    const r = await fetch(cached + '?t=' + Date.now() + Math.random(), { cache: 'no-store' });
-    if (r.ok) return await r.json();
-    urlCache.delete(key);
-  }
-  const blobs = await blobList('gbhs-marks/' + key + '.json');
-  const b = blobs.find(x => x.pathname === 'gbhs-marks/' + key + '.json');
-  if (!b) return null;
-  urlCache.set(key, b.url);
-  const r = await fetch(b.url + '?t=' + Date.now() + Math.random(), { cache: 'no-store' });
+async function fetchBlobJson(url, fresh) {
+  const r = await fetch(fresh ? url + '?t=' + Date.now() : url, fresh ? { cache: 'no-store' } : undefined);
+  if (r.status === 403) throw storeDownError();
+  if (r.status === 404) return null;
   if (!r.ok) return null;
   return await r.json();
+}
+async function storeGet(key, fresh) {
+  if (hasKV) { const v = await kvCmd(['GET', 'gbhs:' + key]); return v ? JSON.parse(v) : null; }
+  const host = blobHost();
+  if (host) return fetchBlobJson('https://' + host + '/gbhs-marks/' + key.split('/').map(encodeURIComponent).join('/') + '.json', fresh);
+  const blobs = await blobList('gbhs-marks/' + key + '.json');
+  const b = blobs.find(x => x.pathname === 'gbhs-marks/' + key + '.json');
+  return b ? fetchBlobJson(b.url, fresh) : null;
 }
 async function storeSet(key, obj) {
   if (hasKV) { await kvCmd(['SET', 'gbhs:' + key, JSON.stringify(obj)]); return; }
   const r = await fetch('https://blob.vercel-storage.com/gbhs-marks/' + key + '.json', {
     method: 'PUT',
-    headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'x-content-type': 'application/json', 'x-add-random-suffix': '0', 'x-allow-overwrite': '1', 'x-cache-control-max-age': '0' },
+    headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'x-content-type': 'application/json', 'x-add-random-suffix': '0', 'x-allow-overwrite': '1', 'x-cache-control-max-age': '30' },
     body: JSON.stringify(obj)
   });
+  if (r.status === 403) throw storeDownError();
   if (!r.ok) throw new Error('blob put ' + r.status + ' ' + (await r.text()).slice(0, 200));
-  try { const j = await r.json(); if (j && j.url) urlCache.set(key, j.url); } catch (e) {}
 }
 async function storeKeys(prefix) {
   if (hasKV) { const ks = await kvCmd(['KEYS', 'gbhs:' + prefix + '*']); return (ks || []).map(k => k.slice(5)); }
@@ -80,6 +89,7 @@ async function storeKeys(prefix) {
   return blobs.map(b => b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, ''));
 }
 // Read every object under a prefix in parallel (one list + parallel fetches).
+// Sirf index banane ke liye use hota hai, roz ke reads ke liye nahi.
 async function storeGetPrefix(prefix) {
   if (hasKV) {
     const ks = await storeKeys(prefix);
@@ -91,8 +101,8 @@ async function storeGetPrefix(prefix) {
   const out = {};
   await Promise.all(blobs.map(async b => {
     const key = b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '');
-    urlCache.set(key, b.url);
-    try { const r = await fetch(b.url + '?t=' + Date.now() + Math.random(), { cache: 'no-store' }); if (r.ok) out[key] = await r.json(); } catch (e) {}
+    const v = await fetchBlobJson(b.url, false);
+    if (v) out[key] = v;
   }));
   return out;
 }
@@ -105,8 +115,63 @@ async function storeDeletePrefix(prefix) {
     headers: { Authorization: 'Bearer ' + BLOB_TOKEN, 'Content-Type': 'application/json' },
     body: JSON.stringify({ urls: blobs.map(b => b.url) })
   });
+  if (r.status === 403) throw storeDownError();
   if (!r.ok) throw new Error('blob delete ' + r.status);
-  blobs.forEach(b => urlCache.delete(b.pathname.replace('gbhs-marks/', '').replace(/\.json$/, '')));
+}
+
+// ---------- index (saara marks data ek blob mein) ----------
+function publicConfig(c) { const { adminHash, ...pub } = c || {}; return pub; }
+function emptyIndex(config) { return { v: 1, updatedAt: Date.now(), config: publicConfig(config), data: {} }; }
+function indexClass(idx, cls, sec) {
+  const k = cls + '_' + sec;
+  if (!idx.data[k]) idx.data[k] = { names: {}, subjects: {} };
+  return idx.data[k];
+}
+function applyToIndex(idx, cls, sec, sub, roll, obj) {
+  const c = indexClass(idx, cls, sec);
+  if (!c.subjects[sub]) c.subjects[sub] = {};
+  if (!obj || obj.deleted) delete c.subjects[sub][roll];
+  else c.subjects[sub][roll] = { m: obj.m, by: obj.by || '', at: obj.at || 0 };
+  idx.updatedAt = Date.now();
+}
+async function buildIndex(config) {
+  const idx = emptyIndex(config);
+  const [legacy, rolls, names] = await Promise.all([
+    storeGetPrefix('e/'), storeGetPrefix('e2/'), storeGetPrefix('names/')
+  ]);
+  for (const [key, val] of Object.entries(names)) {
+    const rest = key.slice(6), i = rest.indexOf('_');
+    if (i > 0) indexClass(idx, rest.slice(0, i), rest.slice(i + 1)).names = val || {};
+  }
+  for (const [key, val] of Object.entries(legacy)) {
+    if (!val || !val.entries) continue;
+    const rest = key.slice(2), i1 = rest.indexOf('_'), i2 = rest.indexOf('_', i1 + 1);
+    if (i1 < 0 || i2 < 0) continue;
+    const cls = rest.slice(0, i1), sec = rest.slice(i1 + 1, i2), sub = rest.slice(i2 + 1);
+    for (const [roll, e] of Object.entries(val.entries)) applyToIndex(idx, cls, sec, sub, roll, e);
+  }
+  for (const [key, val] of Object.entries(rolls)) {
+    const parts = key.split('/');
+    if (parts.length !== 3) continue;
+    const i1 = parts[1].indexOf('_'), i2 = parts[1].indexOf('_', i1 + 1);
+    if (i1 < 0 || i2 < 0) continue;
+    applyToIndex(idx, parts[1].slice(0, i1), parts[1].slice(i1 + 1, i2), parts[1].slice(i2 + 1), parts[2], val);
+  }
+  idx.config = publicConfig(config); idx.updatedAt = Date.now();
+  await storeSet(INDEX_KEY, idx);
+  return idx;
+}
+async function getIndex(config, buildIfMissing, fresh) {
+  const idx = await storeGet(INDEX_KEY, fresh);
+  if (idx && idx.data) return idx;
+  return buildIfMissing ? buildIndex(config) : null;
+}
+async function updateIndex(config, fn) {
+  const idx = await getIndex(config, true, true);
+  fn(idx);
+  idx.config = publicConfig(config); idx.updatedAt = Date.now();
+  await storeSet(INDEX_KEY, idx);
+  return idx;
 }
 
 // ---------- rate limit (per instance, best effort) ----------
@@ -133,7 +198,7 @@ function normalizeConfig(c) {
 let cfgCache = null, cfgCacheAt = 0;
 async function getConfig() {
   if (cfgCache && Date.now() - cfgCacheAt < 30000) return cfgCache;
-  const c = await storeGet('config');
+  const c = await storeGet('config', true);
   cfgCache = normalizeConfig((c && c.classes) ? c : JSON.parse(JSON.stringify(DEFAULT_CONFIG)));
   cfgCacheAt = Date.now();
   return cfgCache;
@@ -153,9 +218,14 @@ function overlayRolls(entries, rolls) {
   }
   return entries;
 }
-async function readSubject(cls, sec, sub) {
+async function readSubject(cls, sec, sub, config) {
+  const idx = config ? await getIndex(config, false, true) : null;
+  if (idx) {
+    const c = idx.data[cls + '_' + sec];
+    return { entries: (c && c.subjects[sub]) || {} };
+  }
   const [legacy, rolls] = await Promise.all([
-    storeGet('e/' + cls + '_' + sec + '_' + sub),
+    storeGet('e/' + cls + '_' + sec + '_' + sub, true),
     storeGetPrefix('e2/' + cls + '_' + sec + '_' + sub + '/')
   ]);
   const data = legacy && legacy.entries ? legacy : { entries: {} };
@@ -179,7 +249,7 @@ async function writeEntry(config, item) {
   const at = Number(item.at) || Date.now();
   const obj = item.delete ? { deleted: true, at } : { m: v.marks, by: clean(item.teacher, 40), at };
   await storeSet(entryKey(v.cls, v.sec, v.sub, v.roll), obj);
-  return { ok: true };
+  return { ok: true, v, obj };
 }
 
 module.exports = async (req, res) => {
@@ -195,11 +265,11 @@ module.exports = async (req, res) => {
   const action = body.action || q.action || 'config';
   const entryCode = req.headers['x-entry-code'] || body.code || q.code || '';
   const adminPin = req.headers['x-admin-pin'] || body.pin || '';
-  const config = await getConfig();
-  const isTeacher = safeEq(hash(entryCode), ENTRY_HASH);
-  const isAdmin = safeEq(hash(adminPin), config.adminHash || ADMIN_HASH);
-
+  let config, isTeacher, isAdmin;
   try {
+    config = await getConfig();
+    isTeacher = safeEq(hash(entryCode), ENTRY_HASH);
+    isAdmin = safeEq(hash(adminPin), config.adminHash || ADMIN_HASH);
     if (action === 'config') {
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code. Ask Tasleem for the correct link.' });
       const { adminHash, ...pub } = config;
@@ -208,7 +278,7 @@ module.exports = async (req, res) => {
 
     if (action === 'subject') { // GET one class/section/subject entries
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
-      return res.json({ data: await readSubject(keyPart(q.class), keyPart(q.section), keyPart(q.subject)) });
+      return res.json({ data: await readSubject(keyPart(q.class), keyPart(q.section), keyPart(q.subject), config) });
     }
 
     if (action === 'save') { // one roll entry (teacher)
@@ -216,28 +286,30 @@ module.exports = async (req, res) => {
       const v = validateEntry(config, body);
       if (v.error) return res.status(400).json({ error: v.error });
       if (!body.replace && !body.delete) {
-        const cur = await readSubject(v.cls, v.sec, v.sub);
+        const cur = await readSubject(v.cls, v.sec, v.sub, config);
         const old = cur.entries[v.roll];
         if (old) return res.json({ duplicate: true, old });
       }
       const r = await writeEntry(config, body);
       if (r.error) return res.status(400).json({ error: r.error });
+      await updateIndex(config, idx => applyToIndex(idx, r.v.cls, r.v.sec, r.v.sub, r.v.roll, r.obj));
       return res.json({ ok: true });
     }
 
     if (action === 'batch') { // many roll entries in one request (background queue)
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
       const items = Array.isArray(body.items) ? body.items.slice(0, 200) : [];
-      const saved = [], failed = [];
+      const saved = [], failed = [], written = [];
       for (let i = 0; i < items.length; i += 20) {
         await Promise.all(items.slice(i, i + 20).map(async item => {
           try {
             const r = await writeEntry(config, item);
             if (r.error) failed.push({ id: item.id, error: r.error });
-            else saved.push(item.id);
+            else { saved.push(item.id); written.push(r); }
           } catch (e) { failed.push({ id: item.id, error: String(e.message || e).slice(0, 120) }); }
         }));
       }
+      if (written.length) await updateIndex(config, idx => written.forEach(r => applyToIndex(idx, r.v.cls, r.v.sec, r.v.sub, r.v.roll, r.obj)));
       return res.json({ ok: true, saved, failed });
     }
 
@@ -245,24 +317,12 @@ module.exports = async (req, res) => {
       if (!isAdmin) return res.status(401).json({ error: 'Wrong PIN' });
       const cls = keyPart(q.class), sec = keyPart(q.section);
       const subjects = (config.classes[cls] || {}).subjects || [];
-      const [legacies, rolls, names] = await Promise.all([
-        Promise.all(subjects.map(sub => storeGet('e/' + cls + '_' + sec + '_' + sub))),
-        storeGetPrefix('e2/' + cls + '_' + sec + '_'),
-        storeGet('names/' + cls + '_' + sec)
-      ]);
+      const idx = q.rebuild ? await buildIndex(config) : await getIndex(config, true, true);
+      const c = idx.data[cls + '_' + sec] || { names: {}, subjects: {} };
       const out = {};
-      subjects.forEach((sub, i) => { out[sub] = legacies[i] && legacies[i].entries ? legacies[i] : { entries: {} }; });
-      const bySubject = {};
-      for (const [key, val] of Object.entries(rolls)) {
-        const parts = key.split('/'); // e2, cls_sec_subject, roll
-        const sub = parts[1].slice((cls + '_' + sec + '_').length);
-        if (!out[sub]) continue;
-        (bySubject[sub] = bySubject[sub] || {})[key] = val;
-      }
-      for (const sub of subjects) if (bySubject[sub]) overlayRolls(out[sub].entries, bySubject[sub]);
-      const namesObj = names || {};
+      subjects.forEach(sub => { out[sub] = { entries: c.subjects[sub] || {} }; });
       const { adminHash, ...pub } = config;
-      return res.json({ config: pub, subjects: out, names: namesObj });
+      return res.json({ config: pub, subjects: out, names: c.names || {} });
     }
 
     if (action === 'admin') { // admin changes: add class/subject, totals, size, names, PIN
@@ -285,6 +345,7 @@ module.exports = async (req, res) => {
         config.classSize[keyPart(body.class) + '|' + keyPart(body.section)] = Number(body.size);
       } else if (op === 'setNames') {
         await storeSet('names/' + keyPart(body.class) + '_' + keyPart(body.section), body.names || {});
+        await updateIndex(config, idx => { indexClass(idx, keyPart(body.class), keyPart(body.section)).names = body.names || {}; });
         return res.json({ ok: true });
       } else if (op === 'setPin') {
         if (!/^\d{4,12}$/.test(String(body.newPin || ''))) return res.status(400).json({ error: 'PIN must be 4 to 12 numbers' });
@@ -292,15 +353,19 @@ module.exports = async (req, res) => {
       } else if (op === 'clearSubject') {
         const ck = keyPart(body.class) + '_' + keyPart(body.section) + '_' + keyPart(body.subject);
         await Promise.all([storeSet('e/' + ck, { entries: {} }), storeDeletePrefix('e2/' + ck + '/')]);
+        await updateIndex(config, idx => { const c = indexClass(idx, keyPart(body.class), keyPart(body.section)); delete c.subjects[keyPart(body.subject)]; });
         return res.json({ ok: true });
       } else return res.status(400).json({ error: 'Unknown admin action' });
       await storeSet('config', config); setConfigCache(config);
+      const existingIdx = await getIndex(config, false, true);
+      if (existingIdx) { existingIdx.config = publicConfig(config); existingIdx.updatedAt = Date.now(); await storeSet(INDEX_KEY, existingIdx); }
       const { adminHash, ...pub } = config;
       return res.json({ ok: true, config: pub });
     }
 
     return res.status(400).json({ error: 'Unknown action' });
   } catch (e) {
+    if (e && e.code === 'STORE_DOWN') return res.status(503).json({ error: e.message });
     return res.status(500).json({ error: 'Server error: ' + String(e.message || e).slice(0, 160) });
   }
 };
