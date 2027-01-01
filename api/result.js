@@ -243,7 +243,7 @@ function computeStudent(config, cls, sec, classData, seat) {
   const subs = (config.classes[cls] || {}).subjects || [];
   const entriesOf = s => (classData.subjects && classData.subjects[s]) || {};
   const rolls = new Set();
-  subs.forEach(s => Object.keys(entriesOf(s)).forEach(roll => rolls.add(+roll)));
+  subs.forEach(s => Object.keys(entriesOf(s)).forEach(roll => rolls.add(String(roll).replace(/^0+(?=\d)/, ''))));
   if (!rolls.has(seat)) return null;
   const rows = [...rolls].map(roll => {
     let obt = 0, tot = 0;
@@ -306,8 +306,12 @@ module.exports = async (req, res) => {
   if (!hasServer && !hasKV && !hasBlob) return res.status(503).json({ error: 'Result abhi available nahi hai. Kuch der baad try karein.' });
 
   const q = req.query || {};
-  const seat = parseInt(q.seat, 10);
-  if (!seat || seat < 1 || seat > 99999) return res.status(400).json({ error: 'Seat number sahi likhein.' });
+  // Seat number koi bhi positive number ho sakta hai, koi upper limit
+  // nahi (Tasleem order 2027-01-01). Sirf khaali, ghair-adad ya zero
+  // reject hota hai.
+  const seatRaw = String(q.seat == null ? '' : q.seat).trim();
+  const seat = /^\d+$/.test(seatRaw) ? seatRaw.replace(/^0+(?=\d)/, '') : '';
+  if (!seat || seat === '0') return res.status(400).json({ error: 'Seat number sahi likhein.' });
   const wantClass = keyPart(q.class), wantSection = keyPart(q.section);
 
   try {

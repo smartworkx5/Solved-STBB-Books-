@@ -406,8 +406,8 @@ function renderProgress(){
   $('missing').textContent=miss.length?('Missing rolls: '+miss.slice(0,40).join(', ')+(miss.length>40?' …':'')):'✔ All rolls entered';
 }
 function renderRecent(){
-  const rolls=Object.keys(ENTRIES).map(Number).sort((a,b)=>a-b);
-  const pend=new Set(PENDING.filter(i=>i.class===v('cls')&&i.section===v('sec')&&i.subject===v('sub')).map(i=>i.roll));
+  const rolls=Object.keys(ENTRIES).sort((a,b)=>a.length-b.length||(a<b?-1:a>b?1:0));
+  const pend=new Set(PENDING.filter(i=>i.class===v('cls')&&i.section===v('sec')&&i.subject===v('sub')).map(i=>String(i.roll)));
   $('recent').innerHTML=rolls.length?rolls.map(r=>{const e=ENTRIES[r];return '<div><span>Roll <b>'+r+'</b> — '+(e.m==='A'?'<b style="color:#b42318">Absent</b>':'<b>'+e.m+'</b> marks')+(pend.has(r)?' <span style="color:#b7791f">⏳</span>':'')+'</span><span><button class="btn2" onclick="editEntry('+r+')">Edit</button> <button class="btn2" onclick="delEntry('+r+')">Delete</button></span></div>'}).join(''):'<div class="empty">No marks entered yet. Roll aur marks bharein, yahan list banti jayegi.</div>';
 }
 function renderGrid(){
@@ -427,9 +427,11 @@ function delEntry(r){
 function focusRoll(){const r=$('roll');r.focus();try{r.select()}catch(e){}}
 function saveAbsent(){$('marks').value='A';saveEntry()}
 function saveEntry(fromGrid){
-  const roll=parseInt(v('roll'),10);let marks=v('marks').toUpperCase();
+  const rollRaw=v('roll').trim();let marks=v('marks').toUpperCase();
   const total=+$('total').value||100;
-  if(!roll||roll<1){msg('Roll No likhen',false);focusRoll();return}
+  // Roll number koi bhi positive number, koi upper limit nahi.
+  if(!/^\d+$/.test(rollRaw)||/^0+$/.test(rollRaw)){msg('Roll No likhen',false);focusRoll();return}
+  const roll=rollRaw.replace(/^0+(?=\d)/,'');
   if(marks===''){msg('Marks likhen, ya Absent dabayen',false);$('marks').focus();return}
   if(marks!=='A'&&(isNaN(+marks)||+marks<0||+marks>total))return msg('Marks 0 se '+total+' tak hon, ya A absent',false);
   const val=marks==='A'?'A':+marks;
@@ -444,9 +446,9 @@ function saveEntry(fromGrid){
   enqueue({class:v('cls'),section:v('sec'),subject:v('sub'),roll,marks:val,total,teacher:v('teacher'),at:Date.now()});
   renderProgress();renderRecent();
   if(!$('gridWrap').classList.contains('hidden'))renderGrid();
-  else{const rows=$('recent').children;const idx=Object.keys(ENTRIES).map(Number).sort((a,b)=>a-b).indexOf(roll);if(rows[idx])rows[idx].scrollIntoView({block:'nearest'})}
+  else{const rows=$('recent').children;const idx=Object.keys(ENTRIES).sort((a,b)=>a.length-b.length||(a<b?-1:a>b?1:0)).indexOf(roll);if(rows[idx])rows[idx].scrollIntoView({block:'nearest'})}
   msg('✔ Roll '+roll+' : '+(marks==='A'?'Absent':marks),true);
-  if(!fromGrid){$('roll').value=roll+1;$('marks').value='';focusRoll()}
+  if(!fromGrid){try{$('roll').value=(BigInt(roll)+1n).toString()}catch(e){$('roll').value=roll}$('marks').value='';focusRoll()}
 }
 $('marks').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveEntry()}});
 $('roll').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const r=parseInt(v('roll'),10);if(ENTRIES[r])$('marks').value=ENTRIES[r].m;$('marks').focus();$('marks').select()}});

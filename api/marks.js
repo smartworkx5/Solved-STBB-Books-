@@ -283,10 +283,16 @@ async function readSubject(cls, sec, sub, config) {
 }
 function validateEntry(config, item) {
   const cls = keyPart(item.class), sec = keyPart(item.section), sub = keyPart(item.subject);
-  const roll = parseInt(item.roll, 10);
+  // Roll number koi bhi positive number ho sakta hai (Tasleem order
+  // 2027-01-01): koi upper limit nahi. Pehle 500 ki limit thi, is liye
+  // roll 531+ wali entries Pending reh gayi thi. Sirf khaali, ghair-adad
+  // ya zero reject hota hai. Digit string rakhi jati hai taake bohat
+  // bara number bhi bilkul waisa hi save ho.
+  const rollRaw = String(item.roll == null ? '' : item.roll).trim();
+  const roll = /^\d+$/.test(rollRaw) ? rollRaw.replace(/^0+(?=\d)/, '') : '';
   if (!config.classes[cls]) return { error: 'Class not found' };
   if (!config.classes[cls].subjects.includes(sub)) return { error: 'Subject not found for this class' };
-  if (!roll || roll < 1 || roll > 500) return { error: 'Roll number wrong' };
+  if (!roll || roll === '0') return { error: 'Roll number wrong' };
   const total = Number(config.totals[cls + '|' + sub] || item.total || 100);
   let marks = item.marks;
   if (marks !== 'A' && !item.delete) { marks = Number(marks); if (!isFinite(marks) || marks < 0 || marks > total) return { error: 'Marks must be 0 to ' + total + ', or A for absent' }; }
