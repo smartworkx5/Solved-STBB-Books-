@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
-Disallow: /marks-entry/
 
 Sitemap: https://solvedbooks.pk/sitemap.xml
 Sitemap: https://solvedbooks.pk/sitemap-books.xml
 Sitemap: https://solvedbooks.pk/sitemap-blog.xml
 Sitemap: https://solvedbooks.pk/sitemap-audiobooks.xml
+Sitemap: https://solvedbooks.pk/sitemap-stories.xml
