@@ -48,7 +48,7 @@ const INDEX_KEY = 'index-7f3a9c51e8b24d6a';
 const https = require('https');
 const SRV_HOST = process.env.MARKS_SERVER_HOST, SRV_TOKEN = process.env.MARKS_SERVER_TOKEN, SRV_FP = process.env.MARKS_SERVER_FP;
 const hasServer = !!(SRV_HOST && SRV_TOKEN);
-function serverReq(method, path, bodyObj) {
+function serverReqOnce(method, path, bodyObj) {
   return new Promise((resolve, reject) => {
     const body = bodyObj ? JSON.stringify(bodyObj) : null;
     const req = https.request({ host: SRV_HOST, port: 8445, path, method, rejectUnauthorized: false, timeout: 10000,
@@ -69,6 +69,16 @@ function serverReq(method, path, bodyObj) {
   });
 }
 
+// 2027-01-01 pending fix: server request ek dafa fail ho to khud dobara
+// try karo (GET/PUT/batch sab idempotent hain, duplicate nahi banta).
+async function serverReq(method, path, bodyObj) {
+  let lastErr;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try { return await serverReqOnce(method, path, bodyObj); }
+    catch (e) { lastErr = e; if (attempt < 2) await new Promise(r => setTimeout(r, 300 * (attempt + 1) * (attempt + 1))); }
+  }
+  throw lastErr;
+}
 function storeDownError() { const e = new Error('Storage abhi available nahi hai. Kuch der baad try karein.'); e.code = 'STORE_DOWN'; return e; }
 function blobHost() {
   const parts = String(BLOB_TOKEN || '').split('_');
@@ -112,6 +122,12 @@ async function storeSet(key, obj) {
   });
   if (r.status === 403) throw storeDownError();
   if (!r.ok) throw new Error('blob put ' + r.status + ' ' + (await r.text()).slice(0, 200));
+}
+// Saari entries + index ek hi atomic server write mein (2027-01-01 fix).
+// Pehle har entry alag PUT thi; ek fail ho to poora batch pending rehta tha.
+async function storeSetMany(values) {
+  if (hasServer) { await serverReq('POST', '/batch', { values }); return; }
+  for (const [k, v] of Object.entries(values)) await storeSet(k, v);
 }
 async function storeKeys(prefix) {
   if (hasServer) { const r = await serverReq('GET', '/keys?prefix=' + encodeURIComponent(prefix)); return r.keys || []; }
@@ -332,17 +348,32 @@ module.exports = async (req, res) => {
     if (action === 'batch') { // many roll entries in one request (background queue)
       if (!isTeacher && !isAdmin) return res.status(401).json({ error: 'Wrong link code.' });
       const items = Array.isArray(body.items) ? body.items.slice(0, 200) : [];
-      const saved = [], failed = [], written = [];
-      for (let i = 0; i < items.length; i += 20) {
-        await Promise.all(items.slice(i, i + 20).map(async item => {
-          try {
-            const r = await writeEntry(config, item);
-            if (r.error) failed.push({ id: item.id, error: r.error });
-            else { saved.push(item.id); written.push(r); }
-          } catch (e) { failed.push({ id: item.id, error: String(e.message || e).slice(0, 120) }); }
-        }));
+      const saved = [], failed = [], values = {}, written = [];
+      for (const item of items) {
+        const v = validateEntry(config, item);
+        if (v.error) { failed.push({ id: item.id, error: v.error }); continue; }
+        const at = Number(item.at) || Date.now();
+        const obj = item.delete ? { deleted: true, at } : { m: v.marks, by: clean(item.teacher, 40), at };
+        values[entryKey(v.cls, v.sec, v.sub, v.roll)] = obj;
+        saved.push(item.id); written.push({ v, obj });
       }
-      if (written.length) await updateIndex(config, idx => written.forEach(r => applyToIndex(idx, r.v.cls, r.v.sec, r.v.sub, r.v.roll, r.obj)));
+      if (written.length) {
+        // Index bhi usi ek atomic write mein jata hai: entries aur index
+        // kabhi alag alag state mein nahi rehte.
+        const idx = await getIndex(config, true, true);
+        written.forEach(r => applyToIndex(idx, r.v.cls, r.v.sec, r.v.sub, r.v.roll, r.obj));
+        idx.config = publicConfig(config); idx.updatedAt = Date.now();
+        values[INDEX_KEY] = idx;
+        try {
+          await storeSetMany(values);
+        } catch (e) {
+          // Kuch bhi save nahi hua: saari entries failed batao taake phone
+          // queue dobara try kare, aadhi state kabhi na bane.
+          console.error('marks batch store failed:', String(e.message || e).slice(0, 120));
+          return res.json({ ok: true, saved: [], failed: items.map(i => ({ id: i.id, error: 'Storage abhi available nahi hai. Kuch der baad try karein.' })) });
+        }
+      }
+      if (failed.length) console.error('marks batch validation failed:', failed.length, failed[0].error);
       return res.json({ ok: true, saved, failed });
     }
 

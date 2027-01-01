@@ -319,25 +319,42 @@ async function flushPending(){
   if(!navigator.onLine){syncStatus();scheduleFlush(3000);return}
   FLUSHING=true;syncStatus();
   const batch=PENDING.slice(0,200);
+  let retry=false;
   try{
     const r=await api('batch',{body:{items:batch}});
     const done=new Set(r.saved||[]);
     PENDING=PENDING.filter(i=>!done.has(i.id));
-    persistPending();RETRY_MS=2000;
-    if(r.failed&&r.failed.length)msg('Kuch entries save nahi hui, dobara try ho raha hai',false);
+    persistPending();
+    if(r.failed&&r.failed.length){
+      // Exact wajah dikhao, aur backoff ke saath dobara try karo.
+      // Pehle har 300ms par retry hota tha jo server ko aur dabata tha.
+      msg('Kuch entries save nahi hui: '+(r.failed[0].error||'dobara try ho raha hai'),false);
+      retry=true;
+    }else RETRY_MS=2000;
   }catch(e){
-    RETRY_MS=Math.min(RETRY_MS*2,30000);scheduleFlush(RETRY_MS);
+    msg('Save nahi hua: '+e.message+' Dobara try ho raha hai',false);
+    retry=true;
   }
   FLUSHING=false;syncStatus();renderRecent();
-  if(PENDING.length&&navigator.onLine)scheduleFlush(300);
+  if(PENDING.length&&navigator.onLine){
+    if(retry){RETRY_MS=Math.min(RETRY_MS*2,30000);scheduleFlush(RETRY_MS+Math.random()*1000)}
+    else scheduleFlush(300);
+  }
 }
 window.addEventListener('online',()=>{RETRY_MS=2000;scheduleFlush(100)});
 window.addEventListener('offline',syncStatus);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){RETRY_MS=2000;scheduleFlush(100)}});
+window.addEventListener('focus',()=>scheduleFlush(100));
+window.addEventListener('pageshow',()=>scheduleFlush(100));
 function msg(t,ok){const m=$('msg');m.textContent=t;m.className=ok?'ok':'err';if(ok)setTimeout(()=>{if(m.textContent===t)m.textContent=''},2500)}
 async function api(action,opts={}){
   const h={'Content-Type':'application/json','x-entry-code':CODE};
   if(opts.pin)h['x-admin-pin']=opts.pin;
-  const r=await fetch('/api/marks?action='+action,{method:opts.body?'POST':'GET',headers:h,body:opts.body?JSON.stringify({action,...opts.body}):undefined});
+  const ctl=new AbortController();const killer=setTimeout(()=>ctl.abort(),20000);
+  let r;
+  try{r=await fetch('/api/marks?action='+action,{method:opts.body?'POST':'GET',headers:h,body:opts.body?JSON.stringify({action,...opts.body}):undefined,signal:ctl.signal})}
+  catch(e){throw new Error(e.name==='AbortError'?'Server jawab nahi de raha.':e.message)}
+  finally{clearTimeout(killer)}
   const j=await r.json().catch(()=>({}));
   if(!r.ok)throw new Error(j.message||j.error||('Error '+r.status));
   return j;
