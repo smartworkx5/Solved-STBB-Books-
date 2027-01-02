@@ -99,7 +99,9 @@
   }
   function initCatalogue() {
     fetch("/assets/data/books.json").then(function (r) { return r.json(); }).then(function (data) {
-      BOOKS = data || [];
+      BOOKS = (data || []).filter(function (b) {
+        return b.status === "live" && b.medium !== "Not stated";
+      });
       pillWire("board-pills", "board", "data-board");
       pillWire("medium-pills", "medium", "data-medium");
       pillWire("class-pills", "cls", "data-cls");

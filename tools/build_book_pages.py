@@ -113,8 +113,8 @@ BOARD_INTROS = {
         "solved books for {class_range}, in {mediums} medium. "
         "Every book "
         "listed below is finished and free; classes and subjects that are "
-        "still being prepared are shown as coming soon on their class pages "
-        "rather than linked to empty downloads."
+        "still being prepared are not listed until they are finished "
+        "and ready to download."
     ),
 }
 
@@ -639,10 +639,7 @@ def build_class_hub(board, cls, ctx):
     board_hub = f"/boards/{bslug}.html"
     books = sorted((b for b in ctx["live"]
                     if b["board"] == board and b["cls"] == cls), key=sort_key)
-    coming = sorted((b for b in ctx["all"]
-                     if b["board"] == board and b["cls"] == cls
-                     and b["status"] != "live"),
-                    key=lambda b: str(b["title"]).lower())
+    coming = []  # unavailable books are not listed (see main())
     subjects = sorted(set(b["subject"] for b in books))
     mediums = sorted(set(b["medium"] for b in books))
     intro = (
@@ -762,7 +759,10 @@ def write_both(root, push, rel_path, content):
 def main():
     root, push = find_roots()
     books, source = load_books(root, push)
-    live = [b for b in books if b.get("status") == "live"]
+    # Only available books are listed: coming-soon (Notify me) and
+    # medium "Not stated" books stay in books.json but are not shown.
+    live = [b for b in books if b.get("status") == "live"
+            and b.get("medium") != "Not stated"]
     urls = assign_urls(live)
 
     by_board_class = defaultdict(list)
