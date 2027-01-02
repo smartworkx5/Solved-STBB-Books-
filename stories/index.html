@@ -82,6 +82,67 @@ footer a{color:#5eead4}
 .hero{padding-top:38px}.hero h1{line-height:1.35;padding-top:4px}
 .rule{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:14px 16px;margin:18px 0 4px;font-size:15px;line-height:1.65}
 @media(max-width:560px){.btns{flex-wrap:nowrap;gap:5px}.btn{padding:8px 2px;font-size:11px;gap:3px;flex:1 1 0;justify-content:center;white-space:nowrap}.btn-dl{flex:1.5 1 0}}
+/* Spacing/text fit approved by Tasleem 2027-01-02. Buttons equal, text never cut. */
+@media(max-width:760px){
+  /* filter / category pills: wrap, never cut at screen edge */
+  .feat-pills{flex-wrap:wrap!important;overflow:visible!important;gap:6px!important}
+  .feat-pill{flex:0 1 auto!important;white-space:nowrap;padding:6px 11px!important;font-size:12px!important;min-height:32px!important;display:inline-flex;align-items:center;justify-content:center}
+  .chips{gap:6px!important}
+  .chip-btn{padding:8px 13px!important;font-size:13px!important;min-height:40px!important;white-space:nowrap}
+  /* search rows: input shrinks, button never cut */
+  .hero-search input,.filters input,.search input{min-width:0!important}
+  .hero-search .btn{flex:0 0 auto;white-space:nowrap}
+  .filters{gap:8px!important}
+  .filters label{flex:1 1 200px;min-width:0}
+  .filters input{width:100%}
+  #clear-filters{flex:0 0 auto;white-space:nowrap}
+  /* book cards (Home / Notes) */
+  .book-info{padding:10px!important}
+  .book-title{font-size:12.5px!important;line-height:1.35!important;-webkit-line-clamp:3!important;min-height:50px;overflow-wrap:break-word}
+  .book-pub{font-size:11px!important;margin-top:2px}
+  .book-actions{gap:6px!important;justify-content:stretch!important;margin-top:8px!important}
+  .ba-open,.ba-dl{flex:1 1 0;min-width:0;display:inline-flex!important;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font-size:12px!important;font-weight:700;padding:7px 4px!important;border-radius:999px;min-height:34px;box-sizing:border-box}
+  .ba-open{color:var(--green,#0d9488);background:rgba(13,148,136,.08);border:1px solid rgba(13,148,136,.25)}
+  .ba-dl svg{width:11px;height:11px;flex:0 0 auto}
+  /* audio / stories cards */
+  .grid{gap:10px!important}
+  .card-body{padding:10px!important;gap:4px!important}
+  .card h2{line-height:1.3!important}
+  .author{font-size:11.5px!important;line-height:1.35;overflow-wrap:break-word}
+  .meta{font-size:11px!important;letter-spacing:-.2px;white-space:nowrap}
+  .btns{flex-wrap:nowrap!important;gap:5px!important;margin-top:8px!important}
+  .btns .btn{flex:1 1 0;min-width:0;justify-content:center;white-space:nowrap;font-size:10.5px!important;padding:8px 1px!important;gap:2px!important;min-height:36px;box-sizing:border-box}
+  .btns .btn-dl{flex:1.35 1 0}
+  /* pager: equal space, no cut */
+  .sb-pager{gap:6px!important}
+  .sb-pager button{padding:8px 11px!important;font-size:13px!important;min-height:40px!important;white-space:nowrap}
+  .sb-pager .sb-pageinfo{font-size:13px!important;white-space:nowrap;padding:0 2px!important}
+  /* intro text: even size and spacing */
+  .hero p{font-size:14px!important;line-height:1.55!important}
+  .lead{font-size:15px!important;line-height:1.55!important;margin:0 0 14px!important}
+}
+@media(max-width:760px){
+  .filters input{font-size:14px!important;padding:8px 10px!important}
+  #clear-filters{font-size:11px!important;padding:6px 8px!important;min-height:32px!important}
+  body:not(.home) .section.container{padding-left:16px!important;padding-right:16px!important}
+  .lead{margin-left:0!important}
+}
+@media(max-width:760px){
+  .btns{gap:4px!important}
+  .btns .btn{flex:.85 1 0;font-size:10px!important}
+  .btns .btn-dl{flex:1.6 1 0}
+}
+@media(max-width:340px){
+  .meta{font-size:10px!important}
+  .btns .btn{font-size:9px!important;gap:1px!important}
+}
+
+/* Tasleem 2027-01-02: no class/pages line under book card; Open same style as PDF */
+.book-pub{display:none!important}
+.book-actions{display:flex;gap:6px;justify-content:stretch}
+.ba-open,.ba-dl{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font-size:12px;font-weight:700;padding:7px 4px;border-radius:999px;min-height:34px;box-sizing:border-box;color:var(--green-dark,#0f766e);background:rgba(13,148,136,.10);border:1px solid rgba(13,148,136,.25);text-decoration:none}
+.ba-dl svg{width:11px;height:11px;flex:0 0 auto}
+@media(max-width:760px){.book-title{-webkit-line-clamp:3!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Urdu Audio Stories | 20 Famous Islamic, Moral and History Stories Free", "url": "https://solvedbooks.pk/stories/", "description": "Listen to famous Urdu audio stories free: Islamic stories of the Prophets, Sahaba and Imams, plus moral, history and informative stories, 5 to 10 minutes each, with written story in English, Urdu and Hindi and a source note on every story. Free MP3 download.", "inLanguage": ["ur", "en", "hi"], "hasPart": [{"@type": "CreativeWork", "name": "Ibn Sina ki Kahani", "url": "https://solvedbooks.pk/stories/ibn-sina-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Baghdad ka Bait-ul-Hikmat", "url": "https://solvedbooks.pk/stories/baghdad-ka-bait-ul-hikmat.html"}, {"@type": "CreativeWork", "name": "Maa ki Dua", "url": "https://solvedbooks.pk/stories/maa-ki-dua.html"}, {"@type": "CreativeWork", "name": "Sach Bolne ki Barkat", "url": "https://solvedbooks.pk/stories/sach-bolne-ki-barkat.html"}, {"@type": "CreativeWork", "name": "Hazrat Ali ka Insaaf", "url": "https://solvedbooks.pk/stories/hazrat-ali-ka-insaaf.html"}, {"@type": "CreativeWork", "name": "Hazrat Usman ki Sakhawat", "url": "https://solvedbooks.pk/stories/hazrat-usman-ki-sakhawat.html"}, {"@type": "CreativeWork", "name": "Hazrat Abu Bakr ki Sacchai", "url": "https://solvedbooks.pk/stories/hazrat-abu-bakr-ki-sacchai.html"}, {"@type": "CreativeWork", "name": "Ashab-e-Kahf", "url": "https://solvedbooks.pk/stories/ashab-e-kahf.html"}, {"@type": "CreativeWork", "name": "Hazrat Maryam ki Kahani", "url": "https://solvedbooks.pk/stories/hazrat-maryam-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Hazrat Ibrahim aur Aag", "url": "https://solvedbooks.pk/stories/hazrat-ibrahim-aur-aag.html"}, {"@type": "CreativeWork", "name": "Imam Abu Hanifa ki Kahaniyan", "url": "https://solvedbooks.pk/stories/imam-abu-hanifa-ki-kahaniyan.html"}, {"@type": "CreativeWork", "name": "Imam Malik ka Adab", "url": "https://solvedbooks.pk/stories/imam-malik-ka-adab.html"}, {"@type": "CreativeWork", "name": "Al-Khwarizmi ki Kahani", "url": "https://solvedbooks.pk/stories/al-khwarizmi-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Salahuddin Ayyubi ki Kahani", "url": "https://solvedbooks.pk/stories/salahuddin-ayyubi-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Bagh Walon ki Kahani", "url": "https://solvedbooks.pk/stories/bagh-walon-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Ghaar Wale Teen Aadmi", "url": "https://solvedbooks.pk/stories/ghaar-wale-teen-aadmi.html"}, {"@type": "CreativeWork", "name": "Hazrat Umar ka Insaaf", "url": "https://solvedbooks.pk/stories/hazrat-umar-ka-insaaf.html"}, {"@type": "CreativeWork", "name": "Hazrat Bilal ki Kahani", "url": "https://solvedbooks.pk/stories/hazrat-bilal-ki-kahani.html"}, {"@type": "CreativeWork", "name": "Hazrat Musa aur Khizr", "url": "https://solvedbooks.pk/stories/hazrat-musa-aur-khizr.html"}, {"@type": "CreativeWork", "name": "Hazrat Yusuf ki Kahani", "url": "https://solvedbooks.pk/stories/hazrat-yusuf-ki-kahani.html"}]}</script>
 </head><body><header class="site-header"><div class="header-inner">
@@ -453,4 +514,4 @@ document.querySelectorAll('#cat-chips .chip-btn').forEach(b=>b.addEventListener(
 }));
 abCards.forEach(c=>c.dataset.catOk='1');
 abApply();
-</script><script>function sbFitTitles(){document.querySelectorAll('.card h2').forEach(function(h){h.style.whiteSpace='nowrap';var s=16;h.style.fontSize=s+'px';while(h.scrollWidth>h.clientWidth&&s>8.5){s-=0.5;h.style.fontSize=s+'px'}})}window.addEventListener('load',sbFitTitles);sbFitTitles();</script></body></html>
+</script><script>function sbFitTitles(){document.querySelectorAll('.card h2').forEach(function(h){h.style.whiteSpace='nowrap';var s=16;h.style.fontSize=s+'px';while(h.scrollWidth>h.clientWidth&&s>7.5){s-=0.5;h.style.fontSize=s+'px'}})}window.addEventListener('load',sbFitTitles);sbFitTitles();</script></body></html>

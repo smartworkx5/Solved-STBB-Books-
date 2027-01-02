@@ -697,3 +697,64 @@ body.home .filters{margin-bottom:10px}
 .pdf-viewer{height:80vh;height:80dvh;scrollbar-width:thin}
 
 @media (max-width:640px){.btn.small{min-height:44px}}
+/* Spacing/text fit approved by Tasleem 2027-01-02. Buttons equal, text never cut. */
+@media(max-width:760px){
+  /* filter / category pills: wrap, never cut at screen edge */
+  .feat-pills{flex-wrap:wrap!important;overflow:visible!important;gap:6px!important}
+  .feat-pill{flex:0 1 auto!important;white-space:nowrap;padding:6px 11px!important;font-size:12px!important;min-height:32px!important;display:inline-flex;align-items:center;justify-content:center}
+  .chips{gap:6px!important}
+  .chip-btn{padding:8px 13px!important;font-size:13px!important;min-height:40px!important;white-space:nowrap}
+  /* search rows: input shrinks, button never cut */
+  .hero-search input,.filters input,.search input{min-width:0!important}
+  .hero-search .btn{flex:0 0 auto;white-space:nowrap}
+  .filters{gap:8px!important}
+  .filters label{flex:1 1 200px;min-width:0}
+  .filters input{width:100%}
+  #clear-filters{flex:0 0 auto;white-space:nowrap}
+  /* book cards (Home / Notes) */
+  .book-info{padding:10px!important}
+  .book-title{font-size:12.5px!important;line-height:1.35!important;-webkit-line-clamp:3!important;min-height:50px;overflow-wrap:break-word}
+  .book-pub{font-size:11px!important;margin-top:2px}
+  .book-actions{gap:6px!important;justify-content:stretch!important;margin-top:8px!important}
+  .ba-open,.ba-dl{flex:1 1 0;min-width:0;display:inline-flex!important;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font-size:12px!important;font-weight:700;padding:7px 4px!important;border-radius:999px;min-height:34px;box-sizing:border-box}
+  .ba-open{color:var(--green,#0d9488);background:rgba(13,148,136,.08);border:1px solid rgba(13,148,136,.25)}
+  .ba-dl svg{width:11px;height:11px;flex:0 0 auto}
+  /* audio / stories cards */
+  .grid{gap:10px!important}
+  .card-body{padding:10px!important;gap:4px!important}
+  .card h2{line-height:1.3!important}
+  .author{font-size:11.5px!important;line-height:1.35;overflow-wrap:break-word}
+  .meta{font-size:11px!important;letter-spacing:-.2px;white-space:nowrap}
+  .btns{flex-wrap:nowrap!important;gap:5px!important;margin-top:8px!important}
+  .btns .btn{flex:1 1 0;min-width:0;justify-content:center;white-space:nowrap;font-size:10.5px!important;padding:8px 1px!important;gap:2px!important;min-height:36px;box-sizing:border-box}
+  .btns .btn-dl{flex:1.35 1 0}
+  /* pager: equal space, no cut */
+  .sb-pager{gap:6px!important}
+  .sb-pager button{padding:8px 11px!important;font-size:13px!important;min-height:40px!important;white-space:nowrap}
+  .sb-pager .sb-pageinfo{font-size:13px!important;white-space:nowrap;padding:0 2px!important}
+  /* intro text: even size and spacing */
+  .hero p{font-size:14px!important;line-height:1.55!important}
+  .lead{font-size:15px!important;line-height:1.55!important;margin:0 0 14px!important}
+}
+@media(max-width:760px){
+  .filters input{font-size:14px!important;padding:8px 10px!important}
+  #clear-filters{font-size:11px!important;padding:6px 8px!important;min-height:32px!important}
+  body:not(.home) .section.container{padding-left:16px!important;padding-right:16px!important}
+  .lead{margin-left:0!important}
+}
+@media(max-width:760px){
+  .btns{gap:4px!important}
+  .btns .btn{flex:.85 1 0;font-size:10px!important}
+  .btns .btn-dl{flex:1.6 1 0}
+}
+@media(max-width:340px){
+  .meta{font-size:10px!important}
+  .btns .btn{font-size:9px!important;gap:1px!important}
+}
+
+/* Tasleem 2027-01-02: no class/pages line under book card; Open same style as PDF */
+.book-pub{display:none!important}
+.book-actions{display:flex;gap:6px;justify-content:stretch}
+.ba-open,.ba-dl{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font-size:12px;font-weight:700;padding:7px 4px;border-radius:999px;min-height:34px;box-sizing:border-box;color:var(--green-dark,#0f766e);background:rgba(13,148,136,.10);border:1px solid rgba(13,148,136,.25);text-decoration:none}
+.ba-dl svg{width:11px;height:11px;flex:0 0 auto}
+@media(max-width:760px){.book-title{-webkit-line-clamp:3!important}}
