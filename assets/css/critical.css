@@ -146,3 +146,23 @@ body.home .filters{margin-bottom:10px}
 .ba-open,.ba-dl{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font-size:12px;font-weight:700;padding:7px 4px;border-radius:999px;min-height:34px;box-sizing:border-box;color:var(--green-dark,#0f766e);background:rgba(13,148,136,.10);border:1px solid rgba(13,148,136,.25);text-decoration:none}
 .ba-dl svg{width:11px;height:11px;flex:0 0 auto}
 @media(max-width:760px){.book-title{-webkit-line-clamp:3!important}}
+
+/* Tasleem 2027-01-02: compact hero + filters, one row each, small buttons */
+@media(max-width:760px){
+.hero{padding:14px 0 12px!important}
+.hero h1{font-size:21px!important;line-height:1.25!important;margin:0 0 6px!important}
+.hero p{font-size:13px!important;line-height:1.45!important;margin:0 0 10px!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hero-search{margin:0!important;padding:4px!important}
+.hero-search input{padding:8px 10px!important;font-size:14px!important;min-height:38px}
+.hero-search .btn{padding:8px 14px!important;min-height:38px;font-size:13px!important}
+.section.top-sec{padding-top:10px!important}
+.section-header{margin-bottom:6px!important}
+.section-header h2{font-size:19px!important;margin:0!important}
+.filter-group{display:flex!important;align-items:center;gap:6px;margin:0 0 6px!important}
+.filter-label{flex:0 0 42px;font-size:10px!important;margin:0!important;letter-spacing:.4px}
+.filter-group .feat-pills{flex:1 1 auto;min-width:0;flex-wrap:nowrap!important;overflow:visible!important;gap:4px!important}
+.filter-group .feat-pill{flex:1 1 0;min-width:0;padding:5px 2px!important;font-size:10.5px!important;min-height:28px!important;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}
+#class-pills .feat-pill{font-size:11px!important;padding:5px 1px!important}
+.filter-group .mdot{width:6px;height:6px;margin-right:3px;flex:0 0 auto}
+}
+@media(max-width:760px){.section.container{padding-left:16px!important;padding-right:16px!important}.filter-group .feat-pills{width:100%}}
