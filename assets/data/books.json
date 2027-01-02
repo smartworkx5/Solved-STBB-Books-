@@ -4730,7 +4730,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Tarjuma-tul-Quran-ul-Majeed, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Tarjuma-tul-Quran-Urdu-PCTB.pdf",
-  "pages": 143
+  "pages": 143,
+  "cover": "assets/images/covers/pctb-c6-tarjuma-tul-quran-ul-majeed-ur.svg"
  },
  {
   "id": "pctb-c6-urdu-ur",
@@ -4744,7 +4745,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Urdu, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Urdu-Urdu-PCTB.pdf",
-  "pages": 146
+  "pages": 146,
+  "cover": "assets/images/covers/pctb-c6-urdu-ur.svg"
  },
  {
   "id": "pctb-c6-islamiat-ur",
@@ -4758,7 +4760,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Islamiat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Islamiat-Urdu-PCTB.pdf",
-  "pages": 112
+  "pages": 112,
+  "cover": "assets/images/covers/pctb-c6-islamiat-ur.svg"
  },
  {
   "id": "pctb-c6-history-en",
@@ -4772,7 +4775,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 History, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-History-English-PCTB.pdf",
-  "pages": 35
+  "pages": 35,
+  "cover": "assets/images/covers/pctb-c6-history-en.svg"
  },
  {
   "id": "pctb-c6-ethics-ur",
@@ -4786,7 +4790,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Ethics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Ethics-Urdu-PCTB.pdf",
-  "pages": 48
+  "pages": 48,
+  "cover": "assets/images/covers/pctb-c6-ethics-ur.svg"
  },
  {
   "id": "pctb-c6-arabic-ar",
@@ -4814,7 +4819,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 General Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-General-Science-English-PCTB.pdf",
-  "pages": 107
+  "pages": 107,
+  "cover": "assets/images/covers/pctb-c6-general-science-en.svg"
  },
  {
   "id": "pctb-c6-computer-science-en",
@@ -4828,7 +4834,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Computer Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Computer-Science-English-PCTB.pdf",
-  "pages": 68
+  "pages": 68,
+  "cover": "assets/images/covers/pctb-c6-computer-science-en.svg"
  },
  {
   "id": "pctb-c6-art-drawing-ur",
@@ -4842,7 +4849,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Art & Drawing, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Art-Drawing-Urdu-PCTB.pdf",
-  "pages": 46
+  "pages": 46,
+  "cover": "assets/images/covers/pctb-c6-art-drawing-ur.svg"
  },
  {
   "id": "pctb-c6-zari-taleem-ur",
@@ -4856,7 +4864,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Zari Taleem, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Zari-Taleem-Urdu-PCTB.pdf",
-  "pages": 43
+  "pages": 43,
+  "cover": "assets/images/covers/pctb-c6-zari-taleem-ur.svg"
  },
  {
   "id": "pctb-c6-punjabi-pn",
@@ -4870,7 +4879,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Punjabi, Punjabi medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Punjabi-Punjabi-PCTB.pdf",
-  "pages": 40
+  "pages": 40,
+  "cover": "assets/images/covers/pctb-c6-punjabi-pn.svg"
  },
  {
   "id": "pctb-c6-farsi-fa",
@@ -4912,7 +4922,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Home Economics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Home-Economics-Urdu-PCTB.pdf",
-  "pages": 52
+  "pages": 52,
+  "cover": "assets/images/covers/pctb-c6-home-economics-ur.svg"
  },
  {
   "id": "pctb-c6-geography-ur",
@@ -4926,7 +4937,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 6 Geography, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-6-Geography-Urdu-PCTB.pdf",
-  "pages": 41
+  "pages": 41,
+  "cover": "assets/images/covers/pctb-c6-geography-ur.svg"
  },
  {
   "id": "pctb-c6-history-ur",
@@ -4954,7 +4966,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Tarjuma-tul-Quran-ul-Majeed, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Tarjuma-tul-Quran-Urdu-PCTB.pdf",
-  "pages": 208
+  "pages": 208,
+  "cover": "assets/images/covers/pctb-c7-tarjuma-tul-quran-ul-majeed-ur.svg"
  },
  {
   "id": "pctb-c7-islamiat-ur",
@@ -4968,7 +4981,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Islamiat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Islamiat-Urdu-PCTB.pdf",
-  "pages": 108
+  "pages": 108,
+  "cover": "assets/images/covers/pctb-c7-islamiat-ur.svg"
  },
  {
   "id": "pctb-c7-arabic-ar",
@@ -4996,7 +5010,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Ethics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Ethics-Urdu-PCTB.pdf",
-  "pages": 78
+  "pages": 78,
+  "cover": "assets/images/covers/pctb-c7-ethics-ur.svg"
  },
  {
   "id": "pctb-c7-history-en",
@@ -5010,7 +5025,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 History, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-History-English-PCTB.pdf",
-  "pages": 61
+  "pages": 61,
+  "cover": "assets/images/covers/pctb-c7-history-en.svg"
  },
  {
   "id": "pctb-c7-english-en",
@@ -5038,7 +5054,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Computer Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Computer-Science-English-PCTB.pdf",
-  "pages": 59
+  "pages": 59,
+  "cover": "assets/images/covers/pctb-c7-computer-science-en.svg"
  },
  {
   "id": "pctb-c7-general-science-en",
@@ -5052,7 +5069,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 General Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-General-Science-English-PCTB.pdf",
-  "pages": 88
+  "pages": 88,
+  "cover": "assets/images/covers/pctb-c7-general-science-en.svg"
  },
  {
   "id": "pctb-c7-general-science-ur",
@@ -5080,7 +5098,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Art & Drawing, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Art-Drawing-Urdu-PCTB.pdf",
-  "pages": 26
+  "pages": 26,
+  "cover": "assets/images/covers/pctb-c7-art-drawing-ur.svg"
  },
  {
   "id": "pctb-c7-farsi-fa",
@@ -5108,7 +5127,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Zari Taleem, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Zari-Taleem-Urdu-PCTB.pdf",
-  "pages": 62
+  "pages": 62,
+  "cover": "assets/images/covers/pctb-c7-zari-taleem-ur.svg"
  },
  {
   "id": "pctb-c7-itlaqi-barqiat-ur",
@@ -5136,7 +5156,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Home Economics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Home-Economics-Urdu-PCTB.pdf",
-  "pages": 44
+  "pages": 44,
+  "cover": "assets/images/covers/pctb-c7-home-economics-ur.svg"
  },
  {
   "id": "pctb-c7-home-economics-en",
@@ -5150,7 +5171,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 Home Economics, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-Home-Economics-English-PCTB.pdf",
-  "pages": 47
+  "pages": 47,
+  "cover": "assets/images/covers/pctb-c7-home-economics-en.svg"
  },
  {
   "id": "pctb-c7-geography-ur",
@@ -5178,7 +5200,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 7 History, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-7-History-Urdu-PCTB.pdf",
-  "pages": 36
+  "pages": 36,
+  "cover": "assets/images/covers/pctb-c7-history-ur.svg"
  },
  {
   "id": "pctb-c8-tarjuma-tul-quran-ul-majeed-ur",
@@ -5192,7 +5215,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Tarjuma-tul-Quran-ul-Majeed, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Tarjuma-tul-Quran-Urdu-PCTB.pdf",
-  "pages": 80
+  "pages": 80,
+  "cover": "assets/images/covers/pctb-c8-tarjuma-tul-quran-ul-majeed-ur.svg"
  },
  {
   "id": "pctb-c8-english-en",
@@ -5206,7 +5230,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 English, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-English-English-PCTB.pdf",
-  "pages": 108
+  "pages": 108,
+  "cover": "assets/images/covers/pctb-c8-english-en.svg"
  },
  {
   "id": "pctb-c8-geography-en",
@@ -5220,7 +5245,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Geography, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Geography-English-PCTB.pdf",
-  "pages": 44
+  "pages": 44,
+  "cover": "assets/images/covers/pctb-c8-geography-en.svg"
  },
  {
   "id": "pctb-c8-history-en",
@@ -5234,7 +5260,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 History, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-History-English-PCTB.pdf",
-  "pages": 41
+  "pages": 41,
+  "cover": "assets/images/covers/pctb-c8-history-en.svg"
  },
  {
   "id": "pctb-c8-general-science-en",
@@ -5248,7 +5275,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 General Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-General-Science-English-PCTB.pdf",
-  "pages": 91
+  "pages": 91,
+  "cover": "assets/images/covers/pctb-c8-general-science-en.svg"
  },
  {
   "id": "pctb-c8-computer-science-en",
@@ -5262,7 +5290,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Computer Science, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Computer-Science-English-PCTB.pdf",
-  "pages": 76
+  "pages": 76,
+  "cover": "assets/images/covers/pctb-c8-computer-science-en.svg"
  },
  {
   "id": "pctb-c8-urdu-ur",
@@ -5276,7 +5305,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Urdu, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Urdu-Urdu-PCTB.pdf",
-  "pages": 60
+  "pages": 60,
+  "cover": "assets/images/covers/pctb-c8-urdu-ur.svg"
  },
  {
   "id": "pctb-c8-arabic-ar",
@@ -5290,7 +5320,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Arabic, Arabic medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Arabic-Arabic-PCTB.pdf",
-  "pages": 97
+  "pages": 97,
+  "cover": "assets/images/covers/pctb-c8-arabic-ar.svg"
  },
  {
   "id": "pctb-c8-ethics-ur",
@@ -5304,7 +5335,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Ethics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Ethics-Urdu-PCTB.pdf",
-  "pages": 33
+  "pages": 33,
+  "cover": "assets/images/covers/pctb-c8-ethics-ur.svg"
  },
  {
   "id": "pctb-c8-art-drawing-ur",
@@ -5318,7 +5350,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Art & Drawing, Urdu medium — coming soon; notes for this verified PCTB book are not built yet. Catalogue medium not stated on the official listing; medium shown is provisional pending a check of the book itself.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Art-Drawing-Urdu-PCTB.pdf",
-  "pages": 26
+  "pages": 26,
+  "cover": "assets/images/covers/pctb-c8-art-drawing-ur.svg"
  },
  {
   "id": "pctb-c8-farsi-fa",
@@ -5346,7 +5379,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Punjabi, Punjabi medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Punjabi-Punjabi-PCTB.pdf",
-  "pages": 61
+  "pages": 61,
+  "cover": "assets/images/covers/pctb-c8-punjabi-pn.svg"
  },
  {
   "id": "pctb-c8-zari-taleem-ur",
@@ -5360,7 +5394,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Zari Taleem, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Zari-Taleem-Urdu-PCTB.pdf",
-  "pages": 38
+  "pages": 38,
+  "cover": "assets/images/covers/pctb-c8-zari-taleem-ur.svg"
  },
  {
   "id": "pctb-c8-itlaqi-barqiat-ur",
@@ -5374,7 +5409,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Itlaqi Barqiat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Itlaqi-Barqiat-Urdu-PCTB.pdf",
-  "pages": 36
+  "pages": 36,
+  "cover": "assets/images/covers/pctb-c8-itlaqi-barqiat-ur.svg"
  },
  {
   "id": "pctb-c8-home-economics-ur",
@@ -5388,7 +5424,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Home Economics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Home-Economics-Urdu-PCTB.pdf",
-  "pages": 45
+  "pages": 45,
+  "cover": "assets/images/covers/pctb-c8-home-economics-ur.svg"
  },
  {
   "id": "pctb-c8-home-economics-en",
@@ -5416,7 +5453,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 Geography, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-Geography-Urdu-PCTB.pdf",
-  "pages": 27
+  "pages": 27,
+  "cover": "assets/images/covers/pctb-c8-geography-ur.svg"
  },
  {
   "id": "pctb-c8-history-ur",
@@ -5430,7 +5468,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 8 History, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-8-History-Urdu-PCTB.pdf",
-  "pages": 26
+  "pages": 26,
+  "cover": "assets/images/covers/pctb-c8-history-ur.svg"
  },
  {
   "id": "pctb-c9-tarjuma-tul-quran-ul-majeed-ur",
@@ -5444,7 +5483,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Tarjuma-tul-Quran-ul-Majeed, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Tarjuma-tul-Quran-Urdu-PCTB.pdf",
-  "pages": 90
+  "pages": 90,
+  "cover": "assets/images/covers/pctb-c9-tarjuma-tul-quran-ul-majeed-ur.svg"
  },
  {
   "id": "pctb-c9-islamiat-ur",
@@ -5458,7 +5498,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Islamiat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Islamiat-Urdu-PCTB.pdf",
-  "pages": 177
+  "pages": 177,
+  "cover": "assets/images/covers/pctb-c9-islamiat-ur.svg"
  },
  {
   "id": "pctb-c9-urdu-ur",
@@ -5472,7 +5513,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Urdu, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Urdu-Urdu-PCTB.pdf",
-  "pages": 126
+  "pages": 126,
+  "cover": "assets/images/covers/pctb-c9-urdu-ur.svg"
  },
  {
   "id": "pctb-c9-mathematics-science-group-en",
@@ -5486,7 +5528,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Mathematics (Science Group), English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Mathematics-Science-Group-English-PCTB.pdf",
-  "pages": 294
+  "pages": 294,
+  "cover": "assets/images/covers/pctb-c9-mathematics-science-group-en.svg"
  },
  {
   "id": "pctb-c9-mathematics-science-group-ur",
@@ -5500,7 +5543,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Mathematics (Science Group), Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Mathematics-Science-Group-Urdu-PCTB.pdf",
-  "pages": 294
+  "pages": 294,
+  "cover": "assets/images/covers/pctb-c9-mathematics-science-group-ur.svg"
  },
  {
   "id": "pctb-c9-general-mathematics-en",
@@ -5514,7 +5558,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 General Mathematics, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-General-Mathematics-English-PCTB.pdf",
-  "pages": 189
+  "pages": 189,
+  "cover": "assets/images/covers/pctb-c9-general-mathematics-en.svg"
  },
  {
   "id": "pctb-c9-general-mathematics-ur",
@@ -5542,7 +5587,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Physics, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Physics-English-PCTB.pdf",
-  "pages": 125
+  "pages": 125,
+  "cover": "assets/images/covers/pctb-c9-physics-en.svg"
  },
  {
   "id": "pctb-c9-chemistry-en",
@@ -5556,7 +5602,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Chemistry, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Chemistry-English-PCTB.pdf",
-  "pages": 135
+  "pages": 135,
+  "cover": "assets/images/covers/pctb-c9-chemistry-en.svg"
  },
  {
   "id": "pctb-c9-biology-en",
@@ -5570,7 +5617,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Biology, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Biology-English-PCTB.pdf",
-  "pages": 109
+  "pages": 109,
+  "cover": "assets/images/covers/pctb-c9-biology-en.svg"
  },
  {
   "id": "pctb-c9-bio-tech-ur",
@@ -5612,7 +5660,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 9 Computer and Entrepreneur Tech, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-9-Computer-and-Entrepreneur-Tech-Urdu-PCTB.pdf",
-  "pages": 75
+  "pages": 75,
+  "cover": "assets/images/covers/pctb-c9-computer-and-entrepreneur-tech-ur.svg"
  },
  {
   "id": "pctb-c9-computer-tech-ur",
@@ -5668,7 +5717,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Tarjuma-tul-Quran-ul-Majeed, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Tarjuma-tul-Quran-Urdu-PCTB.pdf",
-  "pages": 80
+  "pages": 80,
+  "cover": "assets/images/covers/pctb-c10-tarjuma-tul-quran-ul-majeed-ur.svg"
  },
  {
   "id": "pctb-c10-mathematics-science-group-en",
@@ -5682,7 +5732,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Mathematics (Science Group), English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Mathematics-Science-Group-English-PCTB.pdf",
-  "pages": 301
+  "pages": 301,
+  "cover": "assets/images/covers/pctb-c10-mathematics-science-group-en.svg"
  },
  {
   "id": "pctb-c10-mathematics-science-group-ur",
@@ -5696,7 +5747,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Mathematics (Science Group), Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Mathematics-Science-Group-Urdu-PCTB.pdf",
-  "pages": 259
+  "pages": 259,
+  "cover": "assets/images/covers/pctb-c10-mathematics-science-group-ur.svg"
  },
  {
   "id": "pctb-c10-general-mathematics-en",
@@ -5710,7 +5762,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 General Mathematics, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-General-Mathematics-English-PCTB.pdf",
-  "pages": 189
+  "pages": 189,
+  "cover": "assets/images/covers/pctb-c10-general-mathematics-en.svg"
  },
  {
   "id": "pctb-c10-general-mathematics-ur",
@@ -5738,7 +5791,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Physics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Physics-Urdu-PCTB.pdf",
-  "pages": 102
+  "pages": 102,
+  "cover": "assets/images/covers/pctb-c10-physics-ur.svg"
  },
  {
   "id": "pctb-c10-chemistry-ur",
@@ -5752,7 +5806,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Chemistry, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Chemistry-Urdu-PCTB.pdf",
-  "pages": 58
+  "pages": 58,
+  "cover": "assets/images/covers/pctb-c10-chemistry-ur.svg"
  },
  {
   "id": "pctb-c10-biology-en",
@@ -5780,7 +5835,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Biology, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Biology-Urdu-PCTB.pdf",
-  "pages": 131
+  "pages": 131,
+  "cover": "assets/images/covers/pctb-c10-biology-ur.svg"
  },
  {
   "id": "pctb-c10-computer-science-en",
@@ -5808,7 +5864,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Computer Science, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Computer-Science-Urdu-PCTB.pdf",
-  "pages": 77
+  "pages": 77,
+  "cover": "assets/images/covers/pctb-c10-computer-science-ur.svg"
  },
  {
   "id": "pctb-c10-urdu-ur",
@@ -5822,7 +5879,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Urdu, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Urdu-Urdu-PCTB.pdf",
-  "pages": 119
+  "pages": 119,
+  "cover": "assets/images/covers/pctb-c10-urdu-ur.svg"
  },
  {
   "id": "pctb-c10-english-en",
@@ -5836,7 +5894,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 English, English medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-English-English-PCTB.pdf",
-  "pages": 61
+  "pages": 61,
+  "cover": "assets/images/covers/pctb-c10-english-en.svg"
  },
  {
   "id": "pctb-c10-islamiat-ur",
@@ -5850,7 +5909,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Islamiat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Islamiat-Urdu-PCTB.pdf",
-  "pages": 89
+  "pages": 89,
+  "cover": "assets/images/covers/pctb-c10-islamiat-ur.svg"
  },
  {
   "id": "pctb-c10-ghiza-aur-ghizayat-ur",
@@ -5864,7 +5924,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Ghiza aur Ghizayat, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Ghiza-aur-Ghizayat-Urdu-PCTB.pdf",
-  "pages": 84
+  "pages": 84,
+  "cover": "assets/images/covers/pctb-c10-ghiza-aur-ghizayat-ur.svg"
  },
  {
   "id": "pctb-c10-parcha-bafi-ur",
@@ -5920,7 +5981,8 @@
   "desc": "Complete solved exercises for Punjab Curriculum and Textbook Board Class 10 Home Economics, Urdu medium — coming soon; notes for this verified PCTB book are not built yet.",
   "chapters": [],
   "pdf": "assets/pdfs/Class-10-Home-Economics-Urdu-PCTB.pdf",
-  "pages": 93
+  "pages": 93,
+  "cover": "assets/images/covers/pctb-c10-home-economics-ur.svg"
  },
  {
   "id": "pctb-c9-10-zari-taleem-ur",
@@ -6873,7 +6935,8 @@
   "desc": "Complete solved exercises for Balochistan Textbook Board Grade 7 Tarjama-tul-Quran, Urdu medium - coming soon. Still being built by the Grades 7-8 worker; medium Urdu per the Grade 6 Tarjama precedent, to be confirmed from the book at build time.",
   "chapters": [],
   "pdf": "assets/pdfs/Grade7-Tarjama-tul-Quran-Urdu-BTBB.pdf",
-  "pages": 146
+  "pages": 146,
+  "cover": "assets/images/covers/btbb-c7-tarjama-tul-quran-urdu.svg"
  },
  {
   "id": "btbb-c7-urdu-urdu",
@@ -6887,7 +6950,8 @@
   "desc": "Complete solved exercises for Balochistan Textbook Board Grade 7 Urdu, Urdu medium - coming soon. Still being built by the Grades 7-8 worker.",
   "chapters": [],
   "pdf": "assets/pdfs/Grade7-Urdu-Urdu-BTBB.pdf",
-  "pages": 139
+  "pages": 139,
+  "cover": "assets/images/covers/btbb-c7-urdu-urdu.svg"
  },
  {
   "id": "btbb-c8-computer-science-english",
@@ -7096,7 +7160,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 1 Nazra Quran — coming soon. Medium to be confirmed from the book PDF. Quranic text, as-is.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c1-nazra-quran-not-stated.svg"
  },
  {
   "id": "kptbb-c1-pashto-pashto",
@@ -7110,7 +7175,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 1 Pashto, Pashto medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-1-pashto-pashto-solved-notes.pdf",
-  "pages": 41
+  "pages": 41,
+  "cover": "assets/images/covers/kptbb-c1-pashto-pashto.svg"
  },
  {
   "id": "kptbb-c1-seraiki-seraiki",
@@ -7229,7 +7295,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 2 Nazra Quran — coming soon. Medium to be confirmed from the book PDF. Quranic text, as-is.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c2-nazra-quran-not-stated.svg"
  },
  {
   "id": "kptbb-c2-pashto-pashto",
@@ -7267,7 +7334,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 2 Urdu, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-2-urdu-urdu-solved-notes.pdf",
-  "pages": 63
+  "pages": 63,
+  "cover": "assets/images/covers/kptbb-c2-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c3-english-english",
@@ -7295,7 +7363,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 3 General Knowledge — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-3-general-knowledge-english-solved-notes.pdf",
-  "pages": 60
+  "pages": 60,
+  "cover": "assets/images/covers/kptbb-c3-general-knowledge-not-stated.svg"
  },
  {
   "id": "kptbb-c3-hindko-hindko",
@@ -7378,7 +7447,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 3 Nazra Quran — coming soon. Medium to be confirmed from the book PDF. Quranic text, as-is.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c3-nazra-quran-not-stated.svg"
  },
  {
   "id": "kptbb-c3-pashto-pashto",
@@ -7406,7 +7476,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 3 Urdu, Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-3-urdu-urdu-solved-notes.pdf",
-  "pages": 100
+  "pages": 100,
+  "cover": "assets/images/covers/kptbb-c3-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c4-creative-art-not-stated",
@@ -7529,7 +7600,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 4 Pashto, Pashto medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-4-pashto-pashto-solved-notes.pdf",
-  "pages": 77
+  "pages": 77,
+  "cover": "assets/images/covers/kptbb-c4-pashto-pashto.svg"
  },
  {
   "id": "kptbb-c4-science-english",
@@ -7659,7 +7731,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 5 Islamiat, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-5-islamiat-urdu-solved-notes.pdf",
-  "pages": 66
+  "pages": 66,
+  "cover": "assets/images/covers/kptbb-c5-islamiat-urdu.svg"
  },
  {
   "id": "kptbb-c5-maths-english",
@@ -7687,7 +7760,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 5 Pashto, Pashto medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-5-pashto-pashto-solved-notes.pdf",
-  "pages": 69
+  "pages": 69,
+  "cover": "assets/images/covers/kptbb-c5-pashto-pashto.svg"
  },
  {
   "id": "kptbb-c5-science-english",
@@ -7825,7 +7899,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 Drawing, Urdu medium — coming soon.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c6-drawing-urdu.svg"
  },
  {
   "id": "kptbb-c6-english-english",
@@ -7839,7 +7914,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 English, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-6-english-english-solved-notes.pdf",
-  "pages": 125
+  "pages": 125,
+  "cover": "assets/images/covers/kptbb-c6-english-english.svg"
  },
  {
   "id": "kptbb-c6-general-science-not-stated",
@@ -7853,7 +7929,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 General Science — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-6-general-science-english-solved-notes.pdf",
-  "pages": 44
+  "pages": 44,
+  "cover": "assets/images/covers/kptbb-c6-general-science-not-stated.svg"
  },
  {
   "id": "kptbb-c6-geography-not-stated",
@@ -7867,7 +7944,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 Geography — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-6-geography-urdu-solved-notes.pdf",
-  "pages": 30
+  "pages": 30,
+  "cover": "assets/images/covers/kptbb-c6-geography-not-stated.svg"
  },
  {
   "id": "kptbb-c6-health-physical-education-not-stated",
@@ -7905,7 +7983,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 Home Economics — coming soon. Catalogue tag: Pashto & Urdu (as tagged); medium to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c6-home-economics-not-stated.svg"
  },
  {
   "id": "kptbb-c6-islamiat-not-stated",
@@ -7933,7 +8012,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 Mathematics — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-6-mathematics-english-solved-notes.pdf",
-  "pages": 178
+  "pages": 178,
+  "cover": "assets/images/covers/kptbb-c6-mathematics-not-stated.svg"
  },
  {
   "id": "kptbb-c6-metal-work-not-stated",
@@ -7983,7 +8063,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 6 Urdu, Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-6-urdu-urdu-solved-notes.pdf",
-  "pages": 78
+  "pages": 78,
+  "cover": "assets/images/covers/kptbb-c6-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c6-wood-work-not-stated",
@@ -8055,7 +8136,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Computer Education, Urdu medium — coming soon.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c7-computer-education-urdu.svg"
  },
  {
   "id": "kptbb-c7-drawing-english",
@@ -8093,7 +8175,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 English, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-7-english-english-solved-notes.pdf",
-  "pages": 179
+  "pages": 179,
+  "cover": "assets/images/covers/kptbb-c7-english-english.svg"
  },
  {
   "id": "kptbb-c7-general-science-not-stated",
@@ -8107,7 +8190,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 General Science — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-7-general-science-english-solved-notes.pdf",
-  "pages": 46
+  "pages": 46,
+  "cover": "assets/images/covers/kptbb-c7-general-science-not-stated.svg"
  },
  {
   "id": "kptbb-c7-geography-not-stated",
@@ -8121,7 +8205,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Geography — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-7-geography-urdu-solved-notes.pdf",
-  "pages": 42
+  "pages": 42,
+  "cover": "assets/images/covers/kptbb-c7-geography-not-stated.svg"
  },
  {
   "id": "kptbb-c7-health-physical-education-not-stated",
@@ -8133,7 +8218,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Health & Physical Education — coming soon. Medium to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c7-health-physical-education-not-stated.svg"
  },
  {
   "id": "kptbb-c7-history-not-stated",
@@ -8159,7 +8245,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Home Economics — coming soon. Medium to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c7-home-economics-not-stated.svg"
  },
  {
   "id": "kptbb-c7-islamiat-not-stated",
@@ -8173,7 +8260,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Islamiat — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-7-islamiat-urdu-solved-notes.pdf",
-  "pages": 42
+  "pages": 42,
+  "cover": "assets/images/covers/kptbb-c7-islamiat-not-stated.svg"
  },
  {
   "id": "kptbb-c7-mathematics-not-stated",
@@ -8227,7 +8315,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 7 Urdu, Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-7-urdu-urdu-solved-notes.pdf",
-  "pages": 72
+  "pages": 72,
+  "cover": "assets/images/covers/kptbb-c7-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c7-wood-work-not-stated",
@@ -8335,7 +8424,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 English, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-8-english-english-solved-notes.pdf",
-  "pages": 216
+  "pages": 216,
+  "cover": "assets/images/covers/kptbb-c8-english-english.svg"
  },
  {
   "id": "kptbb-c8-general-science-not-stated",
@@ -8349,7 +8439,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 General Science — coming soon. Medium to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-8-general-science-english-solved-notes.pdf",
-  "pages": 70
+  "pages": 70,
+  "cover": "assets/images/covers/kptbb-c8-general-science-not-stated.svg"
  },
  {
   "id": "kptbb-c8-geography-urdu",
@@ -8383,7 +8474,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 Health & Physical Education — coming soon. Medium to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c8-health-physical-education-not-stated.svg"
  },
  {
   "id": "kptbb-c8-history-urdu",
@@ -8423,7 +8515,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 Islamiat Lazmi, Urdu medium — coming soon. New SNC edition.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-8-islamiat-lazmi-urdu-solved-notes.pdf",
-  "pages": 66
+  "pages": 66,
+  "cover": "assets/images/covers/kptbb-c8-islamiat-lazmi-urdu.svg"
  },
  {
   "id": "kptbb-c8-mathematics-english",
@@ -8461,7 +8554,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 Mutalae Quran-e-Hakeem (Part-3) — coming soon. Medium to be confirmed from the book PDF. Quranic text, as-is.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c8-mutalae-quran-part-3-not-stated.svg"
  },
  {
   "id": "kptbb-c8-pashto-pashto",
@@ -8475,7 +8569,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 Pashto, Pashto medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-8-pashto-pashto-solved-notes.pdf",
-  "pages": 73
+  "pages": 73,
+  "cover": "assets/images/covers/kptbb-c8-pashto-pashto.svg"
  },
  {
   "id": "kptbb-c8-urdu-urdu",
@@ -8489,7 +8584,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 8 Urdu, Urdu medium — coming soon. New SNC edition.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-8-urdu-urdu-solved-notes.pdf",
-  "pages": 138
+  "pages": 138,
+  "cover": "assets/images/covers/kptbb-c8-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c8-wood-work-not-stated",
@@ -8539,7 +8635,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Biology — coming soon. Medium to be confirmed from the book PDF. English and Urdu source files both recorded for this single catalogue row.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-biology-english-solved-notes.pdf",
-  "pages": 55
+  "pages": 55,
+  "cover": "assets/images/covers/kptbb-c9-biology-not-stated.svg"
  },
  {
   "id": "kptbb-c9-chemistry-english",
@@ -8553,7 +8650,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Chemistry, English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-chemistry-english-solved-notes.pdf",
-  "pages": 109
+  "pages": 109,
+  "cover": "assets/images/covers/kptbb-c9-chemistry-english.svg"
  },
  {
   "id": "kptbb-c9-computer-science-english",
@@ -8593,7 +8691,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 English, English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-english-english-solved-notes.pdf",
-  "pages": 181
+  "pages": 181,
+  "cover": "assets/images/covers/kptbb-c9-english-english.svg"
  },
  {
   "id": "kptbb-c9-general-mathematics-not-stated",
@@ -8688,7 +8787,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Mathematics, English medium — coming soon. Science group.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-mathematics-english-solved-notes.pdf",
-  "pages": 391
+  "pages": 391,
+  "cover": "assets/images/covers/kptbb-c9-mathematics-english.svg"
  },
  {
   "id": "kptbb-c9-mutala-e-quran-urdu",
@@ -8702,7 +8802,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Mutala-e-Quran-e-Hakeem, Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF. Quranic text, as-is.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-mutala-e-quran-urdu-solved-notes.pdf",
-  "pages": 71
+  "pages": 71,
+  "cover": "assets/images/covers/kptbb-c9-mutala-e-quran-urdu.svg"
  },
  {
   "id": "kptbb-c9-pakistan-studies-urdu",
@@ -8716,7 +8817,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Pakistan Studies, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-pakistan-studies-urdu-solved-notes.pdf",
-  "pages": 27
+  "pages": 27,
+  "cover": "assets/images/covers/kptbb-c9-pakistan-studies-urdu.svg"
  },
  {
   "id": "kptbb-c9-persian-persian",
@@ -8754,7 +8856,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Pushto, Pashto medium — coming soon.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c9-pushto-pashto.svg"
  },
  {
   "id": "kptbb-c9-social-studies-not-stated",
@@ -8780,7 +8883,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Urdu, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-9-urdu-urdu-solved-notes.pdf",
-  "pages": 48
+  "pages": 48,
+  "cover": "assets/images/covers/kptbb-c9-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c9-biology-urdu",
@@ -8794,7 +8898,8 @@
   "pdf": "assets/pdfs/kptbb-class-9-biology-urdu-solved-notes.pdf",
   "pages": 43,
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 9 Biology, Urdu medium.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c9-biology-urdu.svg"
  },
  {
   "id": "kptbb-c10-arabic-arabic",
@@ -8806,7 +8911,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Arabic, Arabic medium — coming soon. Guide only in prior research; textbook awaited.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c10-arabic-arabic.svg"
  },
  {
   "id": "kptbb-c10-art-model-drawing-english",
@@ -8830,7 +8936,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Art & Model Drawing, Urdu medium — coming soon. Single-source row.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c10-art-model-drawing-urdu.svg"
  },
  {
   "id": "kptbb-c10-biology-english",
@@ -8844,7 +8951,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Biology, English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-10-biology-english-solved-notes.pdf",
-  "pages": 131
+  "pages": 131,
+  "cover": "assets/images/covers/kptbb-c10-biology-english.svg"
  },
  {
   "id": "kptbb-c10-chemistry-english",
@@ -8894,7 +9002,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Computer Science, Urdu medium — coming soon. Source awaited (listed source link dead).",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c10-computer-science-urdu.svg"
  },
  {
   "id": "kptbb-c10-elective-english-english",
@@ -8948,7 +9057,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 General Science, English medium — coming soon. Arts/General track.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-10-general-science-english-solved-notes.pdf",
-  "pages": 69
+  "pages": 69,
+  "cover": "assets/images/covers/kptbb-c10-general-science-english.svg"
  },
  {
   "id": "kptbb-c10-health-physical-education-urdu",
@@ -8986,7 +9096,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Islamiat (Elective) — coming soon. Medium to be confirmed from the book PDF. Single-source row; distinct from Islamiat (Lazmi).",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c10-islamiat-elective-not-stated.svg"
  },
  {
   "id": "kptbb-c10-islamiat-urdu",
@@ -9000,7 +9111,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Islamiat (Lazmi), Urdu medium — coming soon. Part 2 (Class 10 portion, book pages 56–118) of the combined Classes 9+10 Islamiat book.",
   "chapters": [],
   "pdf": "assets/pdfs/kpk-class10-islamiat-part2-solved-notes.pdf",
-  "pages": 16
+  "pages": 16,
+  "cover": "assets/images/covers/kptbb-c10-islamiat-urdu.svg"
  },
  {
   "id": "kptbb-c10-mathematics-english",
@@ -9056,7 +9168,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Pakistan Studies, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-10-pakistan-studies-urdu-solved-notes.pdf",
-  "pages": 28
+  "pages": 28,
+  "cover": "assets/images/covers/kptbb-c10-pakistan-studies-urdu.svg"
  },
  {
   "id": "kptbb-c10-persian-persian",
@@ -9082,7 +9195,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Physics, English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-10-physics-english-solved-notes.pdf",
-  "pages": 157
+  "pages": 157,
+  "cover": "assets/images/covers/kptbb-c10-physics-english.svg"
  },
  {
   "id": "kptbb-c10-pushto-pashto",
@@ -9094,7 +9208,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Pushto, Pashto medium — coming soon.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c10-pushto-pashto.svg"
  },
  {
   "id": "kptbb-c10-social-studies-not-stated",
@@ -9120,7 +9235,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 10 Urdu, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-10-urdu-urdu-solved-notes.pdf",
-  "pages": 65
+  "pages": 65,
+  "cover": "assets/images/covers/kptbb-c10-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c11-arabic-elective-arabic",
@@ -9132,7 +9248,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Arabic (elective), Arabic medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c11-arabic-elective-arabic.svg"
  },
  {
   "id": "kptbb-c11-biology-english",
@@ -9146,7 +9263,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Biology, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-biology-english-solved-notes.pdf",
-  "pages": 181
+  "pages": 181,
+  "cover": "assets/images/covers/kptbb-c11-biology-english.svg"
  },
  {
   "id": "kptbb-c11-chemistry-english",
@@ -9186,7 +9304,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Computer Science, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF. Source awaited (listed source link dead).",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c11-computer-science-english.svg"
  },
  {
   "id": "kptbb-c11-economics-not-stated",
@@ -9212,7 +9331,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 English (compulsory), English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-english-english-solved-notes.pdf",
-  "pages": 217
+  "pages": 217,
+  "cover": "assets/images/covers/kptbb-c11-english-english.svg"
  },
  {
   "id": "kptbb-c11-english-elective-english",
@@ -9276,7 +9396,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Islamiat (compulsory), Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-islamiat-urdu-solved-notes.pdf",
-  "pages": 13
+  "pages": 13,
+  "cover": "assets/images/covers/kptbb-c11-islamiat-urdu.svg"
  },
  {
   "id": "kptbb-c11-islamic-history-not-stated",
@@ -9300,7 +9421,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Islamic Studies (elective) — coming soon. Medium to be confirmed from the book PDF. Distinct from compulsory Islamiat.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c11-islamic-studies-elective-not-stated.svg"
  },
  {
   "id": "kptbb-c11-mathematics-english",
@@ -9328,7 +9450,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Mutala-e-Quran-e-Hakim, Urdu medium — coming soon. Quranic text, as-is.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-mutala-e-quran-urdu-solved-notes.pdf",
-  "pages": 83
+  "pages": 83,
+  "cover": "assets/images/covers/kptbb-c11-mutala-e-quran-urdu.svg"
  },
  {
   "id": "kptbb-c11-pashto-elective-pashto",
@@ -9340,7 +9463,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Pashto (elective), Pashto medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c11-pashto-elective-pashto.svg"
  },
  {
   "id": "kptbb-c11-persian-elective-persian",
@@ -9366,7 +9490,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Physics, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-physics-english-solved-notes.pdf",
-  "pages": 189
+  "pages": 189,
+  "cover": "assets/images/covers/kptbb-c11-physics-english.svg"
  },
  {
   "id": "kptbb-c11-shehriat-urdu",
@@ -9406,7 +9531,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Urdu (compulsory), Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-11-urdu-urdu-solved-notes.pdf",
-  "pages": 69
+  "pages": 69,
+  "cover": "assets/images/covers/kptbb-c11-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c11-urdu-elective-urdu",
@@ -9418,7 +9544,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 11 Urdu (elective), Urdu medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c11-urdu-elective-urdu.svg"
  },
  {
   "id": "kptbb-c12-arabic-elective-arabic",
@@ -9444,7 +9571,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Biology, English medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-biology-english-solved-notes.pdf",
-  "pages": 161
+  "pages": 161,
+  "cover": "assets/images/covers/kptbb-c12-biology-english.svg"
  },
  {
   "id": "kptbb-c12-chemistry-english",
@@ -9496,7 +9624,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 English (compulsory), English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-english-english-solved-notes.pdf",
-  "pages": 264
+  "pages": 264,
+  "cover": "assets/images/covers/kptbb-c12-english-english.svg"
  },
  {
   "id": "kptbb-c12-english-elective-english",
@@ -9558,7 +9687,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Islamic History — coming soon. Medium to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c12-islamic-history-not-stated.svg"
  },
  {
   "id": "kptbb-c12-islamic-studies-elective-not-stated",
@@ -9598,7 +9728,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Mutala-e-Quran-e-Hakim, Urdu medium — coming soon. Quranic text, as-is.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-mutala-e-quran-urdu-solved-notes.pdf",
-  "pages": 105
+  "pages": 105,
+  "cover": "assets/images/covers/kptbb-c12-mutala-e-quran-urdu.svg"
  },
  {
   "id": "kptbb-c12-pakistan-studies-urdu",
@@ -9612,7 +9743,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Pakistan Studies, Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-pakistan-studies-urdu-solved-notes.pdf",
-  "pages": 56
+  "pages": 56,
+  "cover": "assets/images/covers/kptbb-c12-pakistan-studies-urdu.svg"
  },
  {
   "id": "kptbb-c12-pashto-elective-pashto",
@@ -9624,7 +9756,8 @@
   "type": "solved-notes",
   "status": "coming-soon",
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Pashto (elective), Pashto medium — coming soon. Medium per catalogue, to be confirmed from the book PDF.",
-  "chapters": []
+  "chapters": [],
+  "cover": "assets/images/covers/kptbb-c12-pashto-elective-pashto.svg"
  },
  {
   "id": "kptbb-c12-persian-elective-persian",
@@ -9650,7 +9783,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Physics, English medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-physics-english-solved-notes.pdf",
-  "pages": 225
+  "pages": 225,
+  "cover": "assets/images/covers/kptbb-c12-physics-english.svg"
  },
  {
   "id": "kptbb-c12-shehriat-urdu",
@@ -9688,7 +9822,8 @@
   "desc": "Complete solved exercises for Khyber Pakhtunkhwa Textbooks Board Class 12 Urdu (compulsory), Urdu medium — coming soon.",
   "chapters": [],
   "pdf": "assets/pdfs/kptbb-class-12-urdu-urdu-solved-notes.pdf",
-  "pages": 91
+  "pages": 91,
+  "cover": "assets/images/covers/kptbb-c12-urdu-urdu.svg"
  },
  {
   "id": "kptbb-c12-urdu-elective-urdu",
