@@ -4795,6 +4795,7 @@
  },
  {
   "id": "pctb-c6-arabic-ar",
+  "cover": "assets/images/covers/pctb-c6-arabic-ar.svg",
   "title": "Class 6 Arabic — Solved Exercises (Arabic Medium)",
   "cls": 6,
   "subject": "Arabic",
@@ -4884,6 +4885,7 @@
  },
  {
   "id": "pctb-c6-farsi-fa",
+  "cover": "assets/images/covers/pctb-c6-farsi-fa.svg",
   "title": "Class 6 Farsi — Solved Exercises (Farsi Medium)",
   "cls": 6,
   "subject": "Farsi",
@@ -4898,6 +4900,7 @@
  },
  {
   "id": "pctb-c6-itlaqi-barqiat-ur",
+  "cover": "assets/images/covers/pctb-c6-itlaqi-barqiat-ur.svg",
   "title": "Class 6 Itlaqi Barqiat — Solved Exercises (Urdu Medium)",
   "cls": 6,
   "subject": "Itlaqi Barqiat",
@@ -4942,6 +4945,7 @@
  },
  {
   "id": "pctb-c6-history-ur",
+  "cover": "assets/images/covers/pctb-c6-history-ur.svg",
   "title": "Class 6 History — Solved Exercises (Urdu Medium)",
   "cls": 6,
   "subject": "History",
@@ -4986,6 +4990,7 @@
  },
  {
   "id": "pctb-c7-arabic-ar",
+  "cover": "assets/images/covers/pctb-c7-arabic-ar.svg",
   "title": "Class 7 Arabic — Solved Exercises (Arabic Medium)",
   "cls": 7,
   "subject": "Arabic",
@@ -5030,6 +5035,7 @@
  },
  {
   "id": "pctb-c7-english-en",
+  "cover": "assets/images/covers/pctb-c7-english-en.svg",
   "title": "Class 7 English — Solved Exercises (English Medium)",
   "cls": 7,
   "subject": "English",
@@ -5074,6 +5080,7 @@
  },
  {
   "id": "pctb-c7-general-science-ur",
+  "cover": "assets/images/covers/pctb-c7-general-science-ur.svg",
   "title": "Class 7 General Science — Solved Exercises (Urdu Medium)",
   "cls": 7,
   "subject": "General Science",
@@ -5103,6 +5110,7 @@
  },
  {
   "id": "pctb-c7-farsi-fa",
+  "cover": "assets/images/covers/pctb-c7-farsi-fa.svg",
   "title": "Class 7 Farsi — Solved Exercises (Farsi Medium)",
   "cls": 7,
   "subject": "Farsi",
@@ -5132,6 +5140,7 @@
  },
  {
   "id": "pctb-c7-itlaqi-barqiat-ur",
+  "cover": "assets/images/covers/pctb-c7-itlaqi-barqiat-ur.svg",
   "title": "Class 7 Itlaqi Barqiat — Solved Exercises (Urdu Medium)",
   "cls": 7,
   "subject": "Itlaqi Barqiat",
@@ -5176,6 +5185,7 @@
  },
  {
   "id": "pctb-c7-geography-ur",
+  "cover": "assets/images/covers/pctb-c7-geography-ur.svg",
   "title": "Class 7 Geography — Solved Exercises (Urdu Medium)",
   "cls": 7,
   "subject": "Geography",
@@ -5355,6 +5365,7 @@
  },
  {
   "id": "pctb-c8-farsi-fa",
+  "cover": "assets/images/covers/pctb-c8-farsi-fa.svg",
   "title": "Class 8 Farsi — Solved Exercises (Farsi Medium)",
   "cls": 8,
   "subject": "Farsi",
@@ -5429,6 +5440,7 @@
  },
  {
   "id": "pctb-c8-home-economics-en",
+  "cover": "assets/images/covers/pctb-c8-home-economics-en.svg",
   "title": "Class 8 Home Economics — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "Home Economics",
@@ -5767,6 +5779,7 @@
  },
  {
   "id": "pctb-c10-general-mathematics-ur",
+  "cover": "assets/images/covers/pctb-c10-general-mathematics-ur.svg",
   "title": "Class 10 General Mathematics — Solved Exercises (Urdu Medium)",
   "cls": 10,
   "subject": "General Mathematics",
@@ -5811,6 +5824,7 @@
  },
  {
   "id": "pctb-c10-biology-en",
+  "cover": "assets/images/covers/pctb-c10-biology-en.svg",
   "title": "Class 10 Biology — Solved Exercises (English Medium)",
   "cls": 10,
   "subject": "Biology",
@@ -5840,6 +5854,7 @@
  },
  {
   "id": "pctb-c10-computer-science-en",
+  "cover": "assets/images/covers/pctb-c10-computer-science-en.svg",
   "title": "Class 10 Computer Science — Solved Exercises (English Medium)",
   "cls": 10,
   "subject": "Computer Science",
@@ -5943,6 +5958,7 @@
  },
  {
   "id": "pctb-c10-art-modal-drawing-ur",
+  "cover": "assets/images/covers/pctb-c10-art-modal-drawing-ur.svg",
   "title": "Class 10 Art & Modal Drawing — Solved Exercises (Urdu Medium)",
   "cls": 10,
   "subject": "Art & Modal Drawing",
@@ -6000,6 +6016,7 @@
  },
  {
   "id": "pctb-c9-10-farsi-fa",
+  "cover": "assets/images/covers/pctb-c9-10-farsi-fa.svg",
   "title": "Class 9–10 Farsi — Solved Exercises (Farsi Medium)",
   "cls": 9,
   "subject": "Farsi",
@@ -6014,6 +6031,7 @@
  },
  {
   "id": "pctb-c9-10-punjabi-ikhtiari-pn",
+  "cover": "assets/images/covers/pctb-c9-10-punjabi-ikhtiari-pn.svg",
   "title": "Class 9–10 Punjabi Ikhtiari — Solved Exercises (Punjabi Medium)",
   "cls": 9,
   "subject": "Punjabi Ikhtiari",
@@ -6955,6 +6973,7 @@
  },
  {
   "id": "btbb-c8-computer-science-english",
+  "cover": "assets/images/covers/btbb-c8-computer-science-english.svg",
   "title": "Grade 8 Computer Science — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "Computer Science",
@@ -6969,6 +6988,7 @@
  },
  {
   "id": "btbb-c8-general-science-english",
+  "cover": "assets/images/covers/btbb-c8-general-science-english.svg",
   "title": "Grade 8 General Science — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "General Science",
@@ -6997,6 +7017,7 @@
  },
  {
   "id": "btbb-c8-geography-urdu",
+  "cover": "assets/images/covers/btbb-c8-geography-urdu.svg",
   "title": "Grade 8 Geography — Solved Exercises (Urdu Medium)",
   "cls": 8,
   "subject": "Geography",
@@ -7011,6 +7032,7 @@
  },
  {
   "id": "btbb-c8-history-english",
+  "cover": "assets/images/covers/btbb-c8-history-english.svg",
   "title": "Grade 8 History — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "History",
@@ -7025,6 +7047,7 @@
  },
  {
   "id": "btbb-c8-history-urdu",
+  "cover": "assets/images/covers/btbb-c8-history-urdu.svg",
   "title": "Grade 8 History — Solved Exercises (Urdu Medium)",
   "cls": 8,
   "subject": "History",
@@ -7039,6 +7062,7 @@
  },
  {
   "id": "btbb-c8-math-english",
+  "cover": "assets/images/covers/btbb-c8-math-english.svg",
   "title": "Grade 8 Math — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "Math",
@@ -7053,6 +7077,7 @@
  },
  {
   "id": "btbb-c8-tarjama-tul-quran-urdu",
+  "cover": "assets/images/covers/btbb-c8-tarjama-tul-quran-urdu.svg",
   "title": "Grade 8 Tarjama-tul-Quran — Solved Exercises (Urdu Medium)",
   "cls": 8,
   "subject": "Tarjama-tul-Quran",
@@ -7067,6 +7092,7 @@
  },
  {
   "id": "kptbb-c1-english-english",
+  "cover": "assets/images/covers/kptbb-c1-english-english.svg",
   "title": "Class 1 English — Solved Exercises (English Medium)",
   "cls": 1,
   "subject": "English",
@@ -7138,6 +7164,7 @@
  },
  {
   "id": "kptbb-c1-maths-english",
+  "cover": "assets/images/covers/kptbb-c1-maths-english.svg",
   "title": "Class 1 Maths — Solved Exercises (English Medium)",
   "cls": 1,
   "subject": "Maths",
@@ -7216,6 +7243,7 @@
  },
  {
   "id": "kptbb-c2-general-knowledge-english",
+  "cover": "assets/images/covers/kptbb-c2-general-knowledge-english.svg",
   "title": "Class 2 General Knowledge — Solved Exercises (English Medium)",
   "cls": 2,
   "subject": "General Knowledge",
@@ -7339,6 +7367,7 @@
  },
  {
   "id": "kptbb-c3-english-english",
+  "cover": "assets/images/covers/kptbb-c3-english-english.svg",
   "title": "Class 3 English — Solved Exercises (English Medium)",
   "cls": 3,
   "subject": "English",
@@ -7452,6 +7481,7 @@
  },
  {
   "id": "kptbb-c3-pashto-pashto",
+  "cover": "assets/images/covers/kptbb-c3-pashto-pashto.svg",
   "title": "Class 3 Pashto — Solved Exercises (Pashto Medium)",
   "cls": 3,
   "subject": "Pashto",
@@ -7645,6 +7675,7 @@
  },
  {
   "id": "kptbb-c4-urdu-urdu",
+  "cover": "assets/images/covers/kptbb-c4-urdu-urdu.svg",
   "title": "Class 4 Urdu — Solved Exercises (Urdu Medium)",
   "cls": 4,
   "subject": "Urdu",
@@ -7683,6 +7714,7 @@
  },
  {
   "id": "kptbb-c5-english-english",
+  "cover": "assets/images/covers/kptbb-c5-english-english.svg",
   "title": "Class 5 English — Solved Exercises (English Medium)",
   "cls": 5,
   "subject": "English",
@@ -7736,6 +7768,7 @@
  },
  {
   "id": "kptbb-c5-maths-english",
+  "cover": "assets/images/covers/kptbb-c5-maths-english.svg",
   "title": "Class 5 Maths — Solved Exercises (English Medium)",
   "cls": 5,
   "subject": "Maths",
@@ -7765,6 +7798,7 @@
  },
  {
   "id": "kptbb-c5-science-english",
+  "cover": "assets/images/covers/kptbb-c5-science-english.svg",
   "title": "Class 5 Science — Solved Exercises (English Medium)",
   "cls": 5,
   "subject": "Science",
@@ -7803,6 +7837,7 @@
  },
  {
   "id": "kptbb-c5-social-study-urdu",
+  "cover": "assets/images/covers/kptbb-c5-social-study-urdu.svg",
   "title": "Class 5 Social Study — Solved Exercises (Urdu Medium)",
   "cls": 5,
   "subject": "Social Study",
@@ -7817,6 +7852,7 @@
  },
  {
   "id": "kptbb-c5-urdu-urdu",
+  "cover": "assets/images/covers/kptbb-c5-urdu-urdu.svg",
   "title": "Class 5 Urdu — Solved Exercises (Urdu Medium)",
   "cls": 5,
   "subject": "Urdu",
@@ -8520,6 +8556,7 @@
  },
  {
   "id": "kptbb-c8-mathematics-english",
+  "cover": "assets/images/covers/kptbb-c8-mathematics-english.svg",
   "title": "Class 8 Mathematics — Solved Exercises (English Medium)",
   "cls": 8,
   "subject": "Mathematics",
@@ -8834,6 +8871,7 @@
  },
  {
   "id": "kptbb-c9-physics-english",
+  "cover": "assets/images/covers/kptbb-c9-physics-english.svg",
   "title": "Class 9 Physics — Solved Exercises (English Medium)",
   "cls": 9,
   "subject": "Physics",
@@ -8956,6 +8994,7 @@
  },
  {
   "id": "kptbb-c10-chemistry-english",
+  "cover": "assets/images/covers/kptbb-c10-chemistry-english.svg",
   "title": "Class 10 Chemistry — Solved Exercises (English Medium)",
   "cls": 10,
   "subject": "Chemistry",
@@ -9019,6 +9058,7 @@
  },
  {
   "id": "kptbb-c10-english-english",
+  "cover": "assets/images/covers/kptbb-c10-english-english.svg",
   "title": "Class 10 English — Solved Exercises (English Medium)",
   "cls": 10,
   "subject": "English",
@@ -9130,6 +9170,7 @@
  },
  {
   "id": "kptbb-c10-mutala-e-quran-urdu",
+  "cover": "assets/images/covers/kptbb-c10-mutala-e-quran-urdu.svg",
   "title": "Class 10 Mutala-e-Quran-e-Hakeem — Solved Exercises (Urdu Medium)",
   "cls": 10,
   "subject": "Mutala-e-Quran-e-Hakeem",
@@ -9144,6 +9185,7 @@
  },
  {
   "id": "kptbb-c10-pakistan-studies-english",
+  "cover": "assets/images/covers/kptbb-c10-pakistan-studies-english.svg",
   "title": "Class 10 Pakistan Studies — Solved Exercises (English Medium)",
   "cls": 10,
   "subject": "Pakistan Studies",
@@ -9426,6 +9468,7 @@
  },
  {
   "id": "kptbb-c11-mathematics-english",
+  "cover": "assets/images/covers/kptbb-c11-mathematics-english.svg",
   "title": "Class 11 Mathematics — Solved Exercises (English Medium)",
   "cls": 11,
   "subject": "Mathematics",
@@ -9495,6 +9538,7 @@
  },
  {
   "id": "kptbb-c11-shehriat-urdu",
+  "cover": "assets/images/covers/kptbb-c11-shehriat-urdu.svg",
   "title": "Class 11 Shehriat — Solved Exercises (Urdu Medium)",
   "cls": 11,
   "subject": "Shehriat",
@@ -9576,6 +9620,7 @@
  },
  {
   "id": "kptbb-c12-chemistry-english",
+  "cover": "assets/images/covers/kptbb-c12-chemistry-english.svg",
   "title": "Class 12 Chemistry — Solved Exercises (English Medium)",
   "cls": 12,
   "subject": "Chemistry",
@@ -9704,6 +9749,7 @@
  },
  {
   "id": "kptbb-c12-mathematics-english",
+  "cover": "assets/images/covers/kptbb-c12-mathematics-english.svg",
   "title": "Class 12 Mathematics — Solved Exercises (English Medium)",
   "cls": 12,
   "subject": "Mathematics",
